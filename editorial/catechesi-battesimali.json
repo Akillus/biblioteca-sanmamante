@@ -660,7 +660,539 @@
       "source": "CPG 4462 · Varia Graeca Sacra, 166–175",
       "series": "Mosca III",
       "url": "https://www.fourthcentury.com/the-last-instruction-for-those-about-to-be-baptized/",
-      "sections": []
+      "sections": [
+        {
+          "id": "s1",
+          "label": "§ 1",
+          "title": "Lo Sposo viene incontro alla sua Chiesa",
+          "range": "Varia Graeca Sacra, pp. 166–169",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s1-1",
+              "gr": "Ἐσχάτη τῆς κατηχήσεως ἡ σήμερον ἡμέρα· διὸ καὶ ὁ πάντων ἔσχατος εἰς τὴν ἐσχάτην ἀφῖγμαι· ἀφῖγμαι δὲ ἔσχατος ἀπαγγέλλων ὑμῖν, ὅτι μετὰ δύο ἡμέρας ὁ νυμφίος ἔρχεται. ἀλλὰ διανάστητε καὶ τὰς λαμπάδας ἀνάψατε καὶ φαιδρῷ τῷ φωτὶ τὸν βασιλέα τῶν οὐρανῶν ὑποδέξασθε. ἀνάστητε καὶ γρηγορήσατε· οὐ γὰρ ἐν ἡμέρᾳ, ἀλλὰ μέσον τῶν νυκτῶν ὁ νυμφίος πρὸς ὑμᾶς ἔρχεται· καὶ γὰρ τῆς νυμφαγωγίας τοῦτο τὸ ἔθος, ἐν ἑσπέρᾳ βαθείᾳ τὰς νύμφας παραδίδοσθαι τοῖς νυμφίοις.",
+              "it": "Oggi è l’ultimo giorno della catechesi; perciò anch’io, l’ultimo di tutti, sono giunto all’ultima catechesi. Sono giunto per ultimo ad annunciarvi che fra due giorni verrà lo Sposo. Alzatevi dunque, accendete le lampade e accogliete il Re dei cieli con luce splendente. Alzatevi e vegliate: infatti lo Sposo viene a voi, non di giorno, ma nel mezzo della notte. È infatti consuetudine delle nozze consegnare le spose agli sposi a sera inoltrata.",
+              "col": "166–167",
+              "sourceLines": [
+                3,
+                9
+              ],
+              "notes": [
+                "Mt 25,1–13: la parabola delle dieci vergini dà forma all’attesa della veglia pasquale.",
+                "νυμφαγωγία: accompagnamento nuziale della sposa; la consuetudine del matrimonio antico diventa immagine dell’iniziazione cristiana."
+              ]
+            },
+            {
+              "id": "s1-2",
+              "gr": "ἀλλὰ μὴ παραδράμητε ἁπλῶς τὸ ῥῆμα ἀκούσαντες, ὅτι νυμφίος ἔρχεται· μέγα γὰρ ὄντως καὶ πολλῆς γέμον φιλανθρωπίας. οὐχὶ τὴν φύσιν τῶν ἀνθρώπων πρὸς αὐτὸν ἀπελθεῖν ἐκέλευσεν, ἀλλ' αὐτὸς πρὸς ἡμᾶς παρεγένετο· καὶ γὰρ οὕτως γάμων ὁ νόμος, τὸν νυμφίον ἔρχεσθαι πρὸς τὴν νύμφην, κἂν ὁ μὲν εὐπορώτατος ᾖ, ἡ δὲ εὐτελὴς καὶ ἀπερριμμένη. ἀλλ' ἐπ' ἀνθρώπων μὲν οὐδὲν θαυμαστὸν τοῦτο γίνεσθαι· κἂν γὰρ τῆς ἀξίας πολὺ τὸ διάφορον ᾖ, ἀλλὰ τῆς φύσεως οὐδέν ἐστι τὸ μέσον· κἂν γὰρ εὔπορος ὁ νυμφίος, πτωχὴ δὲ ἡ νύμφη καὶ εὐτελής, ἀλλὰ τῆς αὐτῆς ἀμφότεροι φύσεως.",
+              "it": "Ma non passate oltre con leggerezza, udendo queste parole: «Viene lo Sposo». È infatti una cosa veramente grande e piena di amore per gli uomini. Non ha ordinato alla natura umana di recarsi da lui, ma è venuto egli stesso a noi. Così vuole anche la legge delle nozze: che lo sposo vada dalla sposa, anche se lui è ricchissimo e lei di umile condizione e disprezzata. Tra gli uomini, però, non c’è nulla di sorprendente in questo: per quanto grande sia la differenza di condizione, non vi è alcuna distanza di natura. Anche se lo sposo è ricco e la sposa povera e umile, entrambi sono della stessa natura.",
+              "col": "167",
+              "sourceLines": [
+                10,
+                16
+              ],
+              "notes": [
+                "φιλανθρωπία: amore benevolo di Dio per l’umanità, motivo ricorrente nelle omelie crisostomiane.",
+                "φύσις / ἀξία: distinzione fra natura comune e posizione sociale, che prepara il contrasto cristologico successivo."
+              ]
+            },
+            {
+              "id": "s1-3",
+              "gr": "ἐπὶ δὲ τοῦ Χριστοῦ καὶ τῆς Ἐκκλησίας τὸ θαῦμά ἐστιν, ὅτι θεὸς ὢν καὶ τῆς μακαρίας καὶ ἀκηράτου οὐσίας ἐκείνης ἴστε δὲ ὅσον τὸ μέσον θεοῦ πρὸς ἀνθρώπους κατηξίωσε πρὸς τὴν ἡμετέραν φύσιν ἐλθεῖν· καὶ τὸν πατρῷον οἶκον ἀφεὶς οὐ τῇ μεταβάσει, ἀλλὰ τῇ κατὰ τὴν σάρκα οἰκονομίᾳ πρὸς τὴν νύμφην ἔδραμε. τοῦτο γοῦν καὶ αὐτὸς ὁ μακάριος Παῦλος εἰδὼς καὶ θαυμάσας τῆς κηδεμονίας καὶ τῆς τιμῆς τὴν ὑπερβολὴν ἀνέκραγε μέγα καὶ εἶπεν· ἀντὶ τούτου καταλείψει ἄνθρωπος τὸν πατέρα αὑτοῦ καὶ τὴν μητέρα αὑτοῦ, καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὑτοῦ. τὸ μυστήριον τοῦτο μέγα ἐστίν· ἐγὼ δὲ λέγω εἰς Χριστὸν καὶ εἰς τὴν ἐκκλησίαν.",
+              "it": "Ma nel caso di Cristo e della Chiesa, ecco il prodigio: pur essendo Dio e appartenendo a quella natura beata e incontaminata, sapete bene quale distanza intercorre fra Dio e gli uomini, si è degnato di venire alla nostra natura. E, lasciata la casa paterna, non mediante uno spostamento, ma nell’economia dell’incarnazione, è corso incontro alla sposa. Proprio questo il beato Paolo, conoscendo e ammirando la grandezza di tanta sollecitudine e di tanto onore, proclamò ad alta voce: «Per questo l’uomo lascerà suo padre e sua madre e si unirà a sua moglie. Questo mistero è grande; io lo dico in riferimento a Cristo e alla Chiesa».",
+              "col": "167",
+              "sourceLines": [
+                17,
+                22
+              ],
+              "notes": [
+                "Ef 5,31–32; Gen 2,24.",
+                "οὐ τῇ μεταβάσει, ἀλλὰ τῇ κατὰ τὴν σάρκα οἰκονομίᾳ: il Verbo non abbandona spazialmente il Padre, ma viene a noi attraverso l’incarnazione."
+              ]
+            },
+            {
+              "id": "s1-4",
+              "gr": "Καὶ τί θαυμαστόν, εἰ πρὸς τὴν νύμφην ἦλθεν, ὅπου γε καὶ τὴν ψυχὴν θεῖναι ὑπὲρ αὐτῆς οὐ παρῃτήσατο; καίτοι γε οὐδεὶς νυμφίος ὑπὲρ νύμφης ψυχὴν ἔθηκεν· οὐδεὶς γάρ, οὐδεὶς ἐραστής, κἂν σφόδρα ᾖ μανικός, οὕτω τῆς ἐρωμένης περικαίεται τῆς ἑαυτοῦ, ὡς ὁ θεὸς τῆς σωτηρίας τῶν ἡμετέρων ἐφίεται ψυχῶν. κἂν ἐμπτυσθῆναι δέῃ, φησίν, κἂν ῥαπισθῆναι, κἂν εἰς αὐτὸν ἀναβῆναι τὸν σταυρόν, οὐδὲ σταυρωθῆναι παραιτήσομαι, ὥστε τὴν νύμφην λαβεῖν. ταῦτα δὲ ἔπασχε καὶ ὑπέμεινεν οὐχὶ τὸ κάλλος αὐτῆς θαυμάσας· οὐδὲν γὰρ ταύτης αἰσχρότερον οὐδὲ ἀτερπέστερον ἦν πρὸ τούτου.",
+              "it": "E che meraviglia vi è che sia venuto dalla sposa, se non ha rifiutato neppure di dare la propria vita per lei? Eppure nessuno sposo ha dato la vita per la sposa. Nessuno, nessun innamorato, per quanto ardente, arde tanto d’amore per la sua amata quanto Dio desidera la salvezza delle nostre anime. «Se anche dovrò essere coperto di sputi», dice, «se dovrò essere schiaffeggiato, se dovrò salire sulla croce stessa, non rifiuterò neppure di essere crocifisso, pur di ricevere la sposa». Questo patì e sopportò, non perché ammirasse la sua bellezza: prima di allora nulla era più brutto e sgradevole di lei.",
+              "col": "167",
+              "sourceLines": [
+                23,
+                28
+              ],
+              "notes": [
+                "ψυχὴν θεῖναι: dare la vita, cfr. Gv 10,11; 15,13.",
+                "Il discorso diretto è una rappresentazione retorica dell’amore di Cristo, non una citazione evangelica letterale."
+              ]
+            },
+            {
+              "id": "s1-5",
+              "gr": "ἄκουσον γοῦν, πῶς ὁ Παῦλος τὴν ἀμορφίαν αὐτῆς καὶ τὴν αἰσχρότητα διαγράφει· ἦμεν γάρ ποτε καὶ ἡμεῖς ἀνόητοι, ἀπειθεῖς, πλανώμενοι, δουλεύοντες ἐπιθυμίαις καὶ ἡδοναῖς ποικίλαις, στυγητοί, μισοῦντες ἀλλήλους. ἀλλήλους ἐμισοῦμεν τοσαύτη τῆς κακίας ἦν ἡ ὑπερβολή, ὁ δὲ θεὸς ἡμᾶς τοὺς ἀλλήλους μισοῦντας οὐκ ἐμίσησεν, ἀλλὰ τοὺς ἐν αἰσχρότητι τοσαύτῃ, τοὺς ἐν ἀμορφίᾳ ὄντας ψυχῆς, τούτους διέσωσε. καὶ ἐλθὼν καὶ εὑρὼν τὴν μέλλουσαν αὐτῷ νυμφαγωγεῖσθαι γυμνὴν καὶ ἀσχημονοῦσαν ἱμάτιον αὐτὴν περιέβαλε καθαρὸν καὶ οὗ τὴν λαμπρότητα καὶ τὴν δόξαν οὐδεὶς οὐ λόγος οὐ νοῦς παραστῆσαι δυνήσεται. πῶς εἴπω; ὡς ἱμάτιον ἑαυτὸν ἡμῖν περιέβαλεν· ὅσοι γὰρ εἰς Χριστὸν ἐβαπτίσθητε, Χριστὸν ἐνεδύσασθε.",
+              "it": "Ascolta dunque come Paolo descrive la sua deformità e la sua bruttezza: «Anche noi un tempo eravamo insensati, disobbedienti, erranti, schiavi di desideri e piaceri diversi, odiosi e pieni di odio gli uni per gli altri». Ci odiavamo a vicenda, tanto era grande la malvagità. Dio, invece, non odiò noi che ci odiavamo a vicenda, ma salvò proprio noi, che eravamo in così grande bruttura e deformità dell’anima. Venuto e trovata nuda e indecorosa colei che stava per prendere in sposa, la rivestì di una veste pura, il cui splendore e la cui gloria nessuna parola né mente potrà rappresentare. Come dirlo? Ci rivestì di sé stesso come di una veste: «Quanti siete stati battezzati in Cristo, vi siete rivestiti di Cristo».",
+              "col": "167–168",
+              "sourceLines": [
+                29,
+                35
+              ],
+              "notes": [
+                "Tt 3,3; Gal 3,27.",
+                "La veste non è semplicemente un segno esterno: nel battesimo è Cristo stesso il rivestimento del credente."
+              ]
+            },
+            {
+              "id": "s1-6",
+              "gr": "τοῦτο τὸ ἱμάτιον ἄνωθεν ἰδὼν προφητικοῖς ὀφθαλμοῖς ὁ Δαυὶδ ἐβόα καὶ ἔλεγε· παρέστη ἡ βασίλισσα ἐκ δεξιῶν σου. βασίλισσα ἀθρόον γέγονεν ἡ πτωχὴ καὶ ἀπερριμμένη καὶ πλησίον ἕστηκε τοῦ βασιλέως, καὶ καθάπερ νυμφίον καὶ νύμφην ἐν ἱερᾷ παστάδι ἑστῶτας οὕτω δείκνυσι τὴν Ἐκκλησίαν καὶ τὸν Χριστὸν ὁ προφήτης· ἐν ἱματισμῷ διαχρύσῳ περιβεβλημένη, πεποικιλμένη. ἰδοὺ καὶ τὸ ἱμάτιον εἶπέ σοι· εἶτα, ἵνα μὴ χρυσὸν ἀκούσας πρὸς τὰ αἰσθητὰ καταπέσῃς, ἀνάγει σου τὴν διάνοιαν καὶ παραπέμπει πρὸς τὴν τῶν νοητῶν θεωρίαν ἐπάγων καὶ λέγων· πᾶσα ἡ δόξα τῆς θυγατρὸς τοῦ βασιλέως ἔσωθεν.",
+              "it": "Vedendo dall’alto questa veste con occhi profetici, Davide gridava: «La regina si è posta alla tua destra». La povera e disprezzata è divenuta all’improvviso regina e sta accanto al Re; il profeta mostra così la Chiesa e Cristo come sposa e sposo che stanno nella sacra camera nuziale: «Rivestita di una veste intessuta d’oro, variamente adornata». Ecco, ti ha detto anche quale sia la veste. Poi, affinché udendo parlare d’oro tu non cada nelle realtà sensibili, innalza la tua mente e la conduce alla contemplazione delle realtà intelligibili, soggiungendo: «Tutta la gloria della figlia del re è interiore».",
+              "col": "168",
+              "sourceLines": [
+                36,
+                42
+              ],
+              "notes": [
+                "Sal 44,10.14 LXX (45 nella numerazione ebraica).",
+                "παστάς: camera nuziale; il salmo regale è letto in senso ecclesiologico.",
+                "αἰσθητά / νοητά: realtà percepibili dai sensi e realtà conoscibili spiritualmente."
+              ]
+            },
+            {
+              "id": "s1-7",
+              "gr": "βούλει καὶ τὰ ὑποδήματα αὐτῆς ἰδεῖν; οὐδὲ ταῦτα ἀπὸ αἰσθητῆς ὕλης ἐστὶν ἐρραμμένα, οὐδὲ ἀπὸ κοινῶν συγκείμενα δερμάτων, ἀλλ' ἀπὸ εὐαγγελίου καὶ εἰρήνης· ὑποδήσασθε γάρ φησι τοὺς πόδας ὑμῶν ἐν ἑτοιμασίᾳ τοῦ εὐαγγελίου τῆς εἰρήνης. θέλεις σοι δείξω καὶ τὴν ὄψιν τῆς νύμφης αὐτὴν ἀπαστράπτουσαν καὶ κάλλος ἀμήχανον ἔχουσαν, πολὺ μὲν περὶ αὐτὴν πλῆθος ἀγγέλων, ἀρχαγγέλων; πλὴν ἀλλ' ἐπιλαβώμεθα τῆς χειρὸς τοῦ νυμφαγωγοῦ Παύλου, ὃς τὸ πλῆθος διατεμὼν εἰσαγαγεῖν ἡμᾶς πρὸς αὐτὴν δυνήσεται. τί οὖν οὗτος φησίν; οἱ ἄνδρες, ἀγαπᾶτε τὰς ἑαυτῶν γυναῖκας, καθὼς καὶ ὁ Χριστὸς ἠγάπησε τὴν Ἐκκλησίαν καὶ παρέδωκεν ἑαυτὸν ὑπὲρ αὐτῆς, ἵνα αὐτὴν ἁγιάσῃ καθαρίσας τῷ λουτρῷ τοῦ ὕδατος ἐν ῥήματι.",
+              "it": "Vuoi vedere anche i suoi calzari? Neppure questi sono cuciti con materia sensibile né composti di comuni pelli, ma di Vangelo e di pace: «Calzate i vostri piedi con la prontezza del Vangelo della pace». Vuoi che ti mostri anche il volto della sposa, tutto splendente e dotato di bellezza indicibile, con una grande moltitudine di angeli e arcangeli intorno a lei? Prendiamo dunque per mano Paolo, che accompagna la sposa, e che, aprendosi un varco nella folla, potrà introdurci presso di lei. Che cosa dice dunque? «Mariti, amate le vostre mogli come Cristo ha amato la Chiesa e ha consegnato sé stesso per lei, per santificarla, purificandola con il lavacro dell’acqua nella parola».",
+              "col": "168",
+              "sourceLines": [
+                43,
+                49
+              ],
+              "notes": [
+                "Ef 6,15; 5,25–26.",
+                "νυμφαγωγός: colui che accompagna la sposa; l’apostolo guida gli ascoltatori alla comprensione del mistero."
+              ]
+            },
+            {
+              "id": "s1-8",
+              "gr": "εἶδες αὐτῆς τὸ σῶμα καθαρὸν καὶ φαιδρόν; εἶδες ὡραίαν ὑπὲρ τὰς ἡλιακὰς ἀστράπτουσαν ἀκτῖνας· εἶτα ἐπάγει, ἵνα ᾖ ἁγία καὶ ἄμωμος, μὴ ἔχουσα σπῖλον ἢ ῥυτίδα ἤ τι τῶν τοιούτων. εἶδες αὐτὸ τῆς νεότητος τὸ ἄνθος, αὐτὴν τῆς ἡλικίας τὴν ἀκμήν; βούλει καὶ τὸ ὄνομα αὐτῆς μαθεῖν; πιστὴ καλεῖται καὶ ἁγία. Παῦλος γάρ φησιν ἀπόστολος Χριστοῦ Ἰησοῦ τοῖς ἁγίοις τοῖς οὖσιν ἐν Ἐφέσῳ καὶ πιστοῖς ἐν Χριστῷ Ἰησοῦ.",
+              "it": "Hai visto il suo corpo puro e splendente? L’hai vista bella, raggiante più dei raggi del sole? Poi aggiunge: «Perché sia santa e immacolata, senza macchia né ruga né alcunché di simile». Hai visto il fiore stesso della giovinezza, il vigore della sua età? Vuoi conoscere anche il suo nome? È chiamata fedele e santa. Paolo infatti dice: «Apostolo di Cristo Gesù, ai santi che sono a Efeso e ai fedeli in Cristo Gesù».",
+              "col": "168–169",
+              "sourceLines": [
+                50,
+                56
+              ],
+              "notes": [
+                "Ef 5,27; 1,1.",
+                "πιστή e ἁγία: fedele e santa, attributi ecclesiali dai quali l’oratore passa al nome dei battezzati."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "label": "§ 2",
+          "title": "Gli occhi della fede e il mistero del battesimo",
+          "range": "Varia Graeca Sacra, pp. 169–170",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s2-1",
+              "gr": "Ἀλλὰ τὸ ὄνομα τῆς νύμφης ἀκούσας ἀνέμνησα ἐμαυτὸν ὀφλήματος παλαιοῦ· καὶ γὰρ ἤμην ὑποσχόμενος ὑμῖν, τίνος ἕνεκεν πιστοὶ λεγόμεθα. τίνος οὖν ἕνεκεν λεγόμεθα; πράγματα ἐπιστεύθημεν οἱ πιστοί, ἅπερ οἱ τοῦ σώματος ἡμῶν ὀφθαλμοὶ ἰδεῖν οὐ δύνανται· οὕτως ἔστι μεγάλα καὶ φρικώδη καὶ τὴν φύσιν ὑπερβαίνει τὴν ἡμετέραν. οὔτε γὰρ λογισμὸς εὑρεῖν οὔτε λόγος ἀνθρώπινος ἑρμηνεῦσαι αὐτὰ δυνήσεται, μόνη δὲ ἡ τῆς πίστεως οἶδεν αὐτὰ διδασκαλία καλῶς.",
+              "it": "Ma udendo il nome della sposa mi sono ricordato di un vecchio debito: vi avevo infatti promesso di spiegarvi perché siamo chiamati fedeli. Perché dunque siamo chiamati così? A noi fedeli sono state affidate realtà che gli occhi del nostro corpo non possono vedere: tanto sono grandi e tremende, e superano la nostra natura. Né il ragionamento potrà scoprirle, né una parola umana interpretarle: soltanto l’insegnamento della fede le conosce bene.",
+              "col": "169",
+              "sourceLines": [
+                57,
+                62
+              ],
+              "notes": [
+                "πιστοί / ἐπιστεύθημεν: gioco sulla radice di πιστεύω, credere e affidare; i fedeli sono coloro ai quali sono affidati i misteri."
+              ]
+            },
+            {
+              "id": "s2-2",
+              "gr": "διὰ τοῦτο διπλοῦς ἡμῖν ἐποίησεν ὀφθαλμοὺς ὁ θεός, τοὺς μὲν τῆς σαρκός, τοὺς δὲ τῆς πίστεως. ὅταν εἰσέλθῃς εἰς τὴν ἱερὰν μυσταγωγίαν, οἱ μὲν ὀφθαλμοὶ τῆς σαρκὸς τὸ ὕδωρ ὁρῶσιν, οἱ δὲ ὀφθαλμοὶ τῆς πίστεως τὸ πνεῦμα βλέπουσι· κἀκεῖνοι μὲν τὸ σῶμα θεωροῦσι βαπτιζόμενον, οὗτοι δὲ τὸν παλαιὸν ἄνθρωπον θαπτόμενον· ἐκεῖνοι τὴν σάρκα λουομένην, οὗτοι τὴν ψυχὴν καθαιρομένην· ἐκεῖνοι τὸ σῶμα ἀναβαῖνον ἀπὸ τῶν ὑδάτων, οὗτοι τὸν καινὸν ἄνθρωπον καὶ ἀποστίλβοντα βλέπουσιν ἀναβαίνοντα ἀπὸ τῆς ἱερᾶς ταύτης καθάρσεως.",
+              "it": "Per questo Dio ci ha dato due paia di occhi, quelli della carne e quelli della fede. Quando entri nella sacra mistagogia, gli occhi della carne vedono l’acqua, quelli della fede vedono lo Spirito. I primi osservano il corpo che viene battezzato, i secondi l’uomo vecchio che viene sepolto; quelli la carne lavata, questi l’anima purificata; quelli il corpo che risale dalle acque, questi l’uomo nuovo e splendente che risale da questa sacra purificazione.",
+              "col": "169",
+              "sourceLines": [
+                63,
+                67
+              ],
+              "notes": [
+                "μυσταγωγία: introduzione e partecipazione ai misteri sacramentali.",
+                "Rm 6,3–6; Ef 4,22–24: sepoltura dell’uomo vecchio e nascita dell’uomo nuovo."
+              ]
+            },
+            {
+              "id": "s2-3",
+              "gr": "κἀκεῖνοι μὲν τὸν ἱερέα βλέπουσιν ἄνωθεν ἐπιτιθέντα τὴν χεῖρα τὴν δεξιὰν καὶ τῆς κεφαλῆς ἁπτόμενον, οὗτοι δὲ τὸν ἀρχιερέα τὸν μέγαν ἐκ τῶν οὐρανῶν θεωροῦσι τὴν δεξιὰν τὴν ἀόρατον ἐκτείνοντα καὶ τῆς κεφαλῆς ἁπτόμενον· οὐ γὰρ ἄνθρωπός ἐστιν ὁ τότε βαπτίζων, ἀλλ' αὐτὸς ὁ μονογενὴς τοῦ θεοῦ παῖς. καὶ ὅπερ ἐπὶ τῆς δεσποτικῆς ἐγένετο σαρκός, τοῦτο καὶ ἐπὶ τῆς ἡμετέρας γίνεται· καθάπερ γὰρ ἐκείνην τῷ μὲν δοκεῖν Ἰωάννης ἀπὸ τῆς κεφαλῆς κατεῖχεν, ὁ δὲ θεὸς λόγος εἰς τὰ Ἰορδάνεια ῥεῖθρα κατῆγε καὶ ἐβάπτιζε καὶ ἄνωθεν ἡ πατρικὴ φωνὴ λέγουσα, οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, οὕτω καὶ τὸ πνεῦμα τὸ ἅγιον διὰ τῆς ἐπιφοιτήσεως. τοῦτο καὶ ἐπὶ τῆς σῆς γίνεται σαρκός· εἰς γὰρ ὄνομα πατρὸς καὶ υἱοῦ καὶ ἁγίου πνεύματος τὸ βάπτισμα γίνεται. διὰ τοῦτο καὶ Ἰωάννης ἔλεγε παιδεύων ἡμᾶς, ὅτι οὐκ ἄνθρωπος ἡμᾶς βαπτίζει, ἀλλ' ὁ θεός·",
+              "it": "I primi vedono il sacerdote che dall’alto impone la mano destra e tocca il capo; i secondi contemplano il grande Sommo Sacerdote che dai cieli stende la destra invisibile e tocca il capo. Non è infatti un uomo che allora battezza, ma il Figlio unigenito di Dio stesso. E quello che avvenne nella carne del Signore avviene anche nella nostra. Come infatti, secondo le apparenze, Giovanni teneva quella carne per il capo, ma era Dio Verbo a farla scendere nelle correnti del Giordano e a battezzarla, e dall’alto si udiva la voce del Padre: «Questi è il Figlio mio amato», e così pure lo Spirito Santo mediante la sua discesa, lo stesso avviene anche nella tua carne. Il battesimo si compie infatti nel nome del Padre, del Figlio e dello Spirito Santo. Per questo anche Giovanni diceva, istruendoci, che non è un uomo a battezzarci, ma Dio.",
+              "col": "169–170",
+              "sourceLines": [
+                68,
+                74
+              ],
+              "notes": [
+                "ἀρχιερεύς: Cristo, il grande Sommo Sacerdote; cfr. Eb 4,14.",
+                "Mt 3,16–17; 28,19. Il battesimo del Signore illumina il carattere trinitario dell’iniziazione cristiana."
+              ]
+            },
+            {
+              "id": "s2-4",
+              "gr": "ὀπίσω μου ἔρχεται ὁ ἰσχυρότερός μου, οὗ οὐκ εἰμὶ ἱκανὸς λῦσαι τὸν ἱμάντα τοῦ ὑποδήματος αὐτοῦ. αὐτὸς ὑμᾶς βαπτίσει ἐν πνεύματι ἁγίῳ καὶ πυρί. διὰ τοῦτο καὶ ὁ ἱερεὺς βαπτίζων οὐ λέγει Βαπτίζω τὸν δεῖνα, ἀλλὰ Βαπτίζεται ὁ δεῖνα εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος, δεικνὺς ὅτι οὐκ αὐτός ἐστιν ὁ βαπτίζων, ἀλλ' ὁ πατὴρ καὶ ὁ υἱὸς καὶ τὸ πνεῦμα τὸ ἅγιον, ὧν καὶ τὸ ὄνομα ἐπικέκληται.",
+              "it": "«Dietro di me viene colui che è più forte di me, al quale non sono degno di sciogliere il legaccio del calzare. Egli vi battezzerà in Spirito Santo e fuoco». Perciò anche il sacerdote, quando battezza, non dice: «Io battezzo il tale», ma: «Il tale è battezzato nel nome del Padre e del Figlio e dello Spirito Santo», mostrando che non è lui a battezzare, ma il Padre, il Figlio e lo Spirito Santo, il cui nome è stato invocato.",
+              "col": "170",
+              "sourceLines": [
+                75,
+                77
+              ],
+              "notes": [
+                "Lc 3,16; Mc 1,7–8; Mt 3,11.",
+                "Βαπτίζεται: formula passiva, ancora caratteristica del rito bizantino. Il sacerdote è ministro dell’azione divina."
+              ]
+            },
+            {
+              "id": "s2-5",
+              "gr": "διὰ τοῦτο καὶ ἡ σήμερον ἡμῶν ἀπαγγελία πίστις λέγεται, καὶ οὐδὲν ἕτερον ὑμῖν ἐπιτρέπομεν εἰπεῖν πρότερον, ἕως ἂν εἴπητε ὅτι Πιστεύω. τὸ ῥῆμα τοῦτο θεμέλιος ἄσειστος, οἰκοδομὴν ἔχων ἄνωθεν ἀσάλευτον. διὰ τοῦτο καὶ Παῦλος φησί· πιστεῦσαι γὰρ δεῖ τὸν προσερχόμενον τῷ θεῷ, ὅτι ἔστι. διὰ τοῦτο καὶ σὺ προσερχόμενος τῷ θεῷ πρῶτον πιστεύεις καὶ τότε τοῦτο φθέγγει τὸ ῥῆμα· ἐὰν γὰρ μὴ τοῦτο ᾖ, οὐδὲν τῶν ἄλλων οὔτε εἰπεῖν οὔτε νοῆσαι δύνασαι.",
+              "it": "Per questo anche la nostra professione di oggi è chiamata fede, e non vi permettiamo di dire altro prima di aver pronunciato: «Credo». Questa parola è un fondamento che non vacilla, sul quale poggia una costruzione incrollabile. Perciò anche Paolo dice: «Chi si avvicina a Dio deve credere che egli esiste». Per questo anche tu, avvicinandoti a Dio, prima credi e poi pronunci questa parola: senza di essa non puoi né dire né comprendere alcuna delle altre cose.",
+              "col": "170",
+              "sourceLines": [
+                78,
+                83
+              ],
+              "notes": [
+                "Πιστεύω: il verbo in prima persona introduce la confessione della fede.",
+                "Eb 11,6, attribuita a Paolo secondo la tradizione antica."
+              ]
+            },
+            {
+              "id": "s2-6",
+              "gr": "καὶ ἵνα τὴν ἄρρητον ἐκείνην καὶ ἀμάρτυρον παραλείπω γέννησιν, ταύτην τὴν κάτω γενομένην, ἧς πολλοὶ μάρτυρες ἐγένοντο, παραγαγὼν εἰς μέσον δι' αὐτῆς σε τῶν πραγμάτων τῆς ἀποδείξεως πιστώσομαι, ὅτι πίστεως ἄνευ οὐ δυνατὸν οὐδὲ ταύτην καταδέξασθαί ποτε. ὁ ἀχώρητος, ὁ πάντα συνέχων καὶ διακρατῶν, εἰς μήτραν ἦλθε παρθενικήν· πῶς, εἰπέ μοι, καὶ τίνι τρόπῳ; ἀποδεῖξαι μὲν οὐκ ἔστιν· ἂν δὲ ἐπὶ τὴν πίστιν ἔλθῃς, ἐκείνη σε πληροφορῆσαι δυνήσεται·",
+              "it": "E per lasciare da parte quella generazione ineffabile e senza testimoni, prenderò in considerazione quella avvenuta quaggiù, di cui furono molti testimoni; attraverso di essa ti convincerò, mediante la prova dei fatti, che senza fede neppure questa si può mai accogliere. Colui che non può essere contenuto, che tiene unite e sostiene tutte le cose, è entrato in un grembo verginale. Come, dimmi, e in quale modo? Non è possibile dimostrarlo; ma se ricorrerai alla fede, essa potrà dartene piena certezza.",
+              "col": "170",
+              "sourceLines": [
+                84,
+                88
+              ],
+              "notes": [
+                "La distinzione fra generazione ineffabile ed evento terreno allude alla generazione eterna del Figlio e all’incarnazione.",
+                "ἀχώρητος: colui che nessuno spazio può contenere."
+              ]
+            },
+            {
+              "id": "s2-7",
+              "gr": "τὰ γὰρ ὑπερβαίνοντα τῶν ἡμετέρων λογισμῶν τὴν ἀσθένειαν τῇ τῆς πίστεως ἐπιτρέπειν διδασκαλίᾳ χρή. τοῦτον τὸν τρόπον τῆς γεννήσεως οὔτε Ματθαῖος οἶδεν αὐτὸς ὁ γράψας. ὅτι μὲν γὰρ εὑρέθη ἐν γαστρὶ ἔχουσα ἐκ πνεύματος ἁγίου εἶπεν, τὸν δὲ τρόπον οὐκ ἐδίδαξεν. οὔτε Γαβριὴλ ἐπίσταται, καὶ γὰρ καὶ ἐκεῖνος τοῦτό φησι μόνον· πνεῦμα ἅγιον ἐπελεύσεται ἐπὶ σὲ καὶ δύναμις ὑψίστου ἐπισκιάσει σοι. τὸ δὲ πῶς καὶ τίνι τρόπῳ οὐδὲ αὐτὸς ἐπίσταται.",
+              "it": "Occorre infatti affidare all’insegnamento della fede ciò che supera la debolezza dei nostri ragionamenti. Neppure Matteo, che ha scritto il racconto, conosce il modo di questa nascita: ha detto che Maria fu trovata incinta per opera dello Spirito Santo, ma non ne ha spiegato il modo. Neppure Gabriele lo conosce, poiché anch’egli dice soltanto questo: «Lo Spirito Santo verrà su di te e la potenza dell’Altissimo ti coprirà con la sua ombra». Ma il come e in quale modo, neppure lui lo conosce.",
+              "col": "170",
+              "sourceLines": [
+                89,
+                94
+              ],
+              "notes": [
+                "Mt 1,18; Lc 1,35.",
+                "La fede non è sostituita da una spiegazione del meccanismo dell’incarnazione."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "label": "§ 3",
+          "title": "La rinuncia a Satana e l’adesione a Cristo",
+          "range": "Varia Graeca Sacra, pp. 171–173",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s3-1",
+              "gr": "Ἀλλὰ τὸν μὲν περὶ πίστεως λόγον τῷ διδασκάλῳ παραχωρήσομεν, καὶ ἡμῖν δὲ δυνατὸν ἐν ἑτέρῳ καιρῷ πρὸς ὑμᾶς εἰπεῖν, ὅταν πολλοὶ τῶν ἀμυήτων παρῶσιν· ἃ δὲ ἀνάγκη μόνους ἀκοῦσαι ὑμᾶς νῦν καὶ οὐ δυνατὸν ἐκείνων ἀναμεμιγμένων ὑμῖν εἰπεῖν, ταῦτα τήμερον ἀναγκαῖον εἰπεῖν. τίνα οὖν ἐστι ταῦτα; μετὰ τὴν αὔριον τῇ Παρασκευῇ, ὥρᾳ ἐνάτῃ, ἀνάγκη τινὰ ὑμᾶς ἀπαιτηθῆναι ῥήματα καὶ συνθήκας θέσθαι πρὸς τὸν δεσπότην. οὐχ ἁπλῶς δὲ ὑμᾶς οὐδὲ τὴν ἡμέραν οὐδὲ τὴν ὥραν ἀνέμνησα ταύτην· ἀλλὰ ἔστι καὶ ἀπὸ τούτων μαθεῖν τι μυστικόν.",
+              "it": "Ma lasceremo al maestro il discorso sulla fede; anche noi potremo parlarvene in un’altra occasione, quando saranno presenti molti di coloro che non sono iniziati. Oggi, invece, è necessario dire ciò che soltanto voi dovete udire ora e che non si può dire in presenza di quelli. Che cosa dunque? Dopodomani, venerdì, all’ora nona, dovrete pronunciare determinate parole e stabilire un patto con il Signore. Non vi ho ricordato senza motivo né il giorno né quest’ora: anche da essi si può apprendere qualcosa di misterioso.",
+              "col": "171",
+              "sourceLines": [
+                95,
+                100
+              ],
+              "notes": [
+                "ἀμύητοι: coloro che non sono ancora iniziati ai misteri. L’omelia distingue l’insegnamento pubblico da quello riservato ai candidati al battesimo.",
+                "Παρασκευή: venerdì, qui il Venerdì santo; l’ora nona corrisponde indicativamente alle tre del pomeriggio."
+              ]
+            },
+            {
+              "id": "s3-2",
+              "gr": "καὶ γὰρ τῇ Παρασκευῇ, ἐνάτῃ ὥρᾳ, ὁ λῃστὴς εἰς τὸν παράδεισον εἰσῆλθε καὶ τὸ σκότος κατελύθη τὸ ἀπὸ τῆς ἕκτης ὥρας ἕως τῆς ἐνάτης, καὶ τὸ αἰσθητὸν καὶ τὸ νοητὸν φῶς τότε ὑπὲρ τῆς οἰκουμένης ἀνηνέχθη θυσία· τότε γάρ φησιν ὁ Χριστός· πάτερ, εἰς χεῖράς σου παραθήσομαι τὸ πνεῦμά μου. τότε τὸν ἥλιον τῆς δικαιοσύνης ἰδὼν ἀπὸ τοῦ σταυροῦ λάμποντα ὁ αἰσθητὸς οὗτος ἥλιος τὰς ἀκτῖνας ἀπέστρεψεν. ὅταν οὖν μέλλῃς εἰσάγεσθαι καὶ σὺ κατὰ τὴν ἐνάτην ὥραν, ἀναμιμνήσκου καὶ σὺ τοῦ μεγέθους τῶν κατορθωμάτων καὶ τὰς δωρεὰς ἀρίθμει ταύτας παρὰ σαυτῷ, καὶ οὐκ ἔσῃ λοιπὸν ἐπὶ τῆς γῆς, ἀλλὰ διαναστήσῃ καὶ τῶν οὐρανῶν αὐτῶν ἐπιλήψῃ τῇ ψυχῇ.",
+              "it": "Infatti, il venerdì, all’ora nona, il ladrone entrò in paradiso, si dissolsero le tenebre durate dall’ora sesta all’ora nona e allora la luce sensibile e quella intelligibile furono offerte in sacrificio per il mondo. Allora infatti Cristo dice: «Padre, nelle tue mani affiderò il mio spirito». Allora questo sole sensibile, vedendo il Sole di giustizia splendere dalla croce, distolse i suoi raggi. Quando dunque anche tu starai per essere introdotto all’ora nona, ricordati anche tu della grandezza di quanto è stato compiuto, enumera fra te questi doni e non sarai più sulla terra, ma ti leverai e con l’anima raggiungerai i cieli stessi.",
+              "col": "171",
+              "sourceLines": [
+                101,
+                105
+              ],
+              "notes": [
+                "Lc 23,39–46; Sal 30,6 LXX (31,5 nella numerazione ebraica); Mal 3,20 (4,2 in altre numerazioni).",
+                "La formulazione del passo sulla luce sensibile e intelligibile è testualmente ardua; la resa segue l’ordine della trascrizione, da ricollazionare sul facsimile."
+              ]
+            },
+            {
+              "id": "s3-3",
+              "gr": "δεῖ τοίνυν εἰσαχθέντας ὑμᾶς τότε κοινῇ πάντας καὶ γὰρ καὶ τοῦτο παρατήρει, ὅτι πάντα κοινῇ δίδοται πᾶσιν ὑμῖν, ἵνα μήτε ὁ πλούσιος ὑπερίδῃ τοῦ πένητος, μήτε ὁ πένης ἔλαττον ἔχειν τι τοῦ πλουσίου νομίζῃ· ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε ἄρσεν οὔτε θῆλυ, οὐ Σκύθης, οὐ Βάρβαρος, οὐκ Ἰουδαῖος, οὐχ Ἕλλην· οὐχ ἡλικίας δὲ μόνον καὶ φύσεως, ἀλλὰ καὶ ἀξίας πάσης ἀνωμαλία ἀνῄρηται· ἓν πᾶσιν ἀξίωμα, μία δωρεά, εἷς ἀδελφότητος ἡμῖν σύνδεσμος, ἡ αὐτὴ χάρις, δεῖ τοίνυν εἰσαχθέντας ὑμᾶς τότε κοινῇ κλῖναι γόνυ πάντας, οὐκ ὀρθοὺς ἑστάναι, καὶ τὰς χεῖρας ἀνατείναντας εἰς τὸν οὐρανὸν εὐχαριστῆσαι τῷ θεῷ τῆς δωρεᾶς ἕνεκεν ταύτης.",
+              "it": "Dovrete allora essere introdotti tutti insieme. E osserva anche questo: tutto viene dato in comune a tutti voi, affinché il ricco non disprezzi il povero e il povero non creda di avere qualcosa di meno del ricco. In Cristo Gesù non vi è né maschio né femmina, né scita né barbaro, né giudeo né greco. È stata soppressa ogni disparità non soltanto di età e di condizione naturale, ma anche di dignità. Un’unica dignità per tutti, un unico dono, un solo vincolo di fraternità, la medesima grazia. Dovrete dunque, introdotti tutti insieme, piegare tutti le ginocchia, non stare in piedi, e tendendo le mani al cielo ringraziare Dio per questo dono.",
+              "col": "171",
+              "sourceLines": [
+                106,
+                109
+              ],
+              "notes": [
+                "Gal 3,28 e Col 3,11, accostati liberamente.",
+                "ἀξίωμα: dignità; l’identità battesimale comune supera le gerarchie sociali."
+              ]
+            },
+            {
+              "id": "s3-4",
+              "gr": "ἐπὶ γόνυ δὲ οἱ ἱεροὶ κελεύουσι κεῖσθαι νόμοι, ὥστε καὶ διὰ τοῦ σχήματος ὁμολογῆσαι τὴν δεσποτείαν. ὅτι γὰρ τὸ γόνυ κάμψαι τῶν τὴν δουλείαν ὁμολογούντων ἐστίν, ἄκουσον τί φησιν ὁ Παῦλος· ὅτι αὐτῷ κάμψει πᾶν γόνυ ἐπουρανίων καὶ ἐπιγείων καὶ καταχθονίων. κλίναντας οὖν τὰ γόνατα κελεύουσι λέγειν μυσταγωγοῦντες ταῦτα τὰ ῥήματα· Ἀποτάσσομαί σοι. Σατανᾶ.",
+              "it": "Le sacre norme ordinano di stare in ginocchio, affinché anche mediante l’atteggiamento del corpo si confessi la signoria di Dio. Che piegare il ginocchio sia proprio di coloro che riconoscono di essere servi, ascolta che cosa dice Paolo: «Davanti a lui si piegherà ogni ginocchio nei cieli, sulla terra e negli inferi». Dopo aver piegato le ginocchia, coloro che vi introducono ai misteri vi ordinano di pronunciare queste parole: «Rinuncio a te, Satana».",
+              "col": "171–172",
+              "sourceLines": [
+                110,
+                115
+              ],
+              "notes": [
+                "Fil 2,10.",
+                "ἀποτάσσομαί σοι: mi separo da te, rinuncio a te; formula della rinuncia battesimale."
+              ]
+            },
+            {
+              "id": "s3-5",
+              "gr": "Δακρῦσαί μοι νῦν ἐπῆλθε καὶ συνεχύθην τὴν διάνοιαν καὶ πικρὸν ἐστέναξα. τίνος ἕνεκεν ἀνεμνήσθην τῆς ἱερᾶς ἑσπέρας ἐκείνης, καθ' ἣν τὴν μακαρίαν ταύτην κατηξιώθην ἀφεῖναι φωνήν, καθ' ἣν ἐπὶ τὴν φρικώδη καὶ ἁγίαν μυσταγωγίαν ἠγόμην; ἀνεμνήσθην τῆς τότε καθαρότητος καὶ τῶν ἁμαρτημάτων, ὅσα μετ' ἐκείνην εἰς τὴν παροῦσαν ἡμέραν συνέλεξα. καθάπερ οὖν γυναικῶν ὅσαι περ ἂν ἀπὸ πλούτου καὶ εὐπορίας εἰς πτωχείαν τὴν ἐσχάτην κατενεχθῶσιν, ὁρῶσαι κόρας ἑτέρας νυμφευομένας καὶ εὐπόροις διδομένας νυμφίοις καὶ πολλῆς ἀπολαυούσας τιμῆς καὶ μετὰ θεραπείας καὶ πομπῆς ἀπαγομένας ἀλγοῦσι καὶ ὀδυνῶνται, οὐ τοῖς ἀλλοτρίοις φθονοῦσαι καλοῖς, ἀλλ' ἐν ταῖς ἑτέρων εὐπραγίαις ἀκριβέστερον τὰς ἑαυτῶν καταμανθάνουσαι συμφοράς, τοιοῦτον δή τι καὶ αὐτὸς πέπονθα νῦν. ἀλλ' ἵνα μὴ τὰ ἐμαυτοῦ διηγούμενος κακὰ νῦν ἐπὶ τὸ σκυθρωπότερον τὸν λόγον ἀγάγω, φέρε πρὸς ὑμᾶς ἐπανέλθωμεν πάλιν.",
+              "it": "Mi è venuta ora voglia di piangere, sono turbato nell’animo e ho sospirato amaramente. Perché mi sono ricordato di quella sacra sera in cui fui ritenuto degno di pronunciare questa beata formula, in cui ero condotto alla tremenda e santa mistagogia? Mi sono ricordato della purezza di allora e dei peccati che da quel momento sino a oggi ho accumulato. Come le donne cadute dalla ricchezza e dall’agiatezza nell’estrema povertà, vedendo altre fanciulle andare spose a uomini ricchi, godere di grandi onori ed essere accompagnate con seguito e corteo, provano dolore e sofferenza, non perché invidino i beni altrui, ma perché nella prosperità delle altre riconoscono più chiaramente le proprie disgrazie, così anch’io mi trovo ora a provare qualcosa di simile. Ma per non rendere il discorso più triste raccontando i miei mali, torniamo di nuovo a voi.",
+              "col": "172",
+              "sourceLines": [
+                116,
+                120
+              ],
+              "notes": [
+                "Testimonianza autobiografica: il predicatore ricorda il proprio battesimo, contrapponendo alla purezza ricevuta la coscienza delle colpe successive."
+              ]
+            },
+            {
+              "id": "s3-6",
+              "gr": "Ἀποτάσσομαί σοι, Σατανᾶ. τί γέγονε; τί τὸ ξένον καὶ παράδοξον; ὁ δεδοικώς, ὁ τρέμων κατεξανέστης τοῦ τυράννου; καταφρονεῖς αὐτοῦ τῆς ὠμότητος; τίς σε εἰς τοσαύτην ἀπόνοιαν ἐπῆρε; πόθεν σοι τὸ θαρρεῖν ἐγένετο; Ὅπλον ἔχω, φησίν, ἰσχυρόν. ποῖον ὅπλον, ποίαν συμμαχίαν; εἰπέ μοι. Συντάσσομαί σοι, Χριστέ, φησί· διὰ τοῦτο θαρρῶ καὶ κατεξανίσταμαι· ἰσχυρὰν γὰρ ἔχω καταφυγήν. αὕτη με τοῦ δαίμονος ἐποίησεν ἀνώτερον, τὸν πρὸ τούτου δεδοικότα καὶ τρέμοντα.",
+              "it": "«Rinuncio a te, Satana». Che cosa è accaduto? Che cosa c’è di strano e sorprendente? Tu che avevi timore e tremavi, sei insorto contro il tiranno? Disprezzi la sua crudeltà? Chi ti ha spinto a tanta audacia? Da dove ti viene questo coraggio? «Ho un’arma potente», risponde. Quale arma, quale alleanza? Dimmelo. «Mi unisco a te, Cristo», dice. Per questo ho coraggio e insorgo: ho infatti un rifugio potente. Esso ha reso me, che prima avevo paura e tremavo, superiore al demonio.",
+              "col": "172",
+              "sourceLines": [
+                121,
+                134
+              ],
+              "notes": [
+                "συντάσσομαί σοι, Χριστέ: mi schiero con te, mi unisco a te, Cristo; risposta positiva alla rinuncia.",
+                "L’immagine militare esprime il mutamento di appartenenza e la fiducia nella protezione di Cristo."
+              ]
+            },
+            {
+              "id": "s3-7",
+              "gr": "διὰ τοῦτο οὐχὶ αὐτῷ μόνῳ, ἀλλὰ καὶ πάσῃ αὐτοῦ ἀποτάσσομαι τῇ πομπῇ. πομπὴ δὲ διαβόλου πᾶν εἶδος ἁμαρτίας ἐστί, θέατρα παρανομίας, ἱπποδρομίαι, συνέδρια γέλωτος καὶ αἰσχρολογίας γέμοντα· πομπὴ διαβόλου οἰωνισμοὶ καὶ μαντεῖαι, κληδόνες καὶ παρατηρήσεις καιρῶν, καὶ σύμβολα καὶ περίαπτα καὶ ἐπῳδαί. θαυμαστὸν περίαπτον ὁ σταυρὸς ἔχει καὶ μεγίστην ἐπῳδήν, καὶ μακαρία ἡ ψυχὴ ἡ λέγουσα τὸ ὄνομα Ἰησοῦ Χριστοῦ τοῦ σταυρωθέντος· τοῦτο κάλεσον καὶ πᾶν νόσημα φεύξεται, πᾶσα ἐπιβουλὴ παραχωρήσει σοι σατανική.",
+              "it": "Per questo rinuncio non soltanto a lui, ma anche a tutta la sua pompa. La pompa del diavolo è ogni specie di peccato: teatri di dissolutezza, corse di cavalli, riunioni piene di risa e di discorsi osceni. Pompa del diavolo sono gli auspici e le divinazioni, i presagi tratti dalle parole e l’osservazione dei momenti propizi, i segni, gli amuleti e gli incantesimi. La croce possiede un meraviglioso talismano e un potentissimo incantesimo, e beata è l’anima che pronuncia il nome di Gesù Cristo crocifisso. Invoca questo nome e ogni infermità fuggirà, ogni insidia satanica si allontanerà da te.",
+              "col": "172–173",
+              "sourceLines": [
+                135,
+                139
+              ],
+              "notes": [
+                "πομπή: corteo, apparato, pompa; espressione delle formule di rinuncia.",
+                "περίαπτον / ἐπῳδή: amuleto e incantesimo. Crisostomo riprende retoricamente le parole appena condannate, contrapponendovi la croce e l’invocazione di Cristo; non prescrive un procedimento magico."
+              ]
+            },
+            {
+              "id": "s3-8",
+              "gr": "τούτων οὖν μέμνησο τῶν ῥημάτων· αὗται αἱ συνθῆκαι πρὸς τὸν νυμφίον εἰσί. καθάπερ γὰρ ἐπὶ τῶν γάμων τὰ τῶν ἕδνων καὶ τῆς φερνῆς ἀνάγκη συντελεῖσθαι γραμματεῖα, οὕτω καὶ νῦν πρὸ τῶν γάμων γίνεται· γυμνήν σε εὗρε καὶ πτωχὴν καὶ ἀσχημονοῦσαν, καὶ οὐ παρέδραμε· τῆς προαιρέσεώς σου γὰρ δεῖται μόνης. ἀντὶ προικὸς τοίνυν ταῦτα εἰσένεγκε τὰ ῥήματα καὶ μέγαν ἡγήσεται πλοῦτον ὁ Χριστός, ἂν ταῦτα φυλάττῃς διὰ παντός· πλοῦτος γὰρ ἐκείνου τῶν ἡμετέρων ψυχῶν ἡ σωτηρία. ἄκουσον, πῶς φησιν ὁ Παῦλος· πλουτῶν εἰς πάντας καὶ ἐπὶ πάντας τοὺς ἐπικαλουμένους αὐτόν.",
+              "it": "Ricordati dunque di queste parole: esse sono i patti con lo Sposo. Come infatti per le nozze devono essere stipulati gli atti relativi ai doni nuziali e alla dote, così anche ora ciò avviene prima delle nozze. Ti ha trovata nuda, povera e indecorosa, e non è passato oltre, perché non ha bisogno che della tua libera scelta. Porta dunque queste parole in luogo della dote, e Cristo le considererà una grande ricchezza, se le custodirai sempre: la sua ricchezza, infatti, è la salvezza delle nostre anime. Ascolta come dice Paolo: «Ricco verso tutti e sopra tutti coloro che lo invocano».",
+              "col": "173",
+              "sourceLines": [
+                140,
+                148
+              ],
+              "notes": [
+                "συνθῆκαι: patti; ἕδνα e φερνή: doni nuziali e dote, termini del contesto giuridico matrimoniale.",
+                "προαίρεσις: disposizione volontaria, libera scelta; la promessa richiede di essere custodita nella vita.",
+                "Rm 10,12, nella formulazione del testo."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "label": "§ 4",
+          "title": "Il sigillo della croce, l’unzione e il fonte",
+          "range": "Varia Graeca Sacra, pp. 173–174",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s4-1",
+              "gr": "Μετὰ δὲ τὰ ῥήματα ταῦτα, μετὰ τὴν ἀποταγὴν τοῦ διαβόλου, μετὰ τὴν συνταγὴν τὴν πρὸς τὸν Χριστόν, ἅτε οἰκείους γεγενημένους λοιπὸν καὶ οὐδὲν κοινὸν ἔχοντας πρὸς ἐκεῖνον, εὐθέως, σφραγίζεσθαι κελεύει καὶ ἐπὶ τοῦ μετώπου δίδωσί σοι τὸν σταυρόν. ἐπειδὴ γὰρ εἰκὸς τὸ θηρίον ἐκεῖνο ταῦτα ἀκοῦσαν τὰ ῥήματα ἀγριωθῆναι μᾶλλον ἀναίσχυντον γάρ ἐστι καὶ αὐτῇ βούλεται ἐπιπηδῆσαι τῇ ὄψει, διὰ τοῦ χρίσματος ἐντυπῶν σου τῷ προσώπῳ τὸν σταυρὸν ἅπασαν αὐτοῦ καταστέλλει τὴν μανίαν· οὐ γὰρ τολμήσει πρὸς τοιαύτην ἀντιβλέψαι λοιπὸν ὄψιν, ἀλλ' ὥσπερ ἀκτῖνας ὁρῶν ἐκπηδώσας ἐκεῖθεν, οὕτως ἀποτυφλωθεὶς τοὺς ὀφθαλμοὺς ἄπεισιν.",
+              "it": "Dopo queste parole, dopo la rinuncia al diavolo e l’adesione a Cristo, poiché ormai siete divenuti suoi e non avete nulla in comune con quello, ordina subito che siate segnati con il sigillo e ti imprime la croce sulla fronte. Poiché infatti è verosimile che quella bestia, udite queste parole, diventi ancora più feroce, giacché è sfrontata e vuole balzare persino contro il tuo volto, imprimendoti sul viso la croce mediante l’unzione ne reprime tutta la furia. Non oserà infatti più fissare un simile volto, ma, come se di là vedesse sprizzare raggi, se ne andrà con gli occhi accecati.",
+              "col": "173",
+              "sourceLines": [
+                149,
+                151
+              ],
+              "notes": [
+                "σφραγίζεσθαι: essere sigillati, segnati; il segno appartiene al rito qui descritto prima dell’immersione.",
+                "La metafora della luce del sigillo riprende il tema battesimale dell’illuminazione."
+              ]
+            },
+            {
+              "id": "s4-2",
+              "gr": "ἐντυποῦται δὲ ὁ σταυρὸς διὰ τοῦ χρίσματος· τὸ δὲ χρῖσμα τοῦτο ἔλαιον ὁμοῦ καὶ μύρον ἐστί, μύρον μὲν ὡς νύμφην, ἔλαιον δὲ ὡς ἀθλητήν. καὶ ὅτι πάλιν οὐκ ἄνθρωπος, ἀλλ' αὐτός σε χρίει ὁ θεὸς διὰ τῆς τοῦ ἱερέως χειρός, ἄκουσον τοῦ Παύλου λέγοντος· ὁ δὲ βεβαιῶν ἡμᾶς σὺν ὑμῖν εἰς Χριστὸν καὶ χρίσας ἡμᾶς, θεός. ἐπειδὰν δὲ τοῦτο τὸ ἄλειμμα ἀλείψῃ πάντα τὰ μέλη, μετὰ ἀδείας τὸν δράκοντα κατέχειν δύνασαι καὶ οὐδὲν πείσῃ δεινόν.",
+              "it": "La croce viene impressa mediante l’unzione. Quest’unzione è insieme olio e profumo: profumo in quanto sei sposa, olio in quanto sei atleta. E che ancora una volta non sia un uomo, ma Dio stesso a ungerti per mezzo della mano del sacerdote, ascolta Paolo che dice: «Colui che ci rende saldi insieme con voi in Cristo e ci ha unti è Dio». Quando questo unguento avrà unto tutte le membra, potrai affrontare senza timore il drago e non subirai alcun male.",
+              "col": "173",
+              "sourceLines": [
+                152,
+                156
+              ],
+              "notes": [
+                "χρῖσμα, ἔλαιον, μύρον: unzione, olio e profumo; qui il rito è preparatorio al battesimo, non va identificato automaticamente con la crismazione postbattesimale odierna.",
+                "2 Cor 1,21.",
+                "L’atleta unto richiama la preparazione alla lotta nel mondo antico."
+              ]
+            },
+            {
+              "id": "s4-3",
+              "gr": "Μετὰ τὴν χρῖσιν τοίνυν ταύτην ἐπὶ τὴν κολυμβήθραν τῶν ἁγίων ὑδάτων λείπεται ἐλθεῖν. τότε ἀποδύσας σε τὸ ἱμάτιον ὁ ἱερεύς, αὐτός σε κατάγει ἐπὶ τὰ νάματα. τίνος οὖν ἕνεκεν γυμνόν; ἀναμιμνήσκει σε τῆς προτέρας γυμνότητος, ὅτε ἦς ἐν τῷ παραδείσῳ καὶ οὐκ ᾐσχύνου· ἦσαν γάρ φησιν Ἀδὰμ καὶ Εὔα γυμνοὶ καὶ οὐκ ᾐσχύνοντο, ἕως ἔλαβον τὸ τῆς ἁμαρτίας ἱμάτιον, τὸ πολλῆς γέμον αἰσχύνης. μὴ τοίνυν μηδὲ ἐνταῦθα αἰσχύνου· πολὺ γὰρ τοῦ παραδείσου βελτίων ἡ κολυμβήθρα.",
+              "it": "Dopo questa unzione rimane dunque da recarsi al fonte delle acque sante. Allora il sacerdote, spogliandoti della veste, ti conduce egli stesso giù nelle acque. Perché dunque nudo? Ti ricorda la nudità di un tempo, quando eri in paradiso e non provavi vergogna. «Adamo ed Eva erano nudi e non si vergognavano», finché non ricevettero la veste del peccato, colma di vergogna. Non vergognarti dunque neppure qui: il fonte è infatti molto migliore del paradiso.",
+              "col": "173–174",
+              "sourceLines": [
+                157,
+                163
+              ],
+              "notes": [
+                "κολυμβήθρα: vasca o fonte battesimale.",
+                "Gen 2,25; 3,7. L’antica nudità liturgica è spiegata come ritorno all’innocenza originaria."
+              ]
+            },
+            {
+              "id": "s4-4",
+              "gr": "οὐκ ἔστιν ἐνταῦθα ὄφις, ἀλλὰ Χριστός ἐστιν ἐνταῦθα μυσταγωγῶν σε πρὸς τὴν ἐξ ὕδατος καὶ πνεύματος ἀναγέννησιν. οὐκ ἔστιν ἐνταῦθα δένδρα καλὰ καὶ ὡραῖα ἰδεῖν, ἀλλ' ἔστιν ἐνταῦθα χαρίσματα πνευματικά. οὐκ ἔστιν ἐνταῦθα ξύλον γνωστὸν καλοῦ καὶ πονηροῦ, οὐδὲ νόμος καὶ ἐντολαί, ἀλλὰ χάρις καὶ δωρεαί. ἁμαρτία γὰρ ὑμῶν οὐ κυριεύσει· οὐ γάρ ἐστε ὑπὸ νόμον, ἀλλ' ὑπὸ χάριν.",
+              "it": "Qui non c’è un serpente, ma c’è Cristo, che ti introduce al mistero della rinascita dall’acqua e dallo Spirito. Qui non vi sono alberi belli e piacevoli a vedersi, ma vi sono doni spirituali. Qui non c’è l’albero della conoscenza del bene e del male, né legge e comandamenti, ma grazia e doni. «Il peccato infatti non dominerà su di voi, perché non siete sotto la legge, ma sotto la grazia».",
+              "col": "174",
+              "sourceLines": [
+                164,
+                168
+              ],
+              "notes": [
+                "Gv 3,5; Gen 2,9; Rm 6,14.",
+                "La superiorità del fonte sul paradiso è formulata come passaggio dalla condizione di Adamo alla vita nuova in Cristo."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "label": "§ 5",
+          "title": "La preghiera dei neofiti e il bacio santo",
+          "range": "Varia Graeca Sacra, pp. 174–175",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s5-1",
+              "gr": "Ἀλλ' ἐπειδὴ μετὰ τοσαύτης ἡδονῆς ἠκούσατε τῶν εἰρημένων, μίαν ὑμᾶς αἰτήσω τῆς ἡδονῆς ἀμοιβήν, ἣν καὶ παρὰ τὴν ἀρχὴν ὑμᾶς ᾔτησα. ὅταν εἰς τὴν κολυμβήθραν καταβῆτε τῶν ὑδάτων ἐκείνων, μνήσθητέ μου τῆς εὐτελείας. τοῦτο καὶ πρώην ἡμῶν ἐδεήθην, ὅτε καὶ τοῦ Ἰωσὴφ ἀνέμνησα, ὃς πρὸς τὸν ἀρχιοινοχόον ἔλεγε· μνήσθητί μου, ὅταν εὖ σοι γένηται. κἀγὼ πρὸς ὑμᾶς παρὰ τὴν ἀρχὴν εἶπον· μνήσθητέ μου, ὅταν εὖ ὑμῖν γένηται. νυνὶ δὲ οὐ λέγω μνήσθητέ μου, ὅταν εὖ ὑμῖν γένηται, ἀλλὰ μνήσθητέ μου, ἐπειδὴ εὖ ὑμῖν ἐγένετο.",
+              "it": "Ma poiché avete ascoltato con tanto piacere queste parole, vi chiederò una sola ricompensa per questo piacere, quella che vi ho chiesto anche all’inizio. Quando scenderete nel fonte di quelle acque, ricordatevi della mia miseria. Di questo vi ho pregato anche l’altro giorno, quando vi ricordai Giuseppe, che diceva al capo dei coppieri: «Ricordati di me quando ti andrà bene». Anch’io vi dissi all’inizio: «Ricordatevi di me quando vi andrà bene». Ora invece non dico: «Ricordatevi di me quando vi andrà bene», ma: «Ricordatevi di me, poiché vi è andata bene».",
+              "col": "174",
+              "sourceLines": [
+                169,
+                175
+              ],
+              "notes": [
+                "Gen 40,14.",
+                "εὐτέλεια: bassezza, umile condizione; il predicatore si affida alla preghiera dei nuovi battezzati."
+              ]
+            },
+            {
+              "id": "s5-2",
+              "gr": "κἀκεῖνος μὲν ἔλεγε· μνήσθητι, ὅτι οὐδὲν ἐποίησα κακόν. ἐγὼ δὲ λέγω· μνήσθητέ μου, ὅτι πολλὰ καὶ πονηρὰ ἐποίησα κακά. πολλὴ παρρησία πρὸς τὸν βασιλέα νῦν ὑμῖν ἅπασι· κοινοὺς ὑμᾶς πέμπομεν πρέσβεις ὑπὲρ τῆς φύσεως τῶν ἀνθρώπων· οὐ χρυσοῦν στέφανον αὐτῷ προσφέρετε, ἀλλὰ πίστεως στέφανον· μετὰ πολλῆς ὑμᾶς δέξεται εὐνοίας.",
+              "it": "E quello diceva: «Ricordati che non ho fatto nulla di male». Io invece dico: «Ricordatevi di me, perché ho commesso molti e gravi mali». Ora tutti voi avete grande franchezza davanti al Re. Vi mandiamo come ambasciatori comuni in favore della natura umana: non gli offrite una corona d’oro, ma una corona di fede. Vi accoglierà con grande benevolenza.",
+              "col": "174",
+              "sourceLines": [
+                176,
+                183
+              ],
+              "notes": [
+                "παρρησία: libertà di parola e fiducia davanti a Dio; il dono battesimale fonda l’intercessione.",
+                "πρέσβεις: ambasciatori, rappresentanti; i neofiti sono invitati a pregare per l’intera umanità."
+              ]
+            },
+            {
+              "id": "s5-3",
+              "gr": "δεήθητε τοίνυν ὑπὲρ τῆς κοινῆς ἁπάντων μητρός, ὥστε ἀσάλευτον εἶναι αὐτὴν καὶ ἄσειστον· καὶ ὑπὲρ τοῦ ἀρχιερέως, δι' οὗ τῶν χειρῶν καὶ τῆς φωνῆς τῶν ἀγαθῶν τούτων τυγχάνετε. ὑπὲρ τῶν συνεδρευόντων ἡμῖν ἱερέων πολλὰ αὐτῷ διαλέχθητε, ὑπὲρ τοῦ ἀνθρωπείου γένους, ὥστε μὴ ἡμῖν χρημάτων λοιπάδας ἀλλὰ ἁμαρτημάτων ἀφεῖναι. κοινὰ γενέσθω τὰ κατορθώματα· πολλὴ γὰρ παρρησία πρὸς τὸν δεσπότην ὑμῖν καὶ ἀπὸ φιλήματος ὑμᾶς δέξεται.",
+              "it": "Pregate dunque per la comune madre di tutti, affinché rimanga salda e incrollabile, e per il sommo sacerdote, attraverso le cui mani e la cui voce ottenete questi beni. Parlate a lungo con lui per i sacerdoti che siedono insieme a noi, per il genere umano, affinché ci condoni non i residui dei debiti di denaro, ma quelli dei peccati. Divengano comuni i frutti di ciò che avete compiuto. Grande infatti è la vostra franchezza davanti al Signore, ed egli vi accoglierà anche con un bacio.",
+              "col": "174",
+              "sourceLines": [
+                184,
+                188
+              ],
+              "notes": [
+                "La madre comune è la Chiesa; l’ἀρχιερεύς umano, distinto dall’uso cristologico precedente, qui designa il vescovo.",
+                "La metafora del debito è applicata al perdono delle colpe."
+              ]
+            },
+            {
+              "id": "s5-4",
+              "gr": "Ἀλλ' ἐπειδὴ φιλήματος ἐμνήσθην, βούλομαι καὶ περὶ τούτου νῦν ὑμῖν εἰπεῖν. ἐπειδὰν μέλλωμεν τῆς ἱερᾶς ἅπτεσθαι τραπέζης, φιλεῖν ἀλλήλους κελευόμεθα καὶ ἀσπάζεσθαι ἀσπασμὸν ἅγιον. τίνος ἕνεκεν; ἐπειδὴ τοῖς σώμασιν ἐσμὲν διῃρημένοι, τὰς ψυχὰς ἀλλήλαις συμπλέκομεν κατ' ἐκεῖνον τὸν καιρὸν διὰ τοῦ φιλήματος, ὥστε γενέσθαι τὸν σύλλογον ἡμῶν τοιοῦτον, οἷος ἦν ἐκεῖνος ὁ ἀποστολικός, ὅτε πάντων τῶν πιστευόντων ἦν ἡ καρδία καὶ ἡ ψυχὴ μία. οὕτως γὰρ δεῖ προσιέναι τοῖς ἱεροῖς μυστηρίοις συνδεδεμένους ἀλλήλοις.",
+              "it": "Ma poiché ho ricordato il bacio, voglio parlarvene ora. Quando stiamo per accostarci alla sacra mensa, ci è ordinato di baciarci a vicenda e di salutarci con un saluto santo. Per quale motivo? Poiché siamo separati nei corpi, in quel momento mediante il bacio intrecciamo fra loro le nostre anime, affinché la nostra assemblea diventi come quella degli apostoli, quando tutti i credenti avevano un solo cuore e una sola anima. Così infatti bisogna accostarsi ai sacri misteri, uniti gli uni agli altri.",
+              "col": "175",
+              "sourceLines": [
+                189,
+                193
+              ],
+              "notes": [
+                "ἱερὰ τράπεζα: sacra mensa, l’altare eucaristico.",
+                "At 4,32; 1 Cor 16,20. Il bacio santo manifesta l’unità ecclesiale prima della comunione."
+              ]
+            },
+            {
+              "id": "s5-5",
+              "gr": "ἄκουσον, τί φησιν ὁ Χριστός· ἐὰν προσφέρῃς τὸ δῶρόν σου ἐπὶ τὸ θυσιαστήριον κἀκεῖ μνησθῇς, ὅτι ὁ ἀδελφός σου ἔχει τι κατὰ σοῦ, ὕπαγε πρῶτον διαλλάγηθι τῷ ἀδελφῷ σου καὶ τότε πρόσφερε τὸ δῶρόν σου. οὐκ εἶπε πρότερον προσένεγκε, ἀλλὰ πρότερον διαλλάγηθι καὶ τότε προσένεγκε. διὰ τοῦτο καὶ ἡμεῖς, τοῦ δώρου προκειμένου, πρότερον ἀλλήλοις καταλλαττόμενοι τότε τῇ θυσίᾳ προσερχόμεθα.",
+              "it": "Ascolta che cosa dice Cristo: «Se presenti il tuo dono sull’altare e là ti ricordi che tuo fratello ha qualcosa contro di te, va’ prima a riconciliarti con tuo fratello e poi offri il tuo dono». Non ha detto: «Offri prima», ma: «Riconciliati prima e poi offri». Per questo anche noi, quando il dono è deposto davanti a noi, prima ci riconciliamo gli uni con gli altri, poi ci accostiamo al sacrificio.",
+              "col": "175",
+              "sourceLines": [
+                194,
+                197
+              ],
+              "notes": [
+                "Mt 5,23–24.",
+                "θυσιαστήριον: altare sacrificale; θυσία: sacrificio. Il predicatore mette in relazione la riconciliazione evangelica e l’azione eucaristica."
+              ]
+            },
+            {
+              "id": "s5-6",
+              "gr": "ἔστι δὲ καὶ ἕτερος μυστικὸς λόγος τοῦ φιλήματος τούτου. ναοὺς ἡμᾶς ἐποίησε τοῦ Χριστοῦ τὸ πνεῦμα τὸ ἅγιον. φιλοῦντες οὖν ἀλλήλων τὰ στόματα, τὰ πρόθυρα τοῦ ναοῦ καταφιλοῦμεν. μηδεὶς τοίνυν μετὰ συνειδότος πονηροῦ, μετὰ ὑπούλου διανοίας τοῦτο ποιείτω· ἅγιον γάρ ἐστι τὸ φίλημα· ἀσπάσασθε γάρ φησιν ἀλλήλους ἐν φιλήματι ἁγίῳ.",
+              "it": "Vi è anche un’altra ragione misteriosa di questo bacio: lo Spirito Santo ci ha resi templi di Cristo. Baciando dunque le bocche gli uni degli altri, baciamo gli ingressi del tempio. Nessuno perciò lo faccia con cattiva coscienza o con animo insidioso, poiché il bacio è santo. «Salutatevi gli uni gli altri con un bacio santo», dice infatti.",
+              "col": "175",
+              "sourceLines": [
+                198,
+                203
+              ],
+              "notes": [
+                "1 Cor 3,16; 6,19; Rm 16,16.",
+                "πρόθυρα: ingressi, vestiboli; la bocca è figurativamente la soglia del tempio che è il credente."
+              ]
+            },
+            {
+              "id": "s5-7",
+              "gr": "τούτων πάντων μεμνημένοι ταῦτα διὰ παντὸς διατηρῶμεν, τὴν συνταγήν, τὴν ἀποταγήν, τὴν παρρησίαν, ἣν νῦν ἡμῖν ὁ δεσπότης χαρίζεται, καὶ ἀκηλίδωτον καὶ ἀκέραιον διαφυλάξωμεν, ἵνα μετὰ πολλῆς τῆς δόξης ἀπαντήσωμεν τῷ βασιλεῖ τῶν οὐρανῶν καὶ καταξιωθῶμεν ἐν νεφέλαις ἁρπαγῆναι καὶ φανῆναι τῆς βασιλείας τῶν οὐρανῶν ἄξιοι· ἧς γένοιτο πάντας ἡμᾶς ἐπιτυχεῖν χάριτι καὶ φιλανθρωπίᾳ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, ᾧ ἡ δόξα εἰς τοὺς αἰῶνας. ἀμήν.",
+              "it": "Ricordandoci di tutte queste cose, custodiamole sempre: l’adesione, la rinuncia e la franchezza che ora il Signore ci dona; conserviamola immacolata e integra, affinché incontriamo con grande gloria il Re dei cieli, siamo ritenuti degni di essere rapiti sulle nubi e ci mostriamo degni del Regno dei cieli. Possiamo tutti conseguirlo per la grazia e l’amore per gli uomini del nostro Signore Gesù Cristo, al quale sia la gloria nei secoli. Amen.",
+              "col": "175",
+              "sourceLines": [
+                204,
+                206
+              ],
+              "notes": [
+                "συνταγή, ἀποταγή, παρρησία: adesione, rinuncia e franchezza; sintesi degli impegni battesimali.",
+                "1 Ts 4,17; la catechesi termina orientando la vita dei neofiti all’incontro escatologico con Cristo."
+              ]
+            }
+          ]
+        }
+      ],
+      "complete": true,
+      "originalTitle": {
+        "gr": "Τοῦ αὐτοῦ πρὸς τοὺς μέλλοντας φωτίζεσθαι κατήχησις ἐσχάτη. Λόγος γʹ.",
+        "it": "Dello stesso, ultima catechesi a coloro che stanno per essere illuminati. Discorso III."
+      },
+      "referenceLabel": "Varia Graeca Sacra, p.",
+      "originalTitleLabel": "Titolo tramandato nella serie di Mosca",
+      "greekSource": "https://documentacatholicaomnia.eu/1004/1003__ioannes_crysostomus_010/0345-0407,_Iohannes_Chrysostomus,_Catechesis_ultima_ad_baptizandos,_MGR.html",
+      "sourceNote": "Trascrizione digitale del testo antico con paginazione 166–175, da collazionare sull’edizione del 1909. Suddivisione e traduzione redazionali."
     },
     {
       "id": "pk-4",
@@ -740,6 +1272,8 @@
     "comparison": "https://www.newadvent.org/fathers/1908.htm",
     "azbyka": "https://azbyka.ru/otechnik/Ioann_Zlatoust/oglasitelnye-gomilii/",
     "scan": "https://commons.wikimedia.org/wiki/File:Patrologia_Graeca_Vol._049.djvu",
-    "greekComparison": "https://bebliotheca.thanosapollo.org/gr/ad-illuminandos-catecheses--john-chrysostom.html"
+    "greekComparison": "https://bebliotheca.thanosapollo.org/gr/ad-illuminandos-catecheses--john-chrysostom.html",
+    "moscow3": "https://documentacatholicaomnia.eu/1004/1003__ioannes_crysostomus_010/0345-0407,_Iohannes_Chrysostomus,_Catechesis_ultima_ad_baptizandos,_MGR.html",
+    "moscowEdition": "https://library.byzantium.ru/varia.pdf"
   }
 }
