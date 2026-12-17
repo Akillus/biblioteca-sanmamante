@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="it">
 <head>
-<!-- Prima verifica del canale di pubblicazione manuale, 2026-12-17. -->
+<!-- Edizione digitale: struttura delle raccolte e § 1 di CPG 4460 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -28,6 +28,8 @@ main{padding:0 35px 30px}.tools{display:flex;flex-wrap:wrap;gap:6px;align-items:
 details{font-size:14px;border-top:1px solid var(--border);padding:14px 0;margin-top:12px}summary{cursor:pointer;color:var(--accent);font-weight:400}details p{margin:10px 0}.status{color:var(--muted);font-size:13px;margin:10px 0 22px}
 .pager{border-top:1px solid var(--border);padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:7px;flex-wrap:wrap;font-size:13px;color:var(--muted)}footer{text-align:center;background:var(--paper);padding:15px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}#indexToggle{display:none}
 @media(max-width:700px){.layout{grid-template-columns:1fr;padding:0 12px 12px;gap:12px}header{padding:15px}.brand{font-size:24px}.crumb{padding:12px 15px}main{padding:0 17px 20px}aside{padding:12px 15px}#indexToggle{display:block;float:right}aside:not(.open) #tocPanel{display:none}.title{padding:23px 0 16px}.author{margin-bottom:0}.reader[data-lang=both] .par{grid-template-columns:1fr}.reader[data-lang=both] p[lang=grc]{border-left:0;border-top:1px solid var(--border);padding:12px 0 0}}
+
+#toc h3{margin-top:12px}#toc button{font-size:13px;line-height:1.55}.section-heading{font:400 20px/1.35 Roboto,Arial,sans-serif;margin:12px 0 5px}.section-meta{font:400 13px Roboto,Arial,sans-serif;color:var(--muted);margin:0 0 24px}.edition-unit{margin-bottom:24px;scroll-margin-top:16px}.segment-anchor{display:inline-block;margin-bottom:6px;color:var(--accent);font-weight:500}.edition-unit .par{margin-bottom:5px;line-height:1.9}.segment-notes{margin:8px 0 0;padding:7px 0;border-top:0;font:400 13px/1.6 Roboto,Arial,sans-serif}.segment-notes ol{padding-left:22px;margin:6px 0;color:var(--muted)}.segment-notes li{margin:6px 0}.editorial{line-height:1.65}.title .meta a{font-size:13px}
 </style>
 </head>
 <body>
@@ -35,31 +37,332 @@ details{font-size:14px;border-top:1px solid var(--border);padding:14px 0;margin-
 <div class="shell">
 <div class="crumb">Biblioteca &nbsp; / &nbsp; Giovanni Crisostomo &nbsp; / &nbsp; <span>Catechesi battesimali</span></div>
 <div class="layout">
-<aside id="side"><button id="indexToggle" type="button" aria-expanded="false" aria-controls="tocPanel">Indice</button><h2>Catechesi battesimali</h2><p class="author">San Giovanni Crisostomo</p><div id="tocPanel"><h3>Indice provvisorio</h3><div id="toc"></div><div class="note">Edizione greco-italiana in preparazione.</div></div></aside>
+<aside id="side"><button id="indexToggle" type="button" aria-expanded="false" aria-controls="tocPanel">Indice</button><h2>Catechesi battesimali</h2><p class="author">San Giovanni Crisostomo</p><div id="tocPanel"><h3>Indice dell’opera</h3><div id="toc"></div><div class="note">Edizione greco-italiana in lavorazione. La quarta omelia di Mosca corrisponde alla terza di Stavronikita, qui non ripetuta.</div></div></aside>
 <main>
-<div class="tools" aria-label="Impostazioni di lettura"><button type="button" data-mode="it" aria-pressed="true">Italiano</button><button type="button" data-mode="gr" aria-pressed="false">Greco</button><button type="button" data-mode="both" aria-pressed="false">A fronte</button><span class="spacer"></span><button type="button" data-size="-2" aria-label="Riduci carattere">A−</button><button type="button" data-size="2" aria-label="Aumenta carattere">A+</button><select id="theme" aria-label="Sfondo di lettura"><option value="light">Bianco</option><option value="soft">Grigio</option><option value="dark">Notte</option></select></div>
-<div class="title"><p class="kicker" id="kicker">Catechesi I</p><h1 id="heading">A coloro che stanno per essere illuminati</h1><div class="meta" id="meta">San Giovanni Crisostomo · PG 49, 223</div></div>
-<article class="reader" id="reader" data-lang="it" aria-live="polite">
-<div class="par"><p>Quanto cara e amabile ci è la schiera dei nostri nuovi fratelli! Vi chiamo infatti fratelli già prima delle doglie del parto, e prima ancora della vostra nascita accolgo con gioia il legame di parentela che mi unisce a voi.</p></div>
-</article>
-<details id="notes"><summary>Note alla traduzione</summary><p><strong>Illuminazione.</strong> Denominazione tradizionale dell'iniziazione battesimale.</p><p><strong>Doglie e nascita.</strong> Metafora della nascita spirituale.</p><p><strong>Edizione di riferimento:</strong> PG 49, 223. <a href="https://www.newadvent.org/fathers/1908.htm" rel="noopener">Traduzione inglese storica</a>.</p></details>
-<p class="status" id="status">Anteprima non definitiva: solo l'incipit, traduzione sperimentale non ancora collazionata. Numerazione dei segmenti provvisoria.</p>
+<div class="tools" aria-label="Impostazioni di lettura"><button type="button" data-mode="it" aria-pressed="true">Italiano</button><button type="button" data-mode="gr" aria-pressed="false">Greco</button><button type="button" data-mode="both" aria-pressed="false">A fronte</button><button id="toggle-notes" type="button">Apri note</button><span class="spacer"></span><button type="button" data-size="-2" aria-label="Riduci carattere">A−</button><button type="button" data-size="2" aria-label="Aumenta carattere">A+</button><select id="theme" aria-label="Sfondo di lettura"><option value="light">Bianco</option><option value="soft">Grigio</option><option value="dark">Notte</option></select></div>
+<div class="title"><p class="kicker" id="kicker">Catechesi I</p><h1 id="heading">A coloro che stanno per essere illuminati</h1><div class="meta" id="meta">CPG 4460 · PG 49, 223–232</div><a id="source-link" href="https://pinakes.irht.cnrs.fr/notices/oeuvre/152/">Scheda bibliografica</a></div>
+<article class="reader" id="reader" data-lang="it" aria-live="polite"></article>
+<details class="editorial"><summary>Introduzione e criteri editoriali</summary><p>Le dodici omelie sono suddivise in due cicli: quattro testi della raccolta di Mosca e sette testi non duplicati della raccolta athonita di Stavronikita. In appendice figura l'omelia trasmessa come seconda catechesi nell'edizione Montfaucon-Migne, la cui collocazione nel corpus battesimale è discussa.</p><p>La prima catechesi (CPG 4460) segue <i>Patrologia Graeca</i> 49. Il greco antico è di pubblico dominio; il testo di lavoro si appoggia alla trascrizione da pagina di <a href="https://www.mignereadingroom.org/PG/49/mt/migne_223/223bis-226">Migne Reading Room</a>, che non ha ancora ricevuto la revisione definitiva. <a href="https://commons.wikimedia.org/wiki/File:Patrologia_Graeca_Vol._049.djvu">Facsimile del volume</a>. Confronto: W. R. W. Stephens, <i>First Instruction to Catechumens</i>, NPNF 1.9 (1889), <a href="https://www.newadvent.org/fathers/1908.htm">traduzione storica</a>. Le note e la traduzione italiana sono redazionali e in corso di revisione. La grafia e la punteggiatura sono normalizzate; i titoli descrittivi e i segmenti interni sono editoriali.</p><p>Per la storia della trasmissione e per la struttura delle raccolte: <a href="https://azbyka.ru/otechnik/Ioann_Zlatoust/oglasitelnye-gomilii/">Azbyka, Ogласительные гомилии</a>; A. Papadopoulos-Kerameus, <i>Varia Graeca Sacra</i> (1909); A. Wenger, <i>Huit catéchèses baptismales inédites</i>, SC 50 bis; A. Piédagnel e L. Doutreleau, <i>Trois catéchèses baptismales</i>, SC 366. Le edizioni moderne sono riferimenti bibliografici, non fonti riprodotte integralmente in questa fase.</p></details>
+<p class="status" id="status">Edizione di lavoro in corso.</p>
 <div class="pager"><button type="button" data-step="-1" disabled>‹ Precedente</button><span id="count">1 / 12</span><button type="button" data-step="1">Successiva ›</button></div>
 </main></div></div>
 <footer>Biblioteca San Mamante · Progetto in preparazione</footer>
-<script>
-(()=>{const q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
-const italian=["Quanto cara e amabile ci è la schiera dei nostri nuovi fratelli! Vi chiamo infatti fratelli già prima delle doglie del parto, e prima ancora della vostra nascita accolgo con gioia il legame di parentela che mi unisce a voi.","So infatti, so bene a quale grande onore state per essere condotti, a quale grande dignità. Tutti sono soliti onorare coloro che stanno per ricevere una carica, ancor prima che la ottengano, procurandosi in anticipo, con le loro premure, la benevolenza di costoro per il futuro.","Questo stesso faccio anch’io ora. Voi infatti non state per essere condotti a una semplice carica, ma alla dignità regale stessa; anzi, non a un regno qualsiasi, ma al Regno stesso dei cieli."];
-const greek=["Ὡς ποθεινὸς καὶ ἐπέραστος τῶν νέων ἡμῖν ἀδελφῶν ὁ χορός· ἀδελφοὺς γὰρ ὑμᾶς ἐγὼ καὶ πρὸ τῶν ὠδίνων ἤδη καλῶ, καὶ πρὸ τοῦ τόκου τὴν συγγένειαν τὴν πρὸς ὑμᾶς ἀσπάζομαι.","Οἶδα γὰρ, οἶδα σαφῶς εἰς ὅσην μὲν ἄγεσθαι μέλλετε τιμήν, εἰς ὅσην δὲ ἀρχήν· τοὺς δὲ ἀρχὴν μέλλοντας λαμβάνειν, καὶ πρὸ τῆς ἀρχῆς εἰώθασι τιμᾶν ἅπαντες, διὰ τῆς θεραπείας εὔνοιαν ἑαυτοῖς προαποτιθέμενοι πρὸς τὸ μέλλον.","Τοῦτο δὲ καὶ αὐτὸς ποιῶ νῦν· οὐ γὰρ εἰς ἀρχὴν ἄγεσθαι μέλλετε ψιλὴν, ἀλλ’ εἰς βασιλείαν αὐτήν· μᾶλλον δὲ οὐκ εἰς βασιλείαν ἁπλῶς, ἀλλ’ εἰς αὐτὴν τῶν οὐρανῶν τὴν βασιλείαν."];
-let ch=0,mode='it',size=19;const roman=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
-const setChapter=i=>{ch=Math.max(0,Math.min(11,i));render()};
-function save(k,v){try{localStorage.setItem('sm-biblioteca-'+k,v)}catch(e){}}function load(k,d){try{return localStorage.getItem('sm-biblioteca-'+k)||d}catch(e){return d}}
-roman.forEach((v,i)=>{const b=document.createElement('button');b.type='button';b.textContent='Catechesi '+v;b.setAttribute('aria-pressed','false');b.onclick=()=>setChapter(i);q('#toc').append(b)});
-function render(){all('#toc button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===ch)));all('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));q('#kicker').textContent='Catechesi '+roman[ch];q('#heading').textContent=ch===0?'A coloro che stanno per essere illuminati':'Catechesi '+roman[ch];q('#meta').textContent=ch===0?'San Giovanni Crisostomo · PG 49, 223':'San Giovanni Crisostomo';q('#count').textContent=(ch+1)+' / 12';q('[data-step="-1"]').disabled=ch===0;q('[data-step="1"]').disabled=ch===11;q('#notes').hidden=ch!==0;q('#status').textContent=ch===0?'Anteprima non definitiva: solo l’incipit, traduzione sperimentale non ancora collazionata. Numerazione dei segmenti provvisoria.':'La posizione nell’indice è provvisoria.';const out=q('#reader');out.dataset.lang=mode;out.replaceChildren();if(ch!==0){const p=document.createElement('p');p.textContent='Testo non ancora acquisito e verificato.';out.append(p);return;}italian.forEach((t,i)=>{const row=document.createElement('div');row.className='par';row.id='p'+(i+1);const p=(str,lang)=>{const el=document.createElement('p');el.lang=lang;const n=document.createElement('span');n.className='num';n.textContent=i+1;el.append(n,document.createTextNode(str));return el};if(mode!=='gr')row.append(p(t,'it'));if(mode!=='it')row.append(p(greek[i],'grc'));out.append(row)})}
+<script type="application/json" id="edition-data">{
+  "title": "Catechesi battesimali",
+  "author": "San Giovanni Crisostomo",
+  "edition": "Edizione digitale greco-italiana in lavorazione",
+  "groups": [
+    {
+      "title": "Ciclo di Mosca",
+      "ids": [
+        "pk-1",
+        "pk-2",
+        "pk-3",
+        "pk-4"
+      ]
+    },
+    {
+      "title": "Ciclo di Stavronikita",
+      "ids": [
+        "w-1",
+        "w-2",
+        "w-4",
+        "w-5",
+        "w-6",
+        "w-7",
+        "w-8"
+      ]
+    },
+    {
+      "title": "Appendice",
+      "ids": [
+        "pg-2"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "pk-1",
+      "title": "A coloro che stanno per essere illuminati",
+      "source": "CPG 4460 · PG 49, 223–232",
+      "series": "Mosca I",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/152/",
+      "sections": [
+        {
+          "id": "s1",
+          "label": "§ 1",
+          "title": "La dignità regale e la preparazione alla rinascita",
+          "range": "PG 49, 223–225",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s1-1",
+              "gr": "Ὡς ποθεινὸς καὶ ἐπέραστος τῶν νέων ἡμῖν ἀδελφῶν ὁ χορός· ἀδελφοὺς γὰρ ὑμᾶς ἐγὼ καὶ πρὸ τῶν ὠδίνων ἤδη καλῶ, καὶ πρὸ τοῦ τόκου τὴν συγγένειαν τὴν πρὸς ὑμᾶς ἀσπάζομαι.",
+              "it": "Quanto desiderata e amabile è per noi la schiera dei nostri nuovi fratelli! Vi chiamo infatti fratelli già prima delle doglie del parto, e prima della nascita abbraccio la parentela che mi unisce a voi.",
+              "col": "223",
+              "notes": [
+                "χορός: la schiera o il coro, immagine collettiva di chi sta per entrare nella comunità.",
+                "ὠδῖνες, τόκος, συγγένεια: doglie, nascita e parentela formano una sola metafora battesimale; cfr. Gv 3,3–5."
+              ]
+            },
+            {
+              "id": "s1-2",
+              "gr": "Οἶδα γὰρ, οἶδα σαφῶς εἰς ὅσην μὲν ἄγεσθαι μέλλετε τιμήν, εἰς ὅσην δὲ ἀρχήν· τοὺς δὲ ἀρχὴν μέλλοντας λαμβάνειν, καὶ πρὸ τῆς ἀρχῆς εἰώθασι τιμᾶν ἅπαντες, διὰ τῆς θεραπείας εὔνοιαν ἑαυτοῖς προαποτιθέμενοι πρὸς τὸ μέλλον.",
+              "it": "So infatti, so bene, a quale grande onore, a quale grande dignità di governo state per essere condotti. Tutti sono soliti onorare coloro che stanno per ricevere una carica già prima che la ottengano, assicurandosi con le loro premure la benevolenza di costoro per il futuro.",
+              "col": "223",
+              "notes": [
+                "ἀρχή ricorre tre volte: indica qui una carica, un'autorità, non un principio cosmologico. La ripetizione prepara l'ascesa retorica verso βασιλεία."
+              ]
+            },
+            {
+              "id": "s1-3",
+              "gr": "Τοῦτο δὲ καὶ αὐτὸς ποιῶ νῦν· οὐ γὰρ εἰς ἀρχὴν ἄγεσθαι μέλλετε ψιλὴν, ἀλλ’ εἰς βασιλείαν αὐτήν· μᾶλλον δὲ οὐκ εἰς βασιλείαν ἁπλῶς, ἀλλ’ εἰς αὐτὴν τῶν οὐρανῶν τὴν βασιλείαν.",
+              "it": "Questo faccio anch’io ora: non state infatti per essere condotti a una semplice carica, ma alla dignità regale stessa; anzi, non semplicemente a un regno, bensì al Regno stesso dei cieli.",
+              "col": "223",
+              "notes": [
+                "βασιλεία può indicare la condizione regale o il regno sul quale si esercita la regalità. Il crescendo retorico conduce da ἀρχή a βασιλεία e infine al Regno dei cieli."
+              ]
+            },
+            {
+              "id": "s1-4",
+              "gr": "Διὰ τοῦτο ὑμῶν δέομαι καὶ ἀντιβολῶ, ἵνα μνησθῆτέ μου, ὅταν ἔλθητε εἰς βασιλείαν ἐκείνην, καὶ ὅπερ ὁ Ἰωσὴφ ἔλεγε πρὸς τὸν ἀρχιοινοχόον· Μνήσθητί μου, ὅταν εὖ σοι γένηται· τοῦτο κἀγὼ λέγω πρὸς ὑμᾶς ἄρτι· Μνήσθητέ μου ὅταν εὖ ὑμῖν γένηται.",
+              "it": "Per questo vi prego e vi supplico di ricordarvi di me quando giungerete in quel Regno. Le stesse parole che Giuseppe rivolgeva al capo dei coppieri, «Ricordati di me quando ti andrà bene», ora le dico anch’io a voi: «Ricordatevi di me quando vi andrà bene».",
+              "col": "223",
+              "notes": [
+                "Gen 40,14 (LXX): Giuseppe chiede al coppiere di ricordarsi di lui; Crisostomo trasforma il singolare della citazione in un plurale rivolto ai catecumeni."
+              ]
+            },
+            {
+              "id": "s1-5",
+              "gr": "Οὐκ ἐνυπνίων ταύτην ἀπαιτῶ τὴν ἀμοιβὴν, καθάπερ ἐκεῖνος· οὐ γὰρ ὀνείρατα ἦλθον διαλῦσαι ὑμῖν, ἀλλὰ τὰ ἐν τοῖς οὐρανοῖς διηγησόμενος πράγματα, καὶ εὐαγγέλια κομίζων ἀγαθῶν τοιούτων, Οἷα οὔτε ὀφθαλμὸς εἶδεν, οὔτε οὖς ἤκουσεν, οὔτε ἐπὶ καρδίαν ἀνθρώπου ἀνέβη· τοιαῦτά ἐστιν Ἃ ἡτοίμασεν ὁ Θεὸς τοῖς ἀγαπῶσιν αὐτόν.",
+              "it": "Non vi chiedo questo contraccambio per dei sogni, come fece Giuseppe: non sono venuto infatti a sciogliere i vostri sogni, ma a narrarvi le realtà dei cieli e a portarvi la buona notizia di beni che occhio non vide, orecchio non udì e mai salirono al cuore dell’uomo. Tali sono i beni che Dio ha preparato per coloro che lo amano.",
+              "col": "223",
+              "notes": [
+                "1 Cor 2,9. La citazione paolina è ripartita nella frase del predicatore.",
+                "εὐαγγέλια è qui plurale di εὐαγγέλιον: annuncio lieto; non significa necessariamente i quattro Vangeli canonici."
+              ]
+            },
+            {
+              "id": "s1-6",
+              "gr": "Ὁ μὲν οὖν Ἰωσὴφ ἔλεγε πρὸς τὸν οἰνοχόον ἐκεῖνον· Ἔτι τρεῖς ἡμέραι, καὶ ἀποκαταστήσει σε Φαραὼ εἰς τὴν ἀρχιοινοχοΐαν σου· ἐγὼ δὲ οὐ λέγω, Ἔτι τρεῖς ἡμέραι, καὶ εἰς οἰνοχοΐαν ἐνεχθήσεσθε τυράννου· ἀλλ’ ἔτι τριάκοντα ἡμέραι, καὶ ἀποκαταστήσει ὑμᾶς οὐχὶ Φαραὼ, ἀλλ’ ὁ τῶν οὐρανῶν βασιλεὺς εἰς τὴν ἄνω πατρίδα, εἰς τὴν ἐλευθέραν Ἱερουσαλήμ, εἰς τὴν πόλιν τὴν ἐν τοῖς οὐρανοῖς.",
+              "it": "Giuseppe dunque diceva a quel coppiere: «Ancora tre giorni e il faraone ti ristabilirà nella tua carica di capo dei coppieri». Io invece non dico: ancora tre giorni e sarete condotti al servizio di coppiere di un tiranno; ma: ancora trenta giorni e non il faraone, bensì il Re dei cieli vi ristabilirà nella patria di lassù, nella Gerusalemme libera, nella città che è nei cieli.",
+              "col": "223",
+              "notes": [
+                "Gen 40,12–13; Gal 4,26; cfr. Eb 12,22. I trenta giorni costituiscono un indizio per la collocazione della predicazione nel periodo prebattesimale.",
+                "ἀποκαταστήσει è ripetuto: il ritorno alla carica del coppiere diventa il ritorno alla patria celeste."
+              ]
+            },
+            {
+              "id": "s1-7",
+              "gr": "Κἀκεῖνος μὲν ἔλεγεν, ὅτι Δώσεις τὸ ποτήριον εἰς χεῖρας τοῦ Φαραώ· ἐγὼ δὲ οὐ λέγω, ὅτι δώσετε τὸ ποτήριον εἰς τὰς χεῖρας τοῦ βασιλέως, ἀλλ’ ὅτι αὐτὸς ὁ βασιλεὺς εἰς χεῖρα τὴν ὑμετέραν δώσει τὸ ποτήριον τὸ φρικτὸν καὶ πολλῆς γέμον δυνάμεως, καὶ τῆς κτίσεως τιμιώτερον ἑκατέρας. Ἴσασιν οἱ μεμυημένοι τοῦ ποτηρίου τούτου τὴν ἰσχύν· εἴσεσθε δὲ καὶ ὑμεῖς μικρὸν ὕστερον.",
+              "it": "E quello diceva: «Darai il calice nelle mani del faraone». Io invece non dico che darete il calice nelle mani del re, ma che il Re stesso deporrà nella vostra mano quel calice che incute sacro timore, colmo di grande potenza e più prezioso dell’una e dell’altra creazione. Gli iniziati conoscono la forza di questo calice; fra poco la conoscerete anche voi.",
+              "col": "223",
+              "notes": [
+                "Gen 40,13: inversione tipologica. Il coppiere porge il calice al sovrano; Cristo offre il calice ai suoi fedeli.",
+                "φρικτός: ciò che suscita tremore e riverenza davanti al mistero; qui l'allusione è eucaristica. μεμυημένοι indica coloro che sono già stati iniziati.",
+                "ἑκατέρας: ciascuna delle due realtà create; verosimilmente il creato visibile e invisibile."
+              ]
+            },
+            {
+              "id": "s1-8",
+              "gr": "Μνήσθητε οὖν, ὅταν ἔλθητε εἰς τὴν βασιλείαν ἐκείνην, ὅταν τὸ ἱμάτιον τὸ βασιλικὸν ἀπολάβητε, ὅταν τὴν πορφύραν περιβάλησθε τὴν αἵματι βαφεῖσαν Δεσποτικῷ, ὅταν διάδημα ἀναδήσησθε τῶν ἡλιακῶν ἀκτίνων φαιδροτέρας ἔχον πανταχόθεν ἐκπηδώσας λαμπηδόνας. Τοιαῦτα γὰρ τοῦ νυμφίου τὰ ἕδνα, μείζονα μὲν τῆς ἡμετέρας ἀξίας, ἄξια δὲ τῆς αὐτοῦ φιλανθρωπίας.",
+              "it": "Ricordatevi dunque, quando giungerete in quel Regno, quando riavrete la veste regale, quando vi avvolgerete nella porpora tinta nel sangue del Signore, quando vi cingerete di un diadema che irradia ovunque bagliori più luminosi dei raggi del sole. Tali sono infatti i doni nuziali dello Sposo: superiori alla nostra dignità, ma degni del suo amore per gli uomini.",
+              "col": "223",
+              "notes": [
+                "ἕδνα: doni legati alle nozze, qui i doni dello Sposo Cristo. Il lessico nuziale si intreccia con quello della regalità e del battesimo.",
+                "φιλανθρωπία: amore benevolo di Dio per gli esseri umani, termine ricorrente nelle preghiere della tradizione liturgica bizantina."
+              ]
+            },
+            {
+              "id": "s1-9",
+              "gr": "Διὰ ταῦτα ὑμᾶς ἐντεῦθεν ἤδη καὶ πρὸ τῶν ἱερῶν ἐκείνων μακαρίζω παστάδων· οὐ μακαρίζω δὲ μόνον, ἀλλὰ καὶ ἐπαινῶ τὴν εὐγνωμοσύνην, ὅτι μὴ καθάπερ οἱ ῥᾳθυμότεροι τῶν ἀνθρώπων, ἐν ἐσχάταις ἀναπνοαῖς τῷ φωτίσματι προσήλθετε, ἀλλ’ ἐντεῦθεν ἤδη καθάπερ οἰκέται εὐγνώμονες, μετὰ πολλῆς εὐνοίας ὑπακοῦσαι Δεσπότῃ παρεσκευασμένοι, τὸν αὐχένα τῆς ψυχῆς μετὰ πολλῆς ἐπιεικείας τε καὶ προθυμίας ὑπὸ τὴν ζεύγλην ἠγάγετε τοῦ Χριστοῦ, καὶ τὸν ζυγὸν ἐδέξασθε τὸν χρηστὸν, καὶ τὸ φορτίον ἐλάβετε τὸ ἐλαφρόν.",
+              "it": "Per questo già ora, prima di entrare in quelle sacre camere nuziali, vi proclamo beati. E non soltanto vi proclamo beati, ma lodo la vostra buona disposizione: non vi siete accostati all’illuminazione con gli ultimi respiri come fanno gli uomini più negligenti; al contrario, già ora, come servitori riconoscenti, pronti a obbedire al Signore con grande benevolenza, avete condotto il collo della vostra anima sotto il giogo di Cristo con grande docilità e zelo, avete accolto il giogo soave e portato il peso leggero.",
+              "col": "223–224",
+              "notes": [
+                "φώτισμα: illuminazione, denominazione del battesimo. ζεύγλη e ζυγός: il giogo e il suo vincolo, immagine del discepolato.",
+                "Mt 11,30: allusione al giogo soave di Cristo."
+              ]
+            },
+            {
+              "id": "s1-10",
+              "gr": "Εἰ γὰρ καὶ τὰ τῆς χάριτος ἴσα ὑμῖν καὶ τοῖς ἐν τῇ τελευτῇ μυσταγωγουμένοις, ἀλλὰ τὰ τῆς προαιρέσεως οὐκ ἴσα, οὐδὲ τὰ τῆς παρασκευῆς τῶν πραγμάτων. Ἐκεῖνοι μὲν γὰρ ἐν τῇ κλίνῃ λαμβάνουσιν, ὑμεῖς δὲ ἐν τοῖς κόλποις τῆς Ἐκκλησίας τῆς κοινῆς ἁπάντων ἡμῶν μητρός· κἀκεῖνοι μὲν ὀδυρόμενοι καὶ δακρύοντες, ὑμεῖς δὲ χαίροντες καὶ εὐφραινόμενοι· ἐκεῖνοι στένοντες, ὑμεῖς δὲ εὐχαριστοῦντες· κἀκεῖνοι μὲν πολλῷ κεκαρωμένοι τῷ πυρετῷ, ὑμεῖς δὲ πολλῆς ἐμπεπλησμένοι τῆς πνευματικῆς ἡδονῆς.",
+              "it": "Se infatti uguali sono per voi e per chi viene iniziato al termine della vita i doni della grazia, non uguali sono la disposizione della volontà e le circostanze della preparazione. Quelli li ricevono nel letto, voi invece nel seno della Chiesa, madre comune di tutti noi; quelli piangendo e versando lacrime, voi gioendo ed esultando; quelli tra gemiti, voi rendendo grazie; quelli storditi da una forte febbre, voi colmati di grande gioia spirituale.",
+              "col": "224",
+              "notes": [
+                "προαίρεσις: scelta deliberata, orientamento della volontà. Il Crisostomo distingue esplicitamente l'uguaglianza del dono sacramentale dalla diversa disposizione del ricevente."
+              ]
+            },
+            {
+              "id": "s1-11",
+              "gr": "Ὅθεν ἐνταῦθα μὲν ἅπαντα σύμφωνα τῇ δωρεᾷ, ἐκεῖ δὲ πάντα ἐναντία τῇ δωρεᾷ· καὶ γὰρ θρῆνος καὶ ὀδυρμὸς πολὺς μυσταγωγουμένων, καὶ παιδία περιίσταται κλαίοντα, καὶ γυνὴ τὰς παρειὰς καταξαίνουσα, καὶ φίλοι κατηφεῖς, καὶ οἰκέται δακρύων γέμοντες, ὅλον τὸ τῆς οἰκίας σχῆμα χειμερινήν τινα καὶ ζοφώδη μιμεῖται ἡμέραν· ἐὰν δὲ αὐτὴν τοῦ κατακειμένου τὴν καρδίαν ἀναπτύξῃς, σκυθρωποτέραν τούτων εὑρήσεις.",
+              "it": "Perciò qui tutto è in armonia con il dono, là tutto gli è contrario: lamento e grande afflizione di coloro che vengono iniziati, figli attorno in lacrime, la moglie che si graffia le guance, amici abbattuti, servitori pieni di pianto. L’intero aspetto della casa ricorda una giornata invernale e tenebrosa. E se aprissi il cuore stesso di colui che giace a letto, lo troveresti ancora più cupo di tutto questo.",
+              "col": "224",
+              "notes": [
+                "δωρεά: dono gratuito. Il contrasto non riguarda la validità del battesimo, bensì l'ambiente e la condizione del candidato."
+              ]
+            },
+            {
+              "id": "s1-12",
+              "gr": "Καθάπερ γὰρ ἄνεμοι μετὰ πολλῆς τῆς ῥύμης ἐξεναντίας ἀλλήλοις ἐμβάλλοντες εἰς πολλὰ τὸ πέλαγος διατέμνουσι μέρη· οὕτω καὶ οἱ λογισμοὶ τῶν τότε κατεχόντων δεινῶν εἰς τὴν τοῦ κάμνοντος ἐμπίπτοντες ψυχὴν, εἰς πολλὰς τὴν ἐκείνου διάνοιαν σχίζουσι φροντίδας.",
+              "it": "Come infatti venti che si scagliano con grande impeto l’uno contro l’altro da direzioni opposte dividono il mare in molte parti, così i pensieri delle sciagure che allora lo assediano, piombando sull’anima del malato, scindono la sua mente in molte preoccupazioni.",
+              "col": "224",
+              "notes": [
+                "λογισμοί: pensieri o ragionamenti, qui inquietudini concrete che frantumano l'attenzione del malato; non ogni uso del termine implica una tentazione demoniaca."
+              ]
+            },
+            {
+              "id": "s1-13",
+              "gr": "Ὅταν εἰς τὰ παιδία ἀπίδῃ, τὴν ὀρφανίαν αὐτῶν ἐννοεῖ· ὅταν πρὸς τὴν γυναῖκα ἀποβλέψῃ, τὴν χηρείαν λογίζεται· ὅταν ἴδῃ τοὺς οἰκέτας, τὴν ἐρημίαν ἁπάσης σκοπεῖ τῆς οἰκίας· ὅταν πρὸς ἑαυτὸν ἐπανέλθῃ, τῆς παρούσης ἑαυτὸν ἀναμιμνήσκει ζωῆς, καὶ ἀποῤῥήγνυσθαι μέλλων, πολὺ δέχεται τῆς ἀθυμίας τὸ νέφος. Τοιαύτη ἡ τοῦ μέλλοντος μυσταγωγεῖσθαι ψυχή.",
+              "it": "Quando guarda i figli, pensa che resteranno orfani; quando volge gli occhi alla moglie, riflette sulla sua vedovanza; quando vede i servitori, contempla la desolazione dell’intera casa; quando ritorna a se stesso, richiama alla memoria la vita presente e, sul punto di esserne strappato, è avvolto da una grande nube di abbattimento. Tale è l’anima di chi sta per essere iniziato.",
+              "col": "224",
+              "notes": []
+            },
+            {
+              "id": "s1-14",
+              "gr": "Εἶτα μεταξὺ τῶν θορύβων καὶ τῆς ταραχῆς αὐτῆς, ἐπεισέρχεται ὁ ἱερεὺς αὐτοῦ τοῦ πυρετοῦ φοβερώτερος ὢν, καὶ τοῦ θανάτου τοῖς τοῦ κάμνοντος προσήκουσιν ἀπηνέστερος· τῆς γὰρ τοῦ ἰατροῦ φωνῆς τῆς ἀπογινωσκούσης τὴν ζωὴν τὴν ἐκείνου μείζων ἀπόγνωσις εἶναι νομίζεται ἡ τοῦ πρεσβυτέρου εἴσοδος, καὶ θανάτου σύμβολον εἶναι δοκεῖ τῆς αἰωνίου ζωῆς ἡ ὑπόθεσις.",
+              "it": "Poi, in mezzo al tumulto e alla confusione, entra il sacerdote, più temibile della febbre stessa e, per i congiunti del malato, più crudele della morte. L’ingresso del presbitero è infatti ritenuto segno di disperazione maggiore delle parole del medico che ha perduto ogni speranza per quella vita; e ciò che è fondamento della vita eterna sembra essere un segno di morte.",
+              "col": "224",
+              "notes": [
+                "ἱερεύς e πρεσβύτερος designano qui la medesima persona, il ministro del rito. Il paradosso rivela la situazione pastorale del battesimo differito fino al pericolo di morte."
+              ]
+            },
+            {
+              "id": "s1-15",
+              "gr": "Ἀλλ’ οὔπω τὸν κολοφῶνα ἐπέθηκα τῶν κακῶν· μεταξὺ γὰρ θορυβούντων τῶν ἐπιτηδείων καὶ παρασκευαζομένων, πολλάκις ἔρημον ἀφεῖσα τὸ σῶμα ἀπεπήδησεν ἡ ψυχὴ, πολλοὺς δὲ καὶ παροῦσα οὐδὲν ὤνησεν. Ὅταν γὰρ μήτε τοὺς παρόντας ἐπιγινώσκῃ, μήτε φωνῆς ἀκούῃ, μήτε ἀποκρίνασθαι δύνηται τὰ ῥήματα ἐκεῖνα, δι’ ὧν τὴν μακαρίαν συνθήκην πρὸς τὸν κοινὸν ἡμῶν ἁπάντων καταθήσεται Δεσπότην, ἀλλ’ ὥσπερ ξύλον ἀργὸν ἢ λίθος, ὁ φωτίζεσθαι μέλλων πρόκειται νεκροῦ μηδὲν διαφέρων, τί τῆς μυσταγωγίας ὄφελος ἐν ἀναισθησίᾳ τοσαύτῃ;",
+              "it": "Ma non ho ancora detto il colmo delle sciagure: mentre infatti i familiari si agitano e fanno i preparativi, spesso l’anima si è già allontanata lasciando il corpo deserto, e a molti, pur essendo ancora presente, non giova affatto. Quando infatti chi sta per essere illuminato non riconosce i presenti, non ode alcuna voce e non riesce a pronunciare in risposta le parole con cui stringerà il beato patto con il Signore comune di tutti noi, ma giace come un pezzo di legno inerte o una pietra, per nulla diverso da un morto, quale beneficio vi è nell’iniziazione in una così grande insensibilità?",
+              "col": "224–225",
+              "notes": [
+                "συνθήκη: patto, accordo; allude alla professione battesimale, pronunciata consapevolmente. μυσταγωγία: introduzione o iniziazione ai misteri.",
+                "Il passo è un'esortazione pastorale contro il rinvio volontario del battesimo: non formula una norma universale per la validità dei battesimi in situazioni di emergenza."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pk-2",
+      "title": "Contro l’abitudine di giurare",
+      "source": "CPG 4461 · Varia Graeca Sacra, 154–166",
+      "series": "Mosca II",
+      "url": "https://www.fourthcentury.com/instruction-concerning-the-oath/",
+      "sections": []
+    },
+    {
+      "id": "pk-3",
+      "title": "Ultima catechesi prima del battesimo",
+      "source": "CPG 4462 · Varia Graeca Sacra, 166–175",
+      "series": "Mosca III",
+      "url": "https://www.fourthcentury.com/the-last-instruction-for-those-about-to-be-baptized/",
+      "sections": []
+    },
+    {
+      "id": "pk-4",
+      "title": "Ai neofiti",
+      "source": "CPG 4463 / 4467 · Varia Graeca Sacra, 176–183",
+      "series": "Mosca IV / Stavronikita III",
+      "url": "https://www.fourthcentury.com/to-new-converts/",
+      "sections": []
+    },
+    {
+      "id": "w-1",
+      "title": "Il matrimonio spirituale",
+      "source": "CPG 4465 · SC 50 bis, omelia I",
+      "series": "Stavronikita I",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-2",
+      "title": "Il significato dei riti battesimali",
+      "source": "CPG 4466 · SC 50 bis, omelia II",
+      "series": "Stavronikita II",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-4",
+      "title": "I doni del battesimo",
+      "source": "CPG 4468 · SC 50 bis, omelia IV",
+      "series": "Stavronikita IV",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-5",
+      "title": "Il digiuno spirituale e la vigilanza",
+      "source": "CPG 4469 · SC 50 bis, omelia V",
+      "series": "Stavronikita V",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-6",
+      "title": "Vivere a gloria di Dio",
+      "source": "CPG 4470 · SC 50 bis, omelia VI",
+      "series": "Stavronikita VI",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-7",
+      "title": "La testimonianza dei martiri",
+      "source": "CPG 4471 · SC 50 bis, omelia VII",
+      "series": "Stavronikita VII",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-8",
+      "title": "La cura dell’anima nella vita quotidiana",
+      "source": "CPG 4472 · SC 50 bis, omelia VIII",
+      "series": "Stavronikita VIII",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "pg-2",
+      "title": "A coloro che si preparano all’illuminazione (seconda del PG)",
+      "source": "CPG 4464 · PG 49, 231–240",
+      "series": "Appendice: attribuzione al ciclo discussa",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_298.html",
+      "sections": []
+    }
+  ],
+  "sources": {
+    "pg": "https://www.mignereadingroom.org/PG/49/mt/migne_223/223bis-226",
+    "comparison": "https://www.newadvent.org/fathers/1908.htm",
+    "azbyka": "https://azbyka.ru/otechnik/Ioann_Zlatoust/oglasitelnye-gomilii/",
+    "scan": "https://commons.wikimedia.org/wiki/File:Patrologia_Graeca_Vol._049.djvu"
+  }
+}</script>
+<script>(()=>{const q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const edition=JSON.parse(q('#edition-data').textContent);
+const chapters=edition.chapters; let ch=0,mode='it',size=19;
+function save(k,v){try{localStorage.setItem('sm-biblioteca-'+k,v)}catch(e){}}
+function load(k,d){try{return localStorage.getItem('sm-biblioteca-'+k)||d}catch(e){return d}}
+function el(tag,txt,cls){const node=document.createElement(tag);if(txt!==undefined)node.textContent=txt;if(cls)node.className=cls;return node}
+function setChapter(i,scroll=true){ch=Math.max(0,Math.min(chapters.length-1,i));history.replaceState(null,'','#'+chapters[ch].id);render();if(scroll)q('#heading').scrollIntoView({block:'start'});}
+edition.groups.forEach(group=>{q('#toc').append(el('h3',group.title));group.ids.forEach(id=>{const i=chapters.findIndex(c=>c.id===id),c=chapters[i];const b=el('button',c.series+' · '+c.title);b.type='button';b.dataset.chapter=id;b.setAttribute('aria-pressed','false');b.onclick=()=>setChapter(i);q('#toc').append(b)})});
+function render(){
+ const c=chapters[ch];all('#toc button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.chapter===c.id)));all('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ q('#kicker').textContent=c.series;q('#heading').textContent=c.title;q('#meta').textContent=c.source;
+ const src=q('#source-link');src.href=c.url;src.textContent='Scheda bibliografica';
+ q('#count').textContent=(ch+1)+' / '+chapters.length;q('[data-step="-1"]').disabled=ch===0;q('[data-step="1"]').disabled=ch===chapters.length-1;
+ q('#status').textContent=c.sections.length?'Testo di lavoro: § 1 completo, traduzione originale in italiano da revisionare. Collazione sul facsimile e sulle edizioni critiche non ancora conclusa. Numeri dei segmenti editoriali.':'Testo in preparazione. Il titolo italiano è editoriale; la traduzione non è ancora disponibile.';
+ const out=q('#reader');out.dataset.lang=mode;out.replaceChildren();if(!c.sections.length){out.append(el('p','Questa omelia sarà pubblicata dopo l’acquisizione e la verifica delle fonti.'));return;}
+ c.sections.forEach(section=>{
+ const heading=el('h2',section.label+' · '+section.title,'section-heading');heading.id=c.id+'-'+section.id;out.append(heading);out.append(el('div',section.range,'section-meta'));
+ section.paragraphs.forEach((par,i)=>{const unit=el('section',undefined,'edition-unit');unit.id=c.id+'-'+par.id;
+ const anchor=el('a',section.label+'.'+(i+1),'num segment-anchor');anchor.href='#'+unit.id;anchor.title='PG 49, '+par.col;unit.append(anchor);
+ const row=el('div',undefined,'par');const text=(str,lang)=>{const p=el('p',str);p.lang=lang;return p};if(mode!=='gr')row.append(text(par.it,'it'));if(mode!=='it')row.append(text(par.gr,'grc'));unit.append(row);
+ if(par.notes.length){const details=el('details',undefined,'segment-notes');details.append(el('summary',par.notes.length===1?'Nota':'Note ('+par.notes.length+')'));const list=el('ol');par.notes.forEach(n=>list.append(el('li',n)));details.append(list);unit.append(details);}out.append(unit);});
+ });}
 function font(n){size=Math.max(15,Math.min(29,Number(n)||19));document.documentElement.style.setProperty('--font',size+'px');save('size',size)}
-function theme(t){document.body.dataset.theme=t;q('#theme').value=t;save('theme',t)}
+function theme(t){if(!['light','soft','dark'].includes(t))t='light';document.body.dataset.theme=t;q('#theme').value=t;save('theme',t)}
+function navigateHash(){const id=decodeURIComponent(location.hash.slice(1));const i=chapters.findIndex(c=>id===c.id||id.startsWith(c.id+'-s'));if(i>=0)ch=i;render();if(id){const target=document.getElementById(id);if(target)target.scrollIntoView({block:'start'})}}
 all('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;save('mode',mode);render()});all('[data-size]').forEach(b=>b.onclick=()=>font(size+Number(b.dataset.size)));all('[data-step]').forEach(b=>b.onclick=()=>setChapter(ch+Number(b.dataset.step)));q('#theme').onchange=e=>theme(e.target.value);q('#indexToggle').onclick=e=>e.currentTarget.setAttribute('aria-expanded',String(q('#side').classList.toggle('open')));
-mode=load('mode','it');if(!['it','gr','both'].includes(mode))mode='it';font(load('size',19));theme(load('theme','light'));render();
-})();
-</script>
+q('#toggle-notes').onclick=()=>{const notes=all('.segment-notes');const open=notes.some(n=>!n.open);notes.forEach(n=>n.open=open);q('#toggle-notes').textContent=open?'Chiudi note':'Apri note'};
+mode=load('mode','it');if(!['it','gr','both'].includes(mode))mode='it';font(load('size',19));theme(load('theme','light'));navigateHash();window.addEventListener('hashchange',navigateHash);
+})();</script>
 </body></html>
