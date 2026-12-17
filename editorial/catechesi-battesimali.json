@@ -188,8 +188,463 @@
               ]
             }
           ]
+        },
+        {
+          "id": "s2",
+          "label": "§ 2",
+          "title": "I nomi del battesimo e il suo significato",
+          "range": "PG 49, 225–226",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s2-1",
+              "gr": "Τὸν γὰρ τοῖς ἱεροῖς τούτοις καὶ φρικτοῖς μέλλοντα προσιέναι μυστηρίοις ἐγρηγορέναι χρὴ καὶ διεγηγέρθαι, πάσης βιωτικῆς φροντίδος εἶναι καθαρὸν, πολλῆς γέμειν σωφροσύνης, πολλῆς προθυμίας, πάντα τῶν μυστηρίων ἀλλότριον λογισμὸν ἐξορίζειν τῆς διανοίας, καὶ πάντοθεν καθαρὸν παρασκευάζειν τὸν οἶκον, ὥσπερ αὐτὸν ὑποδέχεσθαι μέλλοντα τὸν βασιλέα. Τοιαύτη τῆς ὑμετέρας διανοίας ἡ παρασκευὴ, τοιοῦτοι παρ’ ὑμῖν οἱ λογισμοὶ, τοιαύτη τῆς ψυχῆς ἡ προαίρεσις.",
+              "it": "Chi sta per accostarsi a questi sacri misteri, che incutono timore, deve vegliare ed essere desto, libero da ogni preoccupazione mondana, colmo di temperanza e di zelo. Deve bandire dalla propria mente ogni pensiero estraneo ai misteri e preparare una dimora pura da ogni parte, come se stesse per accogliere il Re in persona. Tale è la preparazione della vostra mente, tali sono i vostri pensieri, tale è la disposizione della vostra anima.",
+              "col": "225",
+              "notes": [
+                "ἐγρηγορέναι e διεγηγέρθαι intensificano il tema della vigilanza. σωφροσύνη indica padronanza di sé, temperanza e, secondo il contesto, castità.",
+                "οἶκος: la dimora è qui l’interiorità umana preparata per accogliere Cristo."
+              ]
+            },
+            {
+              "id": "s2-2",
+              "gr": "Τὴν μὲν οὖν ἀξίαν ἀμοιβὴν τῆς ἀρίστης ταύτης γνώμης ἀναμένετε παρὰ τοῦ Θεοῦ, τοῦ ταῖς ἀντιδόσεσι νικῶντος τοὺς τὴν ὑπακοὴν ἐπιδεικνυμένους τὴν πρὸς αὐτόν. Ἐπειδὴ δὲ χρὴ καὶ τοῖς συνδούλοις τὰ παρ’ ἑαυτῶν εἰσενεγκεῖν, καὶ τὰ παρ’ ἡμῶν εἰσοίσομεν, μᾶλλον δὲ οὐδὲ ταῦτα ἡμέτερα, ἀλλὰ καὶ ταῦτα Δεσποτικά.",
+              "it": "Attendete dunque da Dio la ricompensa degna di questa eccellente disposizione: egli supera con i suoi contraccambi coloro che gli dimostrano obbedienza. Ma poiché anche noi, vostri compagni di servizio, dobbiamo offrire ciò che è in nostro potere, offriremo quanto viene da noi; anzi, neppure questo è nostro, ma appartiene al Signore.",
+              "col": "225",
+              "notes": [
+                "σύνδουλοι: con-servi del medesimo Signore. Il predicatore si pone accanto agli ascoltatori, non al di sopra di loro."
+              ]
+            },
+            {
+              "id": "s2-3",
+              "gr": "Τί γὰρ ἔχεις, φησὶν, ὃ οὐκ ἔλαβες; εἰ δὲ καὶ ἔλαβες, τί καυχᾶσαι ὡς μὴ λαβών; Ἐβουλόμην μὲν πρῶτον ἁπάντων εἰπεῖν· Τί δήποτε παραδραμόντες ἡμῶν οἱ πατέρες ἅπαντα τὸν ἐνιαυτὸν, ἐν τούτῳ τῷ καιρῷ μυσταγωγεῖσθαι τὰ τέκνα τῆς Ἐκκλησίας ἐνομοθέτησαν; καὶ τίνος ἕνεκεν μετὰ τὴν παρ’ ἡμῶν διδασκαλίαν ὑπολύσαντες ὑμᾶς καὶ ἀποδύσαντες, γυμνοὺς καὶ ἀνυποδέτους μετὰ τοῦ χιτωνίσκου μόνου πρὸς τὰς τῶν ἐξορκιζόντων παραπέμπουσι φωνάς.",
+              "it": "«Che cosa possiedi infatti», dice, «che tu non abbia ricevuto? E se l’hai ricevuto, perché ti vanti come se non l’avessi ricevuto?». Volevo innanzitutto spiegare per quale ragione i nostri padri, lasciando trascorrere il resto dell’anno, abbiano stabilito che proprio in questo tempo i figli della Chiesa ricevessero l’iniziazione; e perché, dopo il nostro insegnamento, vi facciano slacciare i calzari e deporre le vesti e vi mandino, scalzi e spogli, con la sola tunichetta, ad ascoltare le parole degli esorcisti.",
+              "col": "225",
+              "notes": [
+                "1 Cor 4,7.",
+                "χιτωνίσκος, diminutivo di χιτών: una tunica leggera; γυμνούς va compreso alla luce della precisazione successiva, non necessariamente come nudità integrale.",
+                "Il passo documenta pratiche prebattesimali antiochene: spogliazione, piedi scalzi ed esorcismi."
+              ]
+            },
+            {
+              "id": "s2-4",
+              "gr": "Οὐ γὰρ ἁπλῶς οὐδὲ εἰκῆ καὶ τὸ σχῆμα καὶ τὸν καιρὸν ἐκεῖνοι τοῦτον ἡμῖν διετύπωσαν· ἀλλ’ ἔχει ταῦτα ἀμφότερα μυστικόν τινα λόγον καὶ ἀπόῤῥητον. Καὶ τοῦτον ὑμῖν ἐβουλόμην εἰπεῖν· ὁρῶ δὲ ὅτι πρὸς ἕτερον ἀναγκαιότερον ἡμᾶς κατεπείγει νῦν ὁ λόγος. Ἀνάγκη γὰρ εἰπεῖν τί ποτέ ἐστι τὸ βάπτισμα, καὶ τίνος ἕνεκεν εἰς τὸν βίον εἰσῆλθε τὸν ἡμέτερον, καὶ πόσα κομίζει ἡμῖν τὰ ἀγαθά. Ἀλλ’, εἰ βούλεσθε, πρότερον περὶ τῆς προσηγορίας τοῦ μυστικοῦ τούτου καθαρμοῦ διαλεχθῶμεν.",
+              "it": "I nostri padri non ci hanno infatti tramandato questa disposizione e questo tempo senza motivo né a caso: entrambi racchiudono una ragione mistica e segreta. Era questa che avrei voluto esporvi. Vedo però che ora il discorso ci spinge verso un altro argomento, più urgente. È necessario dire che cosa sia il battesimo, per quale ragione sia entrato nella nostra vita e quanti beni ci procuri. Ma, se volete, parliamo prima del nome di questa mistica purificazione.",
+              "col": "225",
+              "notes": [
+                "μυστικός e ἀπόρρητος qualificano il senso del rito, riservato alla spiegazione mistagogica."
+              ]
+            },
+            {
+              "id": "s2-5",
+              "gr": "Οὐ γάρ ἐστιν ἓν αὐτῷ ὄνομα, ἀλλὰ πολλὰ καὶ παντοδαπά· τὸ γὰρ καθάρσιον τοῦτο καλεῖται λουτρὸν παλιγγενεσίας· Ἔσωσε γὰρ ἡμᾶς, φησὶ, διὰ λουτροῦ παλιγγενεσίας καὶ ἀνακαινίσεως Πνεύματος ἁγίου. Καλεῖται καὶ φώτισμα, καὶ τοῦτο Παῦλος αὐτὸ πάλιν ἐκάλεσεν· Ἀναμιμνήσκεσθε γὰρ τὰς πρότερον ἡμέρας, ἐν αἷς φωτισθέντες πολλὴν ἄθλησιν ὑπεμείνατε παθημάτων· καὶ πάλιν, Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας καὶ γευσαμένους τῆς δωρεᾶς τῆς ἐπουρανίου, καὶ παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν. Καλεῖται καὶ βάπτισμα· Ὅσοι γὰρ εἰς Χριστὸν ἐβαπτίσθητε, Χριστὸν ἐνεδύσασθε. Καλεῖται ταφή· Συνετάφητε γὰρ αὐτῷ, φησὶ, διὰ τοῦ βαπτίσματος εἰς τὸν θάνατον.",
+              "it": "Esso non ha infatti un solo nome, ma molti e diversi. Questa purificazione è chiamata lavacro della rigenerazione: «Ci ha salvati», dice, «mediante il lavacro della rigenerazione e del rinnovamento dello Spirito Santo». È chiamata anche illuminazione: così, ancora una volta, la chiamò Paolo, dicendo: «Ricordate i giorni passati, nei quali, dopo essere stati illuminati, sosteneste una grande lotta di sofferenze»; e ancora: «È impossibile rinnovare di nuovo al pentimento coloro che una volta sono stati illuminati, hanno gustato il dono celeste e poi sono caduti». È chiamata battesimo: «Quanti siete stati battezzati in Cristo, vi siete rivestiti di Cristo». È chiamata sepoltura: «Siete stati infatti sepolti con lui», dice, «mediante il battesimo nella morte».",
+              "col": "225",
+              "notes": [
+                "Tit 3,5; Eb 10,32; 6,4–6 (citazione abbreviata); Gal 3,27; Rm 6,4 (citazione adattata).",
+                "λουτρὸν παλιγγενεσίας: lavacro della rigenerazione. παλιγγενεσία unisce πάλιν (di nuovo) e γένεσις (nascita, origine).",
+                "Crisostomo attribuisce la Lettera agli Ebrei a Paolo secondo la tradizione antica; la questione dell'autore è distinta dalla sua ricezione liturgica e patristica."
+              ]
+            },
+            {
+              "id": "s2-6",
+              "gr": "Καλεῖται περιτομή· Ἐν ᾧ καὶ περιετμήθητε περιτομῇ ἀχειροποιήτῳ, ἐν τῇ ἀπεκδύσει τοῦ σώματος τῶν ἁμαρτιῶν τῆς σαρκός. Καλεῖται σταυρός· Ὁ παλαιὸς γὰρ ἄνθρωπος ἡμῶν συνεσταυρώθη, ἵνα καταργηθῇ τὸ σῶμα τῆς ἁμαρτίας. Ἔστι καὶ ἕτερα πλείονα τούτων εἰπεῖν ὀνόματα, ἀλλ’ ἵνα μὴ τὸν καιρὸν ἅπαντα εἰς τὰς προσηγορίας τοῦ χαρίσματος ἀναλώσωμεν, φέρε ἐπὶ τὴν προτέραν προσηγορίαν ἐλθόντες, καὶ ταύτης τὴν σημασίαν εἰπόντες καταπαύσωμεν τὸν λόγον· τέως δὲ ἀνωτέρω μικρὸν τὴν διδασκαλίαν ἑλκύσωμεν.",
+              "it": "È chiamata circoncisione: «In lui siete stati anche circoncisi con una circoncisione non fatta da mano d’uomo, mediante la deposizione del corpo dei peccati della carne». È chiamata croce: «Il nostro uomo vecchio è stato crocifisso con lui, affinché fosse annullato il corpo del peccato». Si potrebbero indicare ancora molti altri nomi. Ma per non consumare tutto il tempo nell’enumerare i nomi del dono, torniamo al primo, spieghiamone il significato e concludiamo il discorso su questo punto. Per ora risaliamo un poco più indietro nell’insegnamento.",
+              "col": "225–226",
+              "notes": [
+                "Col 2,11 (forma testuale della citazione con τῶν ἁμαρτιῶν); Rm 6,6.",
+                "ἀχειροποίητος: non fatta da mani umane, indica l’opera divina, non un intervento materiale. χάρισμα: dono della grazia."
+              ]
+            },
+            {
+              "id": "s2-7",
+              "gr": "Ἔστι τὸ κοινὸν ἁπάντων ἀνθρώπων λουτρὸν τὸ διὰ τῶν βαλανείων, ὃ τὸν τοῦ σώματος ἀποσμήχειν εἴωθε ῥύπον· ἔστι δὲ καὶ λουτρὸν Ἰουδαϊκὸν, ἐκείνου μὲν σεμνότερον, τοῦ δὲ τῆς χάριτος πολὺ κατώτερον· καὶ αὐτὸ μὲν γὰρ σωματικὸν ἀποσμήχει ῥύπον, ἀλλ’ οὐχ ἁπλῶς σωματικὸν, ἀλλὰ καὶ συνειδότος ἁπτόμενον ἀσθενοῦς. Ἔστι γὰρ πολλὰ τῶν πραγμάτων, ἃ φύσει μὲν οὐκ ἔστιν ἀκάθαρτα, ἀπὸ δὲ τῆς ἀσθενείας τοῦ συνειδότος ἀκάθαρτα γίνεται.",
+              "it": "Vi è il bagno comune a tutti gli uomini, quello dei bagni pubblici, che suole togliere la sporcizia del corpo. Vi è anche il lavacro giudaico, più solenne del precedente, ma di gran lunga inferiore a quello della grazia. Anch’esso infatti toglie una sporcizia corporea, ma non semplicemente corporea, poiché riguarda anche una coscienza debole. Molte sono infatti le cose che non sono impure per natura, ma lo diventano a causa della debolezza della coscienza.",
+              "col": "226",
+              "notes": [
+                "λουτρόν mantiene il campo semantico del bagno/lavacro; βαλανεῖον è lo stabilimento balneare.",
+                "La comparazione riflette la polemica e l’esegesi cristiana tardoantiche. È la prospettiva del predicatore, non una descrizione neutrale della pratica giudaica."
+              ]
+            },
+            {
+              "id": "s2-8",
+              "gr": "Καὶ καθάπερ ἐπὶ τῶν παιδίων τὰ προσωπεῖα καὶ τὰ λοιπὰ μορμολύκεια φύσει μὲν οὐκ ἔστι φοβερὰ, φοβερὰ δὲ εἶναι τοῖς παιδίοις δοκεῖ διὰ τὴν τῆς φύσεως ἀσθένειαν, οὕτω καὶ ἐπὶ τούτων ὧν εἶπον· οἷον τὸ νεκρῶν ἅψασθαι σωμάτων, φύσει μὲν οὐκ ἔστιν ἀκάθαρτον, ὅταν δὲ ἀσθενοῦς ἐπιλάβηται συνειδότος, ἀκάθαρτον ποιεῖ τὸν ἁψάμενον. Ὅτι γὰρ οὐκ ἔστιν ἀκάθαρτον φύσει τὸ πρᾶγμα, αὐτὸς ὁ ταῦτα διαταξάμενος Μωϋσῆς ἐδήλωσεν, ὁλόκληρον ἐπιφερόμενος μεθ’ ἑαυτοῦ νεκρὸν τὸν Ἰωσὴφ, καὶ μένων καθαρός.",
+              "it": "Come per i bambini le maschere e gli altri spauracchi non sono per natura terribili, ma sembrano loro tali per la debolezza dell’età, così accade anche nelle cose di cui ho parlato. Toccare, per esempio, il corpo di un morto non è di per sé impuro; ma quando incontra una coscienza debole, rende impuro colui che lo ha toccato. Che ciò non sia impuro per natura, lo ha mostrato proprio Mosè, che stabilì queste prescrizioni: portò con sé il corpo di Giuseppe e rimase puro.",
+              "col": "226",
+              "notes": [
+                "Cfr. Nm 19,11; Es 13,19. Il ragionamento distingue l’impurità rituale dall’impurità intrinseca.",
+                "μορμολύκεια indica oggetti o figure usati come spauracchi."
+              ]
+            },
+            {
+              "id": "s2-9",
+              "gr": "Διὰ τοῦτο καὶ Παῦλος ἡμῖν περὶ τῆς ἀκαθαρσίας ταύτης διαλεγόμενος τῆς οὐ φύσει γινομένης, ἀλλὰ δι’ ἀσθένειαν τοῦ συνειδότος, οὑτωσί πώς φησιν· Οὐδὲν κοινὸν δι’ ἑαυτοῦ, εἰ μὴ τῷ λογιζομένῳ τι κοινὸν εἶναι. Ὁρᾷς τὴν ἀκαθαρσίαν οὐκ ἀπὸ τῆς τοῦ πράγματος φύσεως, ἀλλ’ ἀπὸ τῆς ἀσθενείας τοῦ λογισμοῦ γινομένην; Καὶ πάλιν, Πάντα μὲν καθαρὰ, ἀλλὰ κακὸν τῷ ἀνθρώπῳ τῷ διὰ προσκόμματος ἐσθίοντι. Ὁρᾷς ὅτι οὐ τὸ ἐσθίειν, ἀλλὰ τὸ διὰ προσκόμματος ἐσθίειν, τοῦτο αἴτιον ἀκαθαρσίας;",
+              "it": "Per questo anche Paolo, parlandoci di tale impurità, che non nasce dalla natura ma dalla debolezza della coscienza, dice pressappoco così: «Nulla è impuro in se stesso, se non per chi ritiene che qualcosa sia impuro». Vedi come l’impurità non derivi dalla natura della cosa, ma dalla debolezza del giudizio? E ancora: «Tutto è puro, ma è male per chi mangia con scandalo». Vedi come non sia il mangiare, ma il mangiare con scandalo, a essere causa di impurità?",
+              "col": "226",
+              "notes": [
+                "Rm 14,14.20. κοινός significa letteralmente comune, qui ritualmente impuro; πρόσκομμα indica l’inciampo o lo scandalo che ostacola il prossimo.",
+                "συνειδός e λογισμός: coscienza e giudizio della mente."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "label": "§ 3",
+          "title": "La grazia del battesimo e la nuova nascita",
+          "range": "PG 49, 226–227",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s3-1",
+              "gr": "Τὴν τοιαύτην κηλῖδα τὸ Ἰουδαϊκὸν ἐξεκάθαρε λουτρόν· τὸ δὲ τῆς χάριτος οὐ τοιαύτην, ἀλλὰ τὴν ὄντως ἀκαθαρσίαν τὴν μετὰ τοῦ σώματος καὶ τῇ ψυχῇ πολλὴν ἐντεθεῖσαν τὴν κηλῖδα· οὐ γὰρ τοὺς νεκρῶν ἁψαμένους σωμάτων, ἀλλὰ τοὺς νεκρῶν πράξεων ἁψαμένους τούτους ποιεῖ καθαρούς. Κἂν μαλακὸς, κἂν πόρνος ᾖ τις, κἂν εἰδωλολάτρης, κἂν ὁτιοῦν εἰργασμένος δεινὸν, κἂν ἅπασαν τὴν ἐν ἀνθρώποις πονηρίαν ἔχων ᾖ, ἐμπεσὼν εἰς τὴν τῶν ὑδάτων κολυμβήθραν, τῶν ἡλιακῶν καθαρώτερος ἀκτίνων ἄνεισιν ἀπὸ τῶν θείων ναμάτων.",
+              "it": "Una macchia di tal genere era purificata dal lavacro giudaico. Il lavacro della grazia, invece, non purifica una macchia simile, ma l’impurità autentica, che ha impresso una grave macchia nell’anima insieme con il corpo: non rende infatti puri coloro che hanno toccato corpi morti, bensì coloro che hanno compiuto opere morte. Anche se uno sia un effeminato, un fornicatore, un idolatra, anche se abbia commesso qualsiasi azione terribile o porti in sé tutta la malvagità degli uomini, immerso nella piscina delle acque, risale dalle sorgenti divine più puro dei raggi del sole.",
+              "col": "226",
+              "notes": [
+                "νεκρῶν πράξεων: opere morte; cfr. Eb 6,1; 9,14.",
+                "κολυμβήθρα: piscina o fonte battesimale. La macchia dell’anima, a differenza dell’impurità rituale, è l’oggetto della purificazione sacramentale."
+              ]
+            },
+            {
+              "id": "s3-2",
+              "gr": "Καὶ ἵνα μὴ νομίσῃς κόμπον εἶναι τὰ λεγόμενα, ἄκουσον Παύλου λέγοντος περὶ τῆς τοῦ λουτροῦ δυνάμεως· Μὴ πλανᾶσθε· οὔτε εἰδωλολάτραι, οὔτε πόρνοι, οὔτε μοιχοὶ, οὔτε μαλακοὶ, οὔτε ἀρσενοκοῖται, οὔτε πλεονέκται, οὐ μέθυσοι, οὐ λοίδοροι, οὐχ ἅρπαγες βασιλείαν Θεοῦ οὐ κληρονομήσουσι. Καὶ τί τοῦτο πρὸς τὰ εἰρημένα, φησί; τὸ γὰρ ζητούμενον δεῖξαι, εἰ πάντα ἐκκαθαίρει ταῦτα ἡ τοῦ λουτροῦ δύναμις.",
+              "it": "E perché tu non pensi che ciò che si dice sia una vanteria, ascolta Paolo parlare della potenza del lavacro: «Non ingannatevi: né idolatri, né fornicatori, né adulteri, né effeminati, né uomini che giacciono con uomini, né avidi, né ubriaconi, né maldicenti, né rapaci erediteranno il Regno di Dio». Ma che cosa c’entra questo, dirai, con quanto detto? Bisogna infatti dimostrare se la potenza del lavacro purifichi da tutte queste cose.",
+              "col": "226",
+              "notes": [
+                "1 Cor 6,9–10: citazione con ordine variato. μαλακοί e ἀρσενοκοῖται sono espressioni del lessico morale antico, oggetto di discussione esegetica; la resa non va identificata automaticamente con categorie identitarie moderne."
+              ]
+            },
+            {
+              "id": "s3-3",
+              "gr": "Οὐκοῦν ἄκουσον τῶν ἑξῆς· Καὶ ταῦτά τινες ἦτε, ἀλλ’ ἀπελούσασθε, ἀλλ’ ἡγιάσθητε, ἀλλ’ ἐδικαιώθητε ἐν τῷ ὀνόματι τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ καὶ ἐν τῷ Πνεύματι τοῦ Θεοῦ ἡμῶν. Ἡμεῖς μὲν ὑπισχνούμεθα δεῖξαι ὑμῖν, καθαροὺς πορνείας γινομένους ἁπάσης τοὺς τῷ λουτρῷ προσιόντας· ὁ δὲ λόγος πλέον ἀπέδειξεν, οὐ καθαροὺς μόνον, ἀλλὰ καὶ ἁγίους καὶ δικαίους γενομένους· οὐ γὰρ εἶπεν, Ἀπελούσασθε, μόνον, ἀλλὰ καὶ, Ἡγιάσθητε καὶ ἐδικαιώθητε. Τί τούτου γένοιτ’ ἂν παραδοξότερον, ὅταν πόνων καὶ ἱδρώτων χωρὶς καὶ κατορθωμάτων δικαιοσύνη τικτομένη ᾖ; τοιαύτη γὰρ τῆς θείας δωρεᾶς ἡ φιλανθρωπία χωρὶς ἱδρώτων ποιεῖ δικαίους. Εἰ γὰρ βασιλέως ἐπιστολὴ, γράμματα προτεθέντα ὀλίγα, μυρίων ὑπευθύνους ἐγκλημάτων ἀφίησιν ἐλευθέρους, ἑτέρους δὲ καὶ πρὸς τιμὴν ἄγει μεγίστην, πολλῷ μᾶλλον τὸ ἅγιον τοῦ Θεοῦ Πνεῦμα καὶ πάντα δυνάμενον, πάσης μὲν ἡμᾶς ἀπαλλάξει κακίας, πολλὴν δὲ ἡμῖν χαριεῖται δικαιοσύνην, καὶ πολλῆς ἐμπλήσει τῆς παῤῥησίας.",
+              "it": "Ascolta dunque quel che segue: «E tali eravate alcuni di voi; ma siete stati lavati, siete stati santificati, siete stati giustificati nel nome del nostro Signore Gesù Cristo e nello Spirito del nostro Dio». Noi ci eravamo proposti di mostrarvi che coloro che si accostano al lavacro vengono purificati da ogni fornicazione; ma il testo ha dimostrato qualcosa di più: che diventano non solo puri, ma anche santi e giusti. Non ha infatti detto soltanto «siete stati lavati», ma anche «siete stati santificati e giustificati». Che cosa potrebbe esserci di più straordinario del fatto che una giustizia venga generata senza fatiche, sudori e opere rette? Tale è l’amore per gli uomini del dono divino: rende giusti senza sudori. Se infatti un decreto del re, poche parole messe per iscritto, libera persone colpevoli di innumerevoli delitti e conduce altre a grandissimo onore, quanto più il Santo Spirito di Dio, che può ogni cosa, ci libererà da ogni male, ci farà dono di grande giustizia e ci colmerà di grande franchezza!",
+              "col": "226–227",
+              "notes": [
+                "1 Cor 6,11. I tre verbi aoristi sono centrali: ἀπελούσασθε (siete stati lavati; anche medio), ἡγιάσθητε (santificati), ἐδικαιώθητε (giustificati).",
+                "δικαιοσύνη e παρρησία: giustizia ricevuta in dono e libertà/franchezza dinanzi a Dio. La gratuità del battesimo non esclude l’impegno successivo, al quale è dedicato il seguito dell’omelia."
+              ]
+            },
+            {
+              "id": "s3-4",
+              "gr": "Καὶ καθάπερ σπινθὴρ μέσον εἰς πέλαγος ἀχανὲς ἐμπεσὼν εὐθέως ἂν ἀποσβεσθείη, ἢ καὶ ἀφανὴς γένοιτο, τῷ πλήθει τῶν ὑδάτων καταποντισθείς· οὕτω καὶ πᾶσα πονηρία ἀνθρωπίνη, ὅταν εἰς τὴν κολυμβήθραν ἐμπέσῃ τῶν θείων ναμάτων, ἐκείνου ταχύτερον καὶ εὐκολώτερον τοῦ σπινθῆρος καταποντίζεται καὶ ἀφανίζεται.",
+              "it": "E come una scintilla caduta in mezzo a un mare sconfinato si spegnerebbe immediatamente, o addirittura scomparirebbe, sommersa dall’abbondanza delle acque, così tutta la malvagità umana, una volta caduta nella piscina delle sorgenti divine, è sommersa e scompare più rapidamente e facilmente di quella scintilla.",
+              "col": "227",
+              "notes": [
+                "L’immagine non quantifica l’efficacia del rito, ma esprime retoricamente la sovrabbondanza della grazia rispetto al peccato."
+              ]
+            },
+            {
+              "id": "s3-5",
+              "gr": "Καὶ τίνος ἕνεκεν, φησὶν, εἰ τὰ ἁμαρτήματα ἡμῖν ἅπαντα ἀφίησι τὸ λουτρὸν, οὐχὶ λουτρὸν ἀφέσεως ἁμαρτημάτων καλεῖται, οὔτε λουτρὸν καθάρσεως, ἀλλὰ λουτρὸν παλιγγενεσίας; Ὅτι οὐχ ἁπλῶς ἡμῖν ἀφίησι τὰ ἁμαρτήματα, οὐδὲ ἁπλῶς ἡμᾶς καθαίρει τῶν πλημμελημάτων, ἀλλ’ οὕτως ὡς ἂν εἰ ἄνωθεν ἐγεννήθημεν. Καὶ γὰρ ἄνωθεν ἡμᾶς δημιουργεῖ καὶ κατασκευάζει, οὐκ ἀπὸ γῆς διαπλάττον πάλιν, ἀλλ’ ἐξ ἑτέρου στοιχείου τῆς τῶν ὑδάτων φύσεως δημιουργοῦν. Οὐ γὰρ ἁπλῶς ἀποσμήχει τὸ σκεῦος, ἀλλ’ ὁλόκληρον αὐτὸ ἀναχωνεύει πάλιν.",
+              "it": "Ma perché, si dirà, se il lavacro ci rimette tutti i peccati, non è chiamato lavacro della remissione dei peccati o lavacro della purificazione, bensì lavacro della rigenerazione? Perché non si limita a rimetterci i peccati e a purificarci dalle mancanze, ma lo fa come se fossimo nati dall’alto. Infatti ci crea e ci ricostituisce dall’alto, non plasmandoci di nuovo dalla terra, ma creandoci da un altro elemento, la natura delle acque. Non si limita a pulire il vaso, ma lo rifonde interamente.",
+              "col": "227",
+              "notes": [
+                "ἄνωθεν: dall’alto e, secondo il contesto, di nuovo; cfr. Gv 3,3–7. La duplice sfumatura è importante per la teologia della rigenerazione.",
+                "Richiamo alla creazione di Gen 2,7. δημιουργεῖν e κατασκευάζειν esprimono una ricreazione, non soltanto una cancellazione esteriore."
+              ]
+            },
+            {
+              "id": "s3-6",
+              "gr": "Τὰ μὲν γὰρ ἀποσμηχόμενα, κἂν μετὰ ἀκριβείας ἐκκαθαίρηται, ἔχει τῆς ποιότητος ἴχνη καὶ τῆς κηλῖδος φέρει τὰ λείψανα· τὰ δὲ εἰς χωνευτήριον ἐμπεσόντα καὶ διὰ τῆς φλογὸς ἀνανεωθέντα, πᾶσαν ἀποθέμενα ῥυπαρίαν, τὴν αὐτὴν τοῖς νεοπαγέσιν ἀπὸ τῆς καμίνου προελθόντα τὴν λαμπηδόνα ἀφίησιν.",
+              "it": "Le cose che vengono pulite, infatti, per quanto accuratamente si purifichino, conservano tracce del loro stato precedente e presentano residui della macchia; quelle invece che sono cadute in un crogiolo e sono state rinnovate dalla fiamma, dopo aver deposto ogni impurità, escono dalla fornace emanando lo stesso splendore delle cose forgiate da poco.",
+              "col": "227",
+              "notes": [
+                "χωνευτήριον: crogiolo, recipiente per la fusione; κάμινος: fornace. La distinzione fra pulizia e rifusione chiarisce la metafora della nuova creazione."
+              ]
+            },
+            {
+              "id": "s3-7",
+              "gr": "Ὥσπερ οὖν ἀνδριάντα χρυσοῦν πολλῷ τῷ χρόνῳ καὶ τῷ καπνῷ καὶ τῇ κόνει καὶ ἰῷ ῥυπωθέντα λαβών τις καὶ χωνεύσας, καθαρώτατον ἡμῖν καὶ ἀστράπτοντα ἀποδίδωσιν, οὕτω καὶ τὴν φύσιν τὴν ἡμετέραν ὁ Θεὸς ἰωθεῖσαν τῷ τῆς ἁμαρτίας ἰῷ, καὶ πολὺν δεξαμένην τὸν καπνὸν τὸν ἀπὸ τῶν πλημμελημάτων, καὶ τὸ κάλλος ἀπολέσασαν, ὅπερ παρ’ αὐτοῦ παρὰ τὴν ἀρχὴν ἐγκατέθηκε, λαβὼν ἄνωθεν ἐχώνευσε, καὶ καθάπερ εἰς χωνευτήριον ἐμβαλὼν τὰ ὕδατα, καὶ τὴν τοῦ Πνεύματος ἐπαφεὶς χάριν ἀντὶ φλογὸς, εἶτα νεοπαγεῖς ἐκεῖθεν καὶ καινοὺς γενομένους ἀντιβλέψαι λοιπὸν ταῖς ἡλιακαῖς ἀκτῖσι μετὰ πολλῆς ἀνάγει τῆς λαμπρότητος, τὸν μὲν παλαιὸν συντρίψας ἄνθρωπον, νέον δὲ κατασκευάσας τοῦ προτέρου λαμπρότερον.",
+              "it": "Come dunque chi prende una statua d’oro insudiciata dal lungo tempo, dal fumo, dalla polvere e dalla corrosione, e la fonde, ce la restituisce purissima e scintillante, così Dio ha preso la nostra natura, intaccata dalla corrosione del peccato, coperta dal fumo delle mancanze e privata della bellezza che egli stesso vi aveva deposto in principio. L’ha rifusa dall’alto, immergendola nelle acque come in un crogiolo e facendo scendere su di essa, in luogo della fiamma, la grazia dello Spirito. Quindi ci fa risalire di là, appena forgiati e nuovi, con uno splendore tale da poter ormai fissare i raggi del sole. Ha infranto l’uomo vecchio e ne ha formato uno nuovo, più splendido di quello precedente.",
+              "col": "227",
+              "notes": [
+                "ἰός: ruggine, corrosione; il gioco ἰωθεῖσαν ... ἰῷ è qui reso ripetendo la stessa radice semantica.",
+                "L'acqua e la grazia dello Spirito svolgono nella similitudine le funzioni del crogiolo e della fiamma; cfr. Gv 3,5; Rm 6,6; Ef 4,22–24."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "label": "§ 4",
+          "title": "La nuova vita e la custodia della lingua",
+          "range": "PG 49, 227–229",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s4-1",
+              "gr": "Καὶ ταύτην ἡμῖν τὴν συντριβὴν καὶ τὸν μυστικὸν τοῦτον καθαρμὸν αἰνιττόμενος ὁ προφήτης ἄνωθεν ἔλεγεν· Ὡς σκεῦος κεραμέως συντρίψεις αὐτούς. Ὅτι γὰρ περὶ τῶν πιστῶν ὁ λόγος, ἡμῖν τὰ ἀνωτέρω δείκνυσι σαφῶς· Υἱὸς γάρ μου εἶ σὺ, φησίν· ἐγὼ σήμερον γεγέννηκά σε. Αἴτησαι παρ’ ἐμοῦ, καὶ δώσω σοι τὰ ἔθνη τὴν κληρονομίαν σου, καὶ τὴν κατάσχεσίν σου τὰ πέρατα τῆς γῆς.",
+              "it": "Alludendo in anticipo a questo infrangersi e a questa mistica purificazione, il profeta diceva già: «Come un vaso di vasaio li infrangerai». Che il discorso riguardi i fedeli, lo mostra chiaramente ciò che precede: «Tu sei mio Figlio», dice, «io oggi ti ho generato. Chiedimi, e ti darò in eredità le genti e in possesso i confini della terra».",
+              "col": "227",
+              "notes": [
+                "Sal 2,7–9 (LXX). σκεῦος κεραμέως: vaso del vasaio. Crisostomo offre una lettura positiva e battesimale dell’infrangersi del vaso."
+              ]
+            },
+            {
+              "id": "s4-2",
+              "gr": "Εἶδες πῶς τῆς ἐκ τῶν ἐθνῶν Ἐκκλησίας ἐμνημόνευσε, καὶ τὴν πανταχοῦ τοῦ Χριστοῦ τεταμένην βασιλείαν εἶπεν; Εἶτά φησι πάλιν· Ποιμανεῖς αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ· οὐ φορτικῇ, ἀλλ’ ἰσχυρᾷ· ὡς σκεῦος κεραμέως συντρίψεις αὐτούς. Ἰδοὺ καὶ τὸ λουτρὸν μυστικώτερον παρελήφθη· οὐ γὰρ εἶπεν ἁπλῶς σκεύη ὀστράκινα, ἀλλὰ σκεύη κεραμέως. Ἀλλὰ προσέχετε.",
+              "it": "Hai visto come abbia fatto menzione della Chiesa proveniente dalle genti e parlato del Regno di Cristo esteso ovunque? Poi dice ancora: «Li pascerai con verga di ferro», non con una verga opprimente, ma forte; «come un vaso di vasaio li infrangerai». Ecco che anche il lavacro è stato indicato in modo più misterioso: non ha detto semplicemente vasi di terracotta, ma vasi del vasaio. Fate dunque attenzione.",
+              "col": "227",
+              "notes": [
+                "Sal 2,9 LXX: ποιμανεῖς, «pascerai»; la lettura greca differisce dalla resa «spezzerai» attestata nella tradizione ebraica. Cfr. Ap 2,27.",
+                "La distinzione tra σκεύη ὀστράκινα e σκεύη κεραμέως prepara l’esegesi di Geremia."
+              ]
+            },
+            {
+              "id": "s4-3",
+              "gr": "Τὰ μὲν γὰρ ὀστράκινα σκεύη συντριβέντα οὐκ ἂν λάβοι διόρθωσιν, διὰ τὴν ἐκ τοῦ πυρὸς ἐγγενομένην αὐτοῖς ἅπαξ ἀντιτυπίαν· ὅτι δὲ τὰ σκεύη τοῦ κεραμέως οὐκ ἔστιν ὀστράκινα, ἀλλὰ πήλινα· ὅθεν καὶ διαστραφέντα ῥᾳδίως ἂν πρὸς τὸ δεύτερον ἐπανέλθῃ σχῆμα τῇ τοῦ τεχνίτου σοφίᾳ. Ὅταν μὲν οὖν συμφορὰν ἀνίατον λέγῃ, οὐ σκεύη κεραμέως φησὶν, ἀλλὰ σκεῦος ὀστράκινον.",
+              "it": "I vasi di terracotta, una volta infranti, non potrebbero essere riparati, poiché hanno acquistato dal fuoco una volta per tutte la loro durezza. I vasi del vasaio, invece, non sono di terracotta cotta, ma d’argilla; perciò, anche se deformati, potrebbero facilmente ricevere una seconda forma grazie all’abilità dell’artigiano. Quando dunque parla di una sciagura insanabile, non dice vasi del vasaio, ma vaso di terracotta.",
+              "col": "227–228",
+              "notes": [
+                "ἀντιτυπία: resistenza/durezza del materiale; πήλινος indica qui argilla non cotta, in contrasto con ὀστράκινος, terracotta già consolidata dal fuoco. La distinzione appartiene al ragionamento esegetico dell’autore."
+              ]
+            },
+            {
+              "id": "s4-4",
+              "gr": "Ὅτε γοῦν ἐβούλετο διδάξαι τὸν προφήτην καὶ τοὺς Ἰουδαίους, ὅτι συμφορᾷ ἀνιάτῳ παρέδωκε τὴν πόλιν, ἐκέλευσε λαβεῖν βίκον ὀστράκινον, καὶ συντρίψαι ἔμπροσθεν παντὸς τοῦ δήμου, καὶ εἰπεῖν· Οὕτως ἀπολεῖται καὶ ἡ πόλις, καὶ συντριβήσεται. Ἐπειδὰν δὲ βούληται χρηστὰς αὐτοῖς ὑποτείνειν ἐλπίδας, εἰς κεραμεῖον κατάγει τὸν προφήτην, καὶ οὐ δείκνυσιν αὐτῷ σκεῦος ὀστράκινον, ἀλλὰ δείκνυσιν αὐτῷ σκεῦος πήλινον ἐν ταῖς χερσὶ τοῦ κεραμέως γινόμενον, διαπίπτον, καὶ ἐπάγει λέγων· Εἰ ὁ κεραμεὺς οὗτος τὸ σκεῦος τὸ διαπεσὸν ἀναλαβὼν ἐῤῥύθμισε πάλιν, οὐ πολλῷ μᾶλλον ἐγὼ δυνήσομαι διαπεσόντας ὑμᾶς ἐπανορθῶσαι; Δυνατὸν μὲν οὖν τῷ Θεῷ οὐχὶ πηλίνους ὄντας μόνον διορθῶσαι διὰ λουτροῦ παλιγγενεσίας, ἀλλὰ καὶ τὴν τοῦ Πνεύματος δεξαμένους ἐνέργειαν, καὶ διολισθήσαντας διὰ μετανοίας ἠκριβωμένης πρὸς τὸ ἀρχαῖον ἐπαναγαγεῖν.",
+              "it": "Quando infatti volle insegnare al profeta e ai Giudei che aveva consegnato la città a una sciagura insanabile, gli comandò di prendere una brocca di terracotta, di spezzarla davanti a tutto il popolo e di dire: «Così perirà anche la città e sarà infranta». Quando invece vuole offrire loro buone speranze, conduce il profeta nella bottega del vasaio e non gli mostra un vaso di terracotta, ma un vaso d’argilla che prende forma nelle mani del vasaio e si guasta; e aggiunge: «Se questo vasaio ha ripreso il vaso guastatosi e gli ha ridato forma, non potrò io, a maggior ragione, rimettere in sesto voi che siete caduti?». Dio può dunque non solo riformare attraverso il lavacro della rigenerazione coloro che sono ancora d’argilla, ma anche ricondurre allo stato originario, mediante un pentimento accurato, coloro che hanno ricevuto l’energia dello Spirito e poi sono caduti.",
+              "col": "228",
+              "notes": [
+                "Ger 19,1.10–11 e 18,1–6, parafrasi scritturistiche.",
+                "ἐνέργεια τοῦ Πνεύματος: azione operante dello Spirito. μετάνοια ἠκριβωμένη: ravvedimento accurato, serio; non è proposta una ripetizione del battesimo, ma la restaurazione mediante il pentimento."
+              ]
+            },
+            {
+              "id": "s4-5",
+              "gr": "Ἀλλ’ οὐ καιρὸς ὑμῖν τοὺς περὶ μετανοίας ἀκοῦσαι λόγους· μᾶλλον δὲ μηδέποτε γένοιτο καιρὸς εἰς χρείαν ὑμᾶς ἐκείνων ἐμπεσεῖν τῶν φαρμάκων, ἀλλ’ ἀεὶ μένοιτε τὸ κάλλος καὶ τὴν λαμπρότητα, ἣν μέλλετε λαμβάνειν νῦν, ἀκέραιον διατηροῦντες. Ἵνα οὖν ἀεὶ μένοιτε, φέρε καὶ περὶ πολιτείας ὑμῖν διαλεχθῶμεν ὀλίγα· ἐν γὰρ τῇ παλαίστρᾳ ταύτῃ ἀκίνδυνα τοῖς ἀθληταῖς τὰ πτώματα· πρὸς γὰρ τοὺς οἰκείους ἡ πάλη, καὶ τοῖς σώμασι τῶν διδασκάλων ἐμμελετῶσιν ἅπαντα.",
+              "it": "Ma non è il momento, per voi, di ascoltare discorsi sul pentimento. Anzi, non venga mai il momento in cui abbiate bisogno di quei rimedi, ma possiate rimanere sempre custodendo intatti la bellezza e lo splendore che state ora per ricevere. E perché rimaniate sempre così, parliamo un poco anche della condotta di vita. In questa palestra le cadute non costituiscono pericolo per gli atleti: la lotta si svolge infatti tra persone della stessa cerchia, ed essi si esercitano in ogni tecnica sul corpo dei loro maestri.",
+              "col": "228",
+              "notes": [
+                "φάρμακα: rimedi, farmaci. Il lessico terapeutico del peccato e del pentimento è frequente nella pastorale patristica.",
+                "πολιτεία indica qui la condotta di vita cristiana. La palestra è l'immagine del periodo di apprendistato catecumenale."
+              ]
+            },
+            {
+              "id": "s4-6",
+              "gr": "Ὅταν δὲ ὁ τῶν ἀγώνων παραγένηται καιρὸς, ὅταν ἀνοιγῇ τὸ στάδιον, ὅταν τὸ θέατρον ἄνω καθήμενον ᾖ, ὅταν ὁ ἀγωνοθέτης παρῇ, ἀνάγκη λοιπὸν ἢ ῥᾳθυμήσαντας πεσεῖν καὶ μετὰ αἰσχύνης ἀναχωρῆσαι πολλῆς, ἢ σπουδάσαντας τῶν στεφάνων καὶ τῶν βραβείων ἐπιτυχεῖν. Οὕτω δὴ καὶ ἐφ’ ὑμῶν, αἱ τριάκοντα ἡμέραι αὗται παλαίστρᾳ τινὶ προσεοίκασι καὶ γυμνασίοις καὶ μελέτῃ. Μάθωμεν ἐντεῦθεν ἤδη περιγενέσθαι τοῦ πονηροῦ δαίμονος ἐκείνου· πρὸς γὰρ ἐκεῖνον ἀποδύεσθαι μέλλομεν μετὰ τὸ βάπτισμα, πρὸς ἐκεῖνον πυκτεύειν καὶ μάχεσθαι.",
+              "it": "Quando però giunge il tempo delle gare, quando si apre lo stadio, quando gli spettatori siedono in alto e il giudice della gara è presente, resta ormai da cadere per negligenza e ritirarsi con grande vergogna oppure, impegnandosi, ottenere le corone e i premi. Così è anche per voi: questi trenta giorni somigliano a una palestra, a esercizi e allenamenti. Impariamo fin d’ora a prevalere su quel demonio malvagio, poiché è contro di lui che, dopo il battesimo, dovremo spogliarci per la lotta, contro di lui dovremo combattere e lottare.",
+              "col": "228",
+              "notes": [
+                "ἀγωνοθέτης: chi sovrintende la gara; βραβεῖα: premi della competizione. Cfr. 1 Cor 9,24–27; Fil 3,14.",
+                "I trenta giorni si accordano con l'indicazione interna del § 1."
+              ]
+            },
+            {
+              "id": "s4-7",
+              "gr": "Μάθωμεν τοίνυν ἐντεῦθεν ἤδη τὰς λαβὰς ἐκείνου, πόθεν ἐστὶ πονηρὸς, πόθεν ἡμῖν εὐκόλως ἐπηρεάσαι δύναται, ἵνα τῶν ἀγώνων παραγενομένων μὴ ξενοπαθῶμεν μηδὲ θορυβώμεθα, καινὰ τὰ παλαίσματα ὁρῶντες, ἀλλ’ ἤδη μεταξὺ ἡμῶν αὐτῶν μελετήσαντες, καὶ τὰς μεθοδείας αὐτοῦ μαθόντες ἁπάσας, μετὰ τοῦ θαῤῥεῖν ἁψώμεθα τῶν παλαισμάτων πρὸς ἐκεῖνον. Πάντοθεν μὲν οὖν ἐπηρεάζειν ἡμῖν εἴωθεν, μάλιστα δὲ διὰ τῆς γλώττης καὶ διὰ τοῦ στόματος.",
+              "it": "Impariamo dunque fin d’ora le sue prese, in che cosa sia malvagio e da dove possa facilmente nuocerci: quando verrà il tempo delle gare, non dovremo sentirci spaesati né turbati vedendo nuove tecniche di lotta, ma, essendoci già esercitati fra noi e avendo appreso tutte le sue insidie, affronteremo con fiducia il combattimento contro di lui. Egli è solito nuocerci da ogni parte, ma soprattutto per mezzo della lingua e della bocca.",
+              "col": "228",
+              "notes": [
+                "λαβαί, παλαίσματα e μεθοδεῖαι: prese, tecniche di lotta e insidie; cfr. Ef 6,11. La metafora sportiva introduce la disciplina della parola."
+              ]
+            },
+            {
+              "id": "s4-8",
+              "gr": "Οὐδὲν γὰρ οὕτως ἐπιτήδειον ὄργανον ἐκείνῳ πρὸς ἀπάτην καὶ ἀπώλειαν ἡμετέραν, ὡς γλῶττα ἀκόλαστος καὶ στόμα ἀθύρωτον. Ἐντεῦθεν ἡμῖν τὰ πολλὰ πτώματα, ἐντεῦθεν ἡμῖν τὰ χαλεπὰ ἐγκλήματα. Καὶ τὴν μὲν εὐκολίαν τῶν ὀλισθημάτων διὰ τῆς γλώττης τις δηλῶν ἔλεγε· Πολλοὶ ἔπεσον διὰ μαχαίρας, ἀλλ’ οὐ τοσοῦτοι ὅσοι διὰ γλώττης. Τὸ δὲ χαλεπὸν τοῦ πτώματος ἐμφαίνων πάλιν ὁ αὐτὸς εἶπεν· Ὀλίσθημα ἀπὸ ἐδάφους μᾶλλον, ἢ ὀλίσθημα ἀπὸ γλώσσης.",
+              "it": "Non vi è infatti per lui strumento tanto adatto a ingannarci e rovinarci quanto una lingua sfrenata e una bocca senza porta. Di qui vengono molte delle nostre cadute, di qui le colpe più gravi. Mostrando quanto sia facile scivolare a causa della lingua, qualcuno diceva: «Molti caddero per la spada, ma non tanti quanti per la lingua». E lo stesso, indicando di nuovo la gravità della caduta, disse: «Meglio uno scivolone sul terreno che uno scivolone della lingua».",
+              "col": "228",
+              "notes": [
+                "Sir 28,18; 20,18 (numerazione e formulazione secondo le tradizioni testuali).",
+                "ἀθύρωτος: senza porta, privo di difesa; immagine che ritorna nei versetti successivi."
+              ]
+            },
+            {
+              "id": "s4-9",
+              "gr": "Ὃ δὲ λέγει τοιοῦτόν ἐστι· Βέλτιόν ἐστι, φησὶ, πεσεῖν καὶ συντριβῆναι τὸ σῶμα, ἢ ῥῆμα προέσθαι τοιοῦτον, ὃ τὴν ψυχὴν ἡμῶν ἀπόλλυσιν. Οὐ λέγει δὲ τὰ πτώματα μόνον, ἀλλὰ καὶ παραινεῖ πολλὴν ποιεῖσθαι πρόνοιαν, ὥστε μὴ ὑποσκελισθῆναι, οὕτως εἰπών· Ποίησον τῷ στόματί σου θύραν καὶ μοχλούς· οὐχ ἵνα θύρας καὶ μοχλοὺς κατασκευάσωμεν, ἀλλ’ ἵνα μετὰ πολλῆς τῆς ἀσφαλείας πρὸς τὰ ἄτοπα τῶν ῥημάτων τὴν γλῶτταν ἀποκλείσωμεν.",
+              "it": "Ciò che dice ha questo significato: è meglio cadere e ferirsi nel corpo che proferire una parola tale da mandare in rovina la nostra anima. Non parla però soltanto delle cadute, ma esorta anche a usare grande precauzione per non inciampare, dicendo: «Fa’ per la tua bocca una porta e dei chiavistelli». Non perché costruiamo realmente porte e chiavistelli, ma perché sbarriamo con grande attenzione la lingua quando sta per proferire parole sconvenienti.",
+              "col": "228",
+              "notes": [
+                "Sir 28,25–26: immagine della porta e dei chiavistelli. ὑποσκελίζω: far inciampare, un termine coerente con la metafora agonistica."
+              ]
+            },
+            {
+              "id": "s4-10",
+              "gr": "Καὶ πάλιν ἀλλαχοῦ δεικνὺς, ὅτι μετὰ τῆς ἡμετέρας σπουδῆς, καὶ πρὸ τῆς ἡμετέρας τῆς ἄνωθεν δεόμεθα ῥοπῆς, ὥστε τὸ θηρίον τοῦτο κατασχεῖν ἔνδον, πρὸς τὸν Θεὸν τὰς χεῖρας ἀνατείνας ὁ προφήτης ἔλεγεν· Ἔπαρσις τῶν χειρῶν μου θυσία ἑσπερινή. Θοῦ, Κύριε, φυλακὴν τῷ στόματί μου, καὶ θύραν περιοχῆς ἐπὶ τὰ χείλη μου.",
+              "it": "E ancora, in un altro luogo, il profeta mostra che, insieme al nostro impegno e prima ancora del nostro impegno, abbiamo bisogno dell’aiuto dall’alto per trattenere dentro questa belva; così, tenendo le mani levate verso Dio, diceva: «L’elevazione delle mie mani sia sacrificio vespertino. Poni, Signore, una custodia alla mia bocca e una porta di protezione alle mie labbra».",
+              "col": "228",
+              "notes": [
+                "Sal 140,2–3 LXX (= 141 nella numerazione ebraica). Versetti tuttora presenti nella celebrazione ortodossa del Vespro.",
+                "ῥοπή: sostegno, aiuto, impulso favorevole dall’alto. L’accostamento alla σπουδή umana esprime la necessità della grazia nell’ascesi."
+              ]
+            },
+            {
+              "id": "s4-11",
+              "gr": "Ὁ δὲ τὰ πρότερον παραινέσας, πάλιν καὶ αὐτός φησι· Τίς δώσει ἐπὶ τῷ στόματί μου φυλακὴν, καὶ ἐπὶ τῶν χειλέων μου σφραγῖδα πανοῦργον; Ὁρᾷς ἕκαστον δεδοικότα τὰ πτώματα ταῦτα, καὶ θρηνοῦντα καὶ συμβουλεύοντα, καὶ εὐχόμενον πολλῆς ἀπολαῦσαι τὴν γλῶτταν φυλακῆς; Καὶ τίνος ἕνεκεν, φησὶν, εἰ τοσοῦτον ἡμῖν φέρει τὸν ὄλεθρον τοῦτο τὸ ὄργανον, ἐνέθηκεν ἡμῖν αὐτὸ παρὰ τὴν ἀρχὴν ὁ Θεός; Ὅτι καὶ πολλὴν ἔχει τὴν ὠφέλειαν· κἂν σπουδάζωμεν, ὠφέλειαν ἔχει μόνον, ὄλεθρον δὲ οὐδένα.",
+              "it": "E colui che aveva dato i precedenti consigli dice a sua volta: «Chi porrà una custodia alla mia bocca e un sigillo sapiente sulle mie labbra?». Vedi come ciascuno tema queste cadute, si lamenti, consigli e preghi che la lingua riceva una grande custodia? Ma perché, dirai, se questo strumento ci procura tanta rovina, Dio ce l’ha dato fin dal principio? Perché procura anche un grande beneficio; e se ci impegniamo, procura soltanto beneficio e nessuna rovina.",
+              "col": "228–229",
+              "notes": [
+                "Sir 22,27, apertura della preghiera sulla custodia della parola. Il predicatore distingue il dono della facoltà di parlare dal suo uso scorretto."
+              ]
+            },
+            {
+              "id": "s4-12",
+              "gr": "Ἄκουσον γοῦν τί φησιν ὁ τὰ πρότερα ἐκεῖνα εἰπών· Ἐν χειρὶ γλώττης ζωὴ καὶ θάνατος. Καὶ ὁ Χριστὸς δὲ τὰ αὐτὰ δηλοῖ λέγων· Ἀπὸ τῶν λόγων σου κατακριθήσῃ, καὶ ἀπὸ τῶν λόγων σου δικαιωθήσῃ. Μέσῃ γὰρ ἕστηκεν ἡ γλῶσσα τῆς πρὸς ἑκάτερα χρήσεως· σὺ κύριος εἶ. Οὕτω καὶ τὸ ξίφος κεῖται μέσον· κἂν μὲν κατὰ τῶν πολεμίων χρήσῃ σωτήριόν σοι τὸ ὄργανον γέγονεν· ἂν δὲ κατὰ σαυτοῦ τὴν πληγὴν ὠθήσῃς, οὐχ ἡ σιδήρου φύσις, ἀλλ’ ἡ σὴ παρανομία γίνεται τῆς σφαγῆς αἰτία. Οὕτω καὶ περὶ τῆς γλώττης λογισώμεθα· ξίφος ἐστὶν ἐν μέσῳ κείμενον· ἀκόνησον οὖν αὐτὴν κατὰ τῆς τῶν ἁμαρτημάτων τῶν σῶν κατηγορίας· μὴ κατὰ ἀδελφοῦ τὴν πληγὴν ὠθήσῃς. Διὰ τοῦτο διπλῷ τειχίῳ περιέβαλεν αὐτὴν ὁ Θεὸς, τῷ τῶν ὀδόντων διαφράγματι καὶ τῇ τῶν χειλέων περιβολῇ, ἵνα μὴ ῥᾳδίως καὶ ἀπερισκέπτως ἐκφέρῃ τὰ ῥήματα τὰ μὴ προσήκοντα. Χαλίνωσον αὐτὴν ἔνδον.",
+              "it": "Ascolta infatti ciò che dice colui che ha pronunciato le precedenti parole: «Nella mano della lingua sono la vita e la morte». E anche Cristo mostra la stessa cosa dicendo: «Dalle tue parole sarai condannato e dalle tue parole sarai giustificato». La lingua è posta tra questi due possibili usi: tu ne sei padrone. Così anche la spada è posta a disposizione: se la usi contro i nemici, lo strumento ti procura salvezza; se invece rivolgi il colpo contro te stesso, non la natura del ferro, ma il tuo agire illecito è causa della ferita mortale. Ragioniamo allo stesso modo della lingua: è una spada messa a disposizione. Affilala dunque per accusare i tuoi peccati, non rivolgere il colpo contro un fratello. Per questo Dio l’ha circondata di una doppia muraglia, la barriera dei denti e l’involucro delle labbra, affinché non emetta facilmente e senza riflettere parole sconvenienti. Tienila a freno dentro di te.",
+              "col": "229",
+              "notes": [
+                "Pr 18,21; Mt 12,37 (ordine invertito nella citazione).",
+                "Il modello analogico riguarda la responsabilità morale nell’uso della parola. L'esame dei propri peccati è contrapposto all'accusa del fratello."
+              ]
+            },
+            {
+              "id": "s4-13",
+              "gr": "Ἀλλ’ οὐκ ἀνέχεται; καὶ σωφρόνισον αὐτὴν διὰ τῶν ὀδόντων, ὥσπερ δημίοις τούτοις ἐκδοὺς αὐτῆς τὸ σῶμα, καὶ ποιήσας δακεῖν· καὶ γὰρ βέλτιον αὐτὴν δηχθῆναι τοῖς ὀδοῦσι νῦν ἁμαρτάνουσαν, ἢ τότε ζητοῦσαν σταγόνα ὕδατος καὶ τηγανιζομένην μὴ τυχεῖν τῆς παραμυθίας. Πολλὰ μὲν οὖν καὶ ἄλλα ἁμαρτάνειν εἴωθε λοιδοροῦσα, βλασφημοῦσα, αἰσχρὰ προϊεμένη ῥήματα, συκοφαντοῦσα, ὀμνύουσα, ἐπιορκοῦσα.",
+              "it": "Ma non si lascia trattenere? Disciplinatela anche con i denti, come consegnandone il corpo a questi carnefici e facendola mordere: è meglio infatti che ora, mentre pecca, sia morsa dai denti che non riceva allora, quando cercherà una goccia d’acqua e brucerà, alcun sollievo. Essa è solita commettere anche molti altri peccati: insultare, bestemmiare, proferire parole turpi, calunniare, giurare e spergiurare.",
+              "col": "229",
+              "notes": [
+                "Cfr. Lc 16,24 (il ricco chiede una goccia d’acqua). Il riferimento ai denti è un’espressione figurata e iperbolica della custodia della parola; non è un invito a procurarsi lesioni.",
+                "ὀμνύειν e ἐπιορκεῖν: giurare e giurare falsamente, oggetto della sezione seguente."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "label": "§ 5",
+          "title": "La lotta contro l’abitudine di giurare",
+          "range": "PG 49, 229–232",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s5-1",
+              "gr": "Ἀλλ’ ἵνα μὴ πάντα ἀθρόον τήμερον ὑμῖν λέγοντες καταχώσωμεν ὑμῶν τὴν διάνοιαν, ἕνα τέως τίθεμεν ὑμῖν νόμον τὸν περὶ τῆς τῶν ὅρκων φυλακῆς, ἐκεῖνο προλέγοντες καὶ διαγορεύοντες, ὅτι εἰ μὴ φύγητε τοὺς ὅρκους, οὐ λέγω τὰς ἐπιορκίας μόνον, ἀλλὰ καὶ τοὺς ἐπὶ τῷ δικαίῳ γινομένους εἰ μὴ φύγητε, οὐκ ἔτι περὶ ἑτέρας ὑποθέσεως ὑμῖν διαλεξόμεθα.",
+              "it": "Ma per non sommergere oggi la vostra mente dicendovi tutto insieme, vi diamo per ora un solo precetto, quello della custodia contro i giuramenti. Vi avvertiamo e dichiariamo sin d’ora che, se non eviterete i giuramenti, e non dico soltanto gli spergiuri, ma anche i giuramenti fatti secondo verità, non discuteremo più con voi di un altro argomento.",
+              "col": "229",
+              "notes": [
+                "ὅρκος: giuramento, invocazione solenne di un testimone. Il rigore del Crisostomo si fonda sull’insegnamento di Mt 5,33–37."
+              ]
+            },
+            {
+              "id": "s5-2",
+              "gr": "Καὶ γὰρ ἄτοπον τοὺς μὲν τῶν γραμμάτων διδασκάλους μὴ δεύτερον τοῖς παιδίοις διδόναι μάθημα, ἕως ἂν τὸ πρότερον ἴδωσι καλῶς ἐμπαγὲν αὐτῶν τῇ μνήμῃ· ἡμᾶς δὲ τὰ πρότερον μαθήματα μὴ δυναμένους ἀπαγγεῖλαι μετὰ ἀκριβείας, ἕτερα προεμβαλεῖν πάλιν· οὐδὲν γὰρ ἕτερον τοῦτο, ἀλλ’ ἢ εἰς πίθον τετρημένον ἀντλεῖν. Ἵνα οὖν ἡμᾶς μὴ ἐπιστομίσητε, πολλὴν τοῦ πράγματος ποιήσασθε τὴν σπουδήν.",
+              "it": "Sarebbe infatti assurdo che i maestri di lettere non dessero ai bambini una seconda lezione, prima di aver visto la prima ben impressa nella loro memoria, mentre noi, senza essere capaci di ripetere accuratamente i precedenti insegnamenti, ne aggiungessimo subito altri: ciò non sarebbe altro che attingere acqua per versarla in una giara forata. Per non ridurci al silenzio, dedicate dunque grande impegno a questa cosa.",
+              "col": "229",
+              "notes": [
+                "πίθος: grande recipiente di terracotta, non una piccola brocca. L'immagine della giara forata rappresenta l'inefficacia dell'apprendimento senza esercizio."
+              ]
+            },
+            {
+              "id": "s5-3",
+              "gr": "Καὶ γὰρ χαλεπὸν τοῦτό ἐστι τὸ ἁμάρτημα, καὶ σφόδρα χαλεπόν· σφόδρα δέ ἐστι χαλεπὸν, ὅτι οὐ δοκεῖ χαλεπὸν εἶναι, καὶ διὰ τοῦτο αὐτὸ δέδοικα, ἐπειδὴ οὐδεὶς αὐτὸ δέδοικε· διὰ τοῦτο ἀνίατόν ἐστι τὸ νόσημα, ἐπειδὴ οὐδὲ νόσημα εἶναι δοκεῖ· ἀλλ’ ὥσπερ τὸ διαλέγεσθαι ἁπλῶς οὐκ ἔστιν ἔγκλημα, οὕτως οὐδὲ τοῦτο ἔγκλημα εἶναι δοκεῖ, ἀλλὰ μετὰ πολλῆς παῤῥησίας ἡ παρανομία αὕτη τολμᾶται· κἂν ἐγκαλέσῃ τις, εὐθέως γέλως ἕπεται καὶ χλευασία πολλὴ, οὐχὶ τοῖς ἐγκαλουμένοις ὑπὲρ τῶν ὅρκων, ἀλλὰ τοῖς διορθῶσαι τὸ νόσημα βουλομένοις.",
+              "it": "Questo peccato è grave, e molto grave; ed è tanto più grave perché non sembra esserlo. Proprio per questo lo temo, perché nessuno lo teme; proprio per questo il malanno è insanabile, perché non sembra nemmeno un malanno. Come il semplice conversare non costituisce una colpa, così neppure questo sembra costituirne una; anzi, questa trasgressione viene commessa con grande disinvoltura. E se qualcuno la rimprovera, seguono subito riso e grande scherno, non contro coloro che vengono rimproverati per i giuramenti, ma contro coloro che desiderano guarire il malanno.",
+              "col": "229",
+              "notes": [
+                "νόσημα: malanno o malattia, prosecuzione del lessico terapeutico. παρρησία, termine positivo in altri contesti, significa qui disinvoltura priva di ritegno."
+              ]
+            },
+            {
+              "id": "s5-4",
+              "gr": "Διὰ τοῦτο μακρὸν ὑπὲρ τούτων ἀποτείνω τὸν λόγον· βαθεῖαν γὰρ ῥίζαν ἀνασπάσαι βούλομαι, καὶ χρόνιον ἀπαλεῖψαι κακόν· οὐ λέγω τὰς ἐπιορκίας μόνον, ἀλλὰ καὶ τὰς εὐορκίας αὐτάς. Ἀλλ’ ὁ δεῖνα, φησὶν, ἄνθρωπος ἐπιεικὴς, εἰς ἱερωσύνην τελῶν, πολλῇ σωφροσύνῃ καὶ εὐλαβείᾳ συζῶν. Μή μοι τὸν ἐπιεικῆ τοῦτον εἴπῃς, τὸν σώφρονα, τὸν εὐλαβῆ, τὸν εἰς ἱερωσύνην τελοῦντα· ἀλλ’, εἰ βούλει, θὲς Πέτρον εἶναι τοῦτον ἢ Παῦλον, ἢ καὶ ἄγγελον ἐξ οὐρανοῦ καταβάντα· οὐδὲ γὰρ οὕτως ἐπιστρέφομαι πρὸς τὴν ἀξίαν τῶν προσώπων.",
+              "it": "Per questa ragione estendo il discorso su tali cose: voglio strappare una radice profonda e cancellare un male inveterato. Non parlo soltanto degli spergiuri, ma anche degli stessi giuramenti veritieri. «Ma il tale», si dice, «è un uomo perbene, appartiene al sacerdozio e vive con grande temperanza e pietà». Non parlarmi di quell’uomo perbene, temperante, pio e appartenente al sacerdozio; ma, se vuoi, supponi che costui sia Pietro o Paolo, oppure persino un angelo disceso dal cielo: neanche così mi volgo a considerare la dignità delle persone.",
+              "col": "229–230",
+              "notes": [
+                "εὐορκία: giuramento veritiero, distinto da ἐπιορκία, spergiuro; cfr. Gc 5,12.",
+                "Il richiamo iperbolico a Pietro, Paolo e all'angelo sottolinea l'autorità del precetto rispetto al prestigio di un esempio umano; cfr. Gal 1,8."
+              ]
+            },
+            {
+              "id": "s5-5",
+              "gr": "Νόμον γὰρ οὐχὶ δουλικὸν, ἀλλὰ βασιλικὸν ἀναγινώσκω ἐγὼ τὸν περὶ τῶν ὅρκων· ὅταν δὲ βασιλέως ἀναγινώσκηται γράμματα, ἅπαν τὸ τῶν δούλων ἀξίωμα ἡσυχαζέτω.",
+              "it": "Leggo infatti una legge non di schiavi, ma regale, quella sui giuramenti: quando si leggono le parole del re, ogni dignità dei servi taccia.",
+              "col": "230",
+              "notes": [
+                "βασιλικός: del Re, qui Cristo, da cui proviene l’autorità del comandamento. Grazie al contrasto con i servi, il tema regale riprende il proemio."
+              ]
+            },
+            {
+              "id": "s5-6",
+              "gr": "Ἂν μὲν γὰρ ἔχῃς εἰπεῖν, ὅτι ὁ Χριστὸς ὀμνύναι ἐκέλευσεν, ἢ ὅτι ὁ Χριστὸς οὐ κολάζει τοῦτο γινόμενον, δεῖξον καὶ πείθομαι· εἰ δὲ μετὰ τοσαύτης ἀπείργει σπουδῆς, καὶ τοσαύτην ὑπὲρ τοῦ πράγματος ποιεῖται πρόνοιαν, ὡς μετὰ τοῦ Πονηροῦ στῆσαι τὸν ὀμνύοντα Τὸ γὰρ περισσὸν τούτων, τοῦ ναὶ, καὶ τοῦ οὒ, φησὶν, ἐκ τοῦ διαβόλου ἐστὶ, τί μοι τὸν δεῖνα καὶ τὸν δεῖνα προσάγεις εἰς μέσον; Οὐ γὰρ ἀπὸ τῆς ῥᾳθυμίας τῶν συνδούλων οἴσει σοι τὴν ψῆφον ὁ Θεὸς ταύτην, ἀλλ’ ἀπὸ τῆς ἐπιταγῆς τῶν αὑτοῦ νόμων.",
+              "it": "Se puoi dire che Cristo abbia comandato di giurare, o che Cristo non punisca questa azione, mostralo e sarò persuaso; ma se egli la proibisce con tanto zelo e ha tanta cura della cosa da porre chi giura dalla parte del Maligno, poiché dice che «quanto supera il sì e il no viene dal diavolo», perché mi presenti questo o quel personaggio? Dio infatti non pronuncerà su di te questo verdetto sulla base della negligenza dei tuoi compagni di servizio, ma secondo il comando delle proprie leggi.",
+              "col": "230",
+              "notes": [
+                "Mt 5,37, citazione interpretativa. Il Vangelo greco ha ἐκ τοῦ πονηροῦ, che può essere reso «dal male» o «dal Maligno»; il Crisostomo esplicita il diavolo.",
+                "ψῆφος: voto e, in contesto giudiziario, verdetto."
+              ]
+            },
+            {
+              "id": "s5-7",
+              "gr": "Ἐπέταξε, φησὶν, ἔδει πεισθῆναι, καὶ μὴ τὸν δεῖνα προβάλλεσθαι, μηδὲ ἀλλότρια περιεργάζεσθαι κακά. Ἐπεὶ ὁ μέγας Δαυῒδ ἥμαρτεν ἁμαρτίαν χαλεπήν· ἆρα οὖν ἀκίνδυνον ἡμῖν διὰ τοῦτο τὸ ἁμαρτάνειν, εἰπέ μοι; Διὰ τοῦτο μὲν οὖν τοῦτο ἀσφαλίζεσθαι χρὴ, καὶ τὰ κατορθώματα τῶν ἁγίων μόνον ζηλοῦν· εἰ δέ που ῥᾳθυμία καὶ νόμου παράβασις, μετὰ πολλῆς ἀποφεύγειν χρὴ τῆς σπουδῆς. Οὐ γὰρ πρὸς τοὺς συνδούλους ἡμῖν, ἀλλὰ πρὸς τὸν Δεσπότην ὁ λόγος ἐστὶ, καὶ τούτῳ τὰς εὐθύνας δώσομεν τῶν βεβιωμένων ἁπάντων. Πρὸς ἐκεῖνο τοίνυν παρασκευαζώμεθα τὸ δικαστήριον· κἂν γὰρ μυριάκις θαυμαστὸς ᾖ καὶ μέγας ὁ τὸν νόμον παραβαίνων τοῦτον, δώσει πάντως τὴν ἐπὶ τῇ παραβάσει κειμένην τιμωρίαν· οὐ γάρ ἐστι προσωπολήπτης ὁ Θεός. Πῶς οὖν ἔστι καὶ τίνι τρόπῳ φυγεῖν τὸ ἁμάρτημα; οὐ γὰρ δὴ μόνον τὸ ἔγκλημα χαλεπὸν χρὴ δεῖξαι, ἀλλὰ καὶ ὅπως ἂν ἀπαλλαγείημεν συμβουλεῦσαι. Ἔχεις γυναῖκα, ἔχεις οἰκέτην, ἔχεις παιδία, καὶ φίλον, καὶ συγγενῆ, καὶ γείτονα; πᾶσι τούτοις τὴν ἐπὶ τούτων ἐπίτρεψον φυλακήν.",
+              "it": "Ha comandato, si dirà; bisognava obbedire e non addurre questo o quello come pretesto, né indagare sui mali altrui. Anche il grande Davide commise un grave peccato: dimmi, per questo forse è privo di pericolo che noi pecchiamo? Proprio per questo occorre cautelarsi contro tale condotta e imitare soltanto le buone opere dei santi; se invece vi è negligenza o trasgressione della legge, bisogna fuggirla con grande impegno. Non dobbiamo infatti rendere conto ai nostri compagni di servizio, ma al Signore, e a lui daremo conto di tutta la vita che abbiamo vissuto. Prepariamoci dunque per quel tribunale: anche se colui che viola questa legge fosse mille volte ammirabile e grande, pagherà certamente il castigo stabilito per la trasgressione, poiché Dio non fa preferenze di persone. Come dunque e in quale modo si può evitare il peccato? Non basta mostrare la gravità della colpa, occorre anche consigliare come liberarcene. Hai moglie, un servitore, figli, un amico, un parente, un vicino? Affida a tutti costoro la vigilanza su questo punto.",
+              "col": "230",
+              "notes": [
+                "Cfr. 2 Sam 11–12; Rm 2,11; At 10,34. La memoria dei santi non trasforma in modelli le loro colpe.",
+                "προσωπολήπτης: chi giudica con parzialità; l’idea è che la reputazione non esenti dal giudizio."
+              ]
+            },
+            {
+              "id": "s5-8",
+              "gr": "Χαλεπὸν ἡ συνήθεια, καὶ δεινὸν ὑποσκελίσαι, καὶ δυσφύλακτον, καὶ ἄκοντας ἡμᾶς πολλάκις καὶ οὐκ εἰδότας ἐμβάλλει; Οὐκοῦν ὅσῳ τῆς συνηθείας οἶδας τὴν δύναμιν, τοσούτῳ τῆς μὲν πονηρᾶς συνηθείας ἀπαλλαγῆναι σπούδασον, πρὸς δὲ τὴν ἑτέραν τὴν χρησιμωτάτην σεαυτὸν μετάστησον.",
+              "it": "L’abitudine è difficile da vincere, terribile nel farci inciampare e difficile da sorvegliare; spesso ci fa cadere senza volerlo e senza accorgercene. Quanto più dunque conosci la forza dell’abitudine, tanto più impegnati a liberarti della cattiva abitudine e a passare a quella, opposta, assai benefica.",
+              "col": "230",
+              "notes": [
+                "συνήθεια: abitudine acquisita. La catechesi passa dalla diagnosi della colpa alla pratica educativa."
+              ]
+            },
+            {
+              "id": "s5-9",
+              "gr": "Ὥσπερ γὰρ νῦν σπουδάζοντά σε καὶ φυλαττόμενον καὶ μεριμνῶντα καὶ φροντίζοντα ἴσχυσε πολλάκις ὑποσκελίσαι ἐκείνη, οὕτως ἂν εἰς τὴν ἀγαθὴν σαυτὸν συνήθειαν μεταστήσῃς τὴν τοῦ μὴ ὀμνύναι, οὐδὲ ἄκων, οὐδὲ ῥᾳθυμῶν ἐμπεσεῖν δυνήσῃ ποτὲ πρὸς τὰ τῶν ὅρκων πτώματα· μέγα γὰρ ὄντως συνήθεια, καὶ φύσεως ἔχει δύναμιν.",
+              "it": "Come infatti ora, benché tu ti impegni, stia in guardia, ti dia pensiero e abbia cura, quell’abitudine è riuscita spesso a farti inciampare, così, se passerai alla buona abitudine di non giurare, neppure involontariamente o per negligenza potrai mai cadere nelle colpe dei giuramenti. Grande è veramente l’abitudine, e ha la forza della natura.",
+              "col": "230",
+              "notes": [
+                "φύσεως ἔχει δύναμιν: l’abitudine ha la forza della natura. Non è un'identificazione ontologica tra φύσις e συνήθεια, ma una massima sull'efficacia dell'esercizio ripetuto."
+              ]
+            },
+            {
+              "id": "s5-10",
+              "gr": "Ἵν’ οὖν μὴ πονῶμεν συνεχῶς, ἑαυτοὺς εἰς συνήθειαν μεταστήσωμεν ἑτέραν, καὶ ἕκαστον τῶν σοι συγγινομένων καὶ συνόντων ταύτην αἴτησαι τὴν χάριν, ἵνα συμβουλεύῃ καὶ παραινῇ φεύγειν τοὺς ὅρκους, καὶ ἁλισκόμενον ἐλέγχῃ. Ἡ γὰρ παρ’ αὐτῶν εἰς σὲ γινομένη φυλακὴ καὶ αὐτοῖς ἐστι συμβουλὴ καὶ παραίνεσις τοῦ κατορθώματος.",
+              "it": "Affinché dunque non fatichiamo continuamente, passiamo a un’altra abitudine e chiedi a ciascuno di coloro che frequenti e che stanno con te questo favore: che ti consigli ed esorti a evitare i giuramenti, e ti corregga quando ti sorprende a giurare. La vigilanza che essi esercitano verso di te è infatti, per loro stessi, un consiglio e un’esortazione alla retta condotta.",
+              "col": "230",
+              "notes": [
+                "φυλακή e ἔλεγχος: vigilanza e correzione; il percorso è comunitario e produce un beneficio reciproco."
+              ]
+            },
+            {
+              "id": "s5-11",
+              "gr": "Ὁ γὰρ ἐγκαλῶν ἑτέρῳ περὶ ὅρκων, οὐ ῥᾳδίως αὐτὸς εἰς τὸ βάραθρον ἐμπεσεῖται τοῦτο· βάραθρον γὰρ οὐ τὸ τυχὸν ἡ πολυορκία, οὐχ ὅταν περὶ τῶν ἐλαχίστων μόνον, ἀλλὰ καὶ ὅταν περὶ μεγίστων γίνηται πραγμάτων.",
+              "it": "Chi infatti rimprovera un altro a proposito dei giuramenti non cadrà facilmente egli stesso in questo abisso. Abisso non da poco è il giurare molto, non soltanto quando avviene a proposito di cose minime, ma anche quando riguarda cose della massima importanza.",
+              "col": "230",
+              "notes": [
+                "πολυορκία: abitudine a fare molti giuramenti. βάραθρον: precipizio, immagine del pericolo spirituale."
+              ]
+            },
+            {
+              "id": "s5-12",
+              "gr": "Ἡμεῖς δὲ καὶ λάχανα ὠνούμενοι καὶ ὑπὲρ ὀβολῶν δύο φιλονεικοῦντες, καὶ πρὸς οἰκέτας ὀργιζόμενοι καὶ ἀπειλοῦντες, τὸν Θεὸν πανταχοῦ καλοῦμεν μάρτυρα· καὶ ἄνθρωπον μὲν ἐλεύθερον, ἀξίας τινὸς μετασχόντα ψιλῆς οὐκ ἂν ἐτόλμησας ὑπὲρ τοιούτων καλέσαι μάρτυρα ἐπ’ ἀγορᾶς, ἀλλὰ κἂν ἐπιχειρήσῃς, δίκην δώσεις τῆς ὕβρεως· τὸν δὲ τῶν οὐρανῶν βασιλέα, τὸν τῶν ἀγγέλων Δεσπότην, καὶ περὶ ὠνίων, καὶ περὶ χρημάτων, καὶ περὶ τῶν τυχόντων διαλεγόμενος, ἕλκεις εἰς μαρτυρίαν· καὶ πῶς ταῦτα ἀνεκτά; Πόθεν οὖν ἀπαλλαγείημεν ἐκ τῆς πονηρᾶς ταύτης συνηθείας; Τοὺς φύλακας οὓς εἶπον περιστήσαντες, χρόνον ῥητὸν ὁρίσαντες ἑαυτοῖς πρὸς διόρθωσιν, καὶ καταδίκην ἐπιθέντες, εἰ τοῦ χρόνου παρελθόντος μὴ κατορθώσαιμεν τοῦτο.",
+              "it": "Noi invece, persino comprando verdure, litigando per due oboli, adirandoci con i domestici e minacciandoli, chiamiamo Dio a testimone ovunque. E non oseresti chiamare al mercato, per simili cose, neppure un uomo libero che abbia qualche semplice dignità; se osassi farlo, pagheresti la pena dell’offesa. Eppure trascini a testimoniare il Re dei cieli, il Signore degli angeli, quando discuti di acquisti, denaro e cose da poco: come si può tollerare questo? Come dunque potremmo liberarci da questa cattiva abitudine? Disponendo intorno a noi quei custodi di cui ho parlato, fissandoci un tempo preciso per correggerci e stabilendo una pena se, trascorso quel tempo, non ci fossimo riusciti.",
+              "col": "230–231",
+              "notes": [
+                "ὀβολός: piccola moneta, qui due oboli illustrano la banalità dei motivi per cui si chiama Dio a testimone.",
+                "Il rimedio richiesto è l’esercizio di un'abitudine alternativa sostenuto da chi vive vicino al catecumeno."
+              ]
+            },
+            {
+              "id": "s5-13",
+              "gr": "Πόσος οὖν ἡμῖν χρόνος ἀρκέσει πρὸς τοῦτο; Οὐκ οἶμαι τοὺς σφόδρα νήφοντας καὶ διεγηγερμένους καὶ ὑπὲρ τῆς ἑαυτῶν ἀγρυπνοῦντας σωτηρίας πλέον ἡμερῶν δέκα δεηθήσεσθαι, ὥστε παντελῶς ἀπαλλαγῆναι τῆς πονηρᾶς τῶν ὅρκων συνηθείας. Εἰ δὲ μετὰ τὰς δέκα ἡμέρας ὀφθείημεν ὀμνύντες, δίκην ἑαυτοῖς ἐπιθῶμεν, καὶ τιμωρίαν μεγίστην καὶ καταδίκην ὁρίσωμεν τῆς παραβάσεως. Τίς οὖν ἐστιν ἡ καταδίκη; Οὐκ ἔτι τοῦτο ὁρίζω ἐγὼ, ἀλλ’ ὑμᾶς αὐτοὺς ἀφίημι κυρίους τῆς ψήφου εἶναι.",
+              "it": "Quanto tempo ci basterà dunque? Non credo che persone molto vigilanti, deste e sollecite per la propria salvezza abbiano bisogno di più di dieci giorni per liberarsi completamente dalla cattiva abitudine dei giuramenti. Se dopo i dieci giorni saremo sorpresi a giurare, imponiamoci una pena e stabiliamo una grave correzione per la trasgressione. In che cosa consisterà la pena? Non sarò più io a stabilirlo, ma lascio che siate voi stessi a decidere.",
+              "col": "231–232",
+              "notes": [
+                "νήφειν: essere sobri e vigili; il tema della νῆψις riguarda la custodia interiore e la consapevolezza. I dieci giorni sono un termine pedagogico interno all'esortazione, non una garanzia universale.",
+                "καταδίκη e τιμωρία: pena/correzione. Nel contesto pastorale attuale una pratica penitenziale va intesa con prudenza, senza ricorrere a danni fisici o forme coercitive."
+              ]
+            },
+            {
+              "id": "s5-14",
+              "gr": "Οὕτω τὰ καθ’ ἑαυτοὺς οἰκονομῶμεν, μὴ μόνον ἐπὶ τῶν ὅρκων, ἀλλὰ καὶ ἐπὶ τῶν ἄλλων ἐλαττωμάτων, καὶ χρόνον ὁρίζοντες ἑαυτοῖς τιμωρίαις χαλεπωτάταις, εἴ ποτε περιπέσωμεν τούτοις, καθαροὶ πρὸς τὸν ἡμέτερον ἀπελευσόμεθα Δεσπότην, καὶ τῆς τοῦ πυρὸς γεέννης ἀπαλλαγησόμεθα, καὶ μετὰ παῤῥησίας στησόμεθα ἔμπροσθεν τοῦ βήματος τοῦ Χριστοῦ· ἧς γένοιτο πάντας ἡμᾶς ἐπιτυχεῖν, χάριτι καὶ φιλανθρωπίᾳ τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, μεθ’ οὗ τῷ Πατρὶ ἡ δόξα σὺν τῷ ἁγίῳ Πνεύματι, εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.",
+              "it": "Regoliamo così la nostra condotta, non soltanto riguardo ai giuramenti, ma anche agli altri difetti. Fissandoci un tempo e prevedendo severe correzioni, se mai ricadessimo in essi, ce ne andremo puri verso il nostro Signore, saremo liberati dal fuoco della Geenna e staremo con franchezza davanti al tribunale di Cristo. Possa essere concesso a tutti noi di conseguire questa franchezza per la grazia e l’amore per gli uomini del nostro Signore Gesù Cristo, con il quale al Padre sia gloria insieme con il Santo Spirito, nei secoli dei secoli. Amen.",
+              "col": "232",
+              "notes": [
+                "βῆμα Χριστοῦ: tribunale di Cristo; cfr. 2 Cor 5,10.",
+                "La dossologia trinitaria conclude l’omelia. φιλανθρωπία conserva il significato cristologico esplicitato nel § 1."
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "complete": true,
+      "originalTitle": {
+        "gr": "Πρὸς τοὺς μέλλοντας φωτίζεσθαι, καὶ διὰ τί λουτρὸν παλιγγενεσίας καὶ οὐκ ἀφέσεως ἁμαρτημάτων λέγεται, καὶ ὅτι ἐπικίνδυνον οὐ τὸ ἐπιορκεῖν μόνον, ἀλλὰ καὶ τὸ ὀμνύειν, κἂν εὐορκῶμεν.",
+        "it": "A coloro che stanno per essere illuminati; perché si chiama lavacro della rigenerazione e non della remissione dei peccati; e perché è pericoloso non soltanto spergiurare, ma anche giurare, pur dicendo il vero."
+      }
     },
     {
       "id": "pk-2",
@@ -281,9 +736,10 @@
     }
   ],
   "sources": {
-    "pg": "https://www.mignereadingroom.org/PG/49/mt/migne_223/223bis-226",
+    "pg": "https://www.mignereadingroom.org/PG/49/mt/migne_223/",
     "comparison": "https://www.newadvent.org/fathers/1908.htm",
     "azbyka": "https://azbyka.ru/otechnik/Ioann_Zlatoust/oglasitelnye-gomilii/",
-    "scan": "https://commons.wikimedia.org/wiki/File:Patrologia_Graeca_Vol._049.djvu"
+    "scan": "https://commons.wikimedia.org/wiki/File:Patrologia_Graeca_Vol._049.djvu",
+    "greekComparison": "https://bebliotheca.thanosapollo.org/gr/ad-illuminandos-catecheses--john-chrysostom.html"
   }
 }
