@@ -1,0 +1,289 @@
+{
+  "title": "Catechesi battesimali",
+  "author": "San Giovanni Crisostomo",
+  "edition": "Edizione digitale greco-italiana in lavorazione",
+  "groups": [
+    {
+      "title": "Ciclo di Mosca",
+      "ids": [
+        "pk-1",
+        "pk-2",
+        "pk-3",
+        "pk-4"
+      ]
+    },
+    {
+      "title": "Ciclo di Stavronikita",
+      "ids": [
+        "w-1",
+        "w-2",
+        "w-4",
+        "w-5",
+        "w-6",
+        "w-7",
+        "w-8"
+      ]
+    },
+    {
+      "title": "Appendice",
+      "ids": [
+        "pg-2"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "pk-1",
+      "title": "A coloro che stanno per essere illuminati",
+      "source": "CPG 4460 · PG 49, 223–232",
+      "series": "Mosca I",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/152/",
+      "sections": [
+        {
+          "id": "s1",
+          "label": "§ 1",
+          "title": "La dignità regale e la preparazione alla rinascita",
+          "range": "PG 49, 223–225",
+          "status": "Traduzione di lavoro, collazione da completare",
+          "paragraphs": [
+            {
+              "id": "s1-1",
+              "gr": "Ὡς ποθεινὸς καὶ ἐπέραστος τῶν νέων ἡμῖν ἀδελφῶν ὁ χορός· ἀδελφοὺς γὰρ ὑμᾶς ἐγὼ καὶ πρὸ τῶν ὠδίνων ἤδη καλῶ, καὶ πρὸ τοῦ τόκου τὴν συγγένειαν τὴν πρὸς ὑμᾶς ἀσπάζομαι.",
+              "it": "Quanto desiderata e amabile è per noi la schiera dei nostri nuovi fratelli! Vi chiamo infatti fratelli già prima delle doglie del parto, e prima della nascita abbraccio la parentela che mi unisce a voi.",
+              "col": "223",
+              "notes": [
+                "χορός: la schiera o il coro, immagine collettiva di chi sta per entrare nella comunità.",
+                "ὠδῖνες, τόκος, συγγένεια: doglie, nascita e parentela formano una sola metafora battesimale; cfr. Gv 3,3–5."
+              ]
+            },
+            {
+              "id": "s1-2",
+              "gr": "Οἶδα γὰρ, οἶδα σαφῶς εἰς ὅσην μὲν ἄγεσθαι μέλλετε τιμήν, εἰς ὅσην δὲ ἀρχήν· τοὺς δὲ ἀρχὴν μέλλοντας λαμβάνειν, καὶ πρὸ τῆς ἀρχῆς εἰώθασι τιμᾶν ἅπαντες, διὰ τῆς θεραπείας εὔνοιαν ἑαυτοῖς προαποτιθέμενοι πρὸς τὸ μέλλον.",
+              "it": "So infatti, so bene, a quale grande onore, a quale grande dignità di governo state per essere condotti. Tutti sono soliti onorare coloro che stanno per ricevere una carica già prima che la ottengano, assicurandosi con le loro premure la benevolenza di costoro per il futuro.",
+              "col": "223",
+              "notes": [
+                "ἀρχή ricorre tre volte: indica qui una carica, un'autorità, non un principio cosmologico. La ripetizione prepara l'ascesa retorica verso βασιλεία."
+              ]
+            },
+            {
+              "id": "s1-3",
+              "gr": "Τοῦτο δὲ καὶ αὐτὸς ποιῶ νῦν· οὐ γὰρ εἰς ἀρχὴν ἄγεσθαι μέλλετε ψιλὴν, ἀλλ’ εἰς βασιλείαν αὐτήν· μᾶλλον δὲ οὐκ εἰς βασιλείαν ἁπλῶς, ἀλλ’ εἰς αὐτὴν τῶν οὐρανῶν τὴν βασιλείαν.",
+              "it": "Questo faccio anch’io ora: non state infatti per essere condotti a una semplice carica, ma alla dignità regale stessa; anzi, non semplicemente a un regno, bensì al Regno stesso dei cieli.",
+              "col": "223",
+              "notes": [
+                "βασιλεία può indicare la condizione regale o il regno sul quale si esercita la regalità. Il crescendo retorico conduce da ἀρχή a βασιλεία e infine al Regno dei cieli."
+              ]
+            },
+            {
+              "id": "s1-4",
+              "gr": "Διὰ τοῦτο ὑμῶν δέομαι καὶ ἀντιβολῶ, ἵνα μνησθῆτέ μου, ὅταν ἔλθητε εἰς βασιλείαν ἐκείνην, καὶ ὅπερ ὁ Ἰωσὴφ ἔλεγε πρὸς τὸν ἀρχιοινοχόον· Μνήσθητί μου, ὅταν εὖ σοι γένηται· τοῦτο κἀγὼ λέγω πρὸς ὑμᾶς ἄρτι· Μνήσθητέ μου ὅταν εὖ ὑμῖν γένηται.",
+              "it": "Per questo vi prego e vi supplico di ricordarvi di me quando giungerete in quel Regno. Le stesse parole che Giuseppe rivolgeva al capo dei coppieri, «Ricordati di me quando ti andrà bene», ora le dico anch’io a voi: «Ricordatevi di me quando vi andrà bene».",
+              "col": "223",
+              "notes": [
+                "Gen 40,14 (LXX): Giuseppe chiede al coppiere di ricordarsi di lui; Crisostomo trasforma il singolare della citazione in un plurale rivolto ai catecumeni."
+              ]
+            },
+            {
+              "id": "s1-5",
+              "gr": "Οὐκ ἐνυπνίων ταύτην ἀπαιτῶ τὴν ἀμοιβὴν, καθάπερ ἐκεῖνος· οὐ γὰρ ὀνείρατα ἦλθον διαλῦσαι ὑμῖν, ἀλλὰ τὰ ἐν τοῖς οὐρανοῖς διηγησόμενος πράγματα, καὶ εὐαγγέλια κομίζων ἀγαθῶν τοιούτων, Οἷα οὔτε ὀφθαλμὸς εἶδεν, οὔτε οὖς ἤκουσεν, οὔτε ἐπὶ καρδίαν ἀνθρώπου ἀνέβη· τοιαῦτά ἐστιν Ἃ ἡτοίμασεν ὁ Θεὸς τοῖς ἀγαπῶσιν αὐτόν.",
+              "it": "Non vi chiedo questo contraccambio per dei sogni, come fece Giuseppe: non sono venuto infatti a sciogliere i vostri sogni, ma a narrarvi le realtà dei cieli e a portarvi la buona notizia di beni che occhio non vide, orecchio non udì e mai salirono al cuore dell’uomo. Tali sono i beni che Dio ha preparato per coloro che lo amano.",
+              "col": "223",
+              "notes": [
+                "1 Cor 2,9. La citazione paolina è ripartita nella frase del predicatore.",
+                "εὐαγγέλια è qui plurale di εὐαγγέλιον: annuncio lieto; non significa necessariamente i quattro Vangeli canonici."
+              ]
+            },
+            {
+              "id": "s1-6",
+              "gr": "Ὁ μὲν οὖν Ἰωσὴφ ἔλεγε πρὸς τὸν οἰνοχόον ἐκεῖνον· Ἔτι τρεῖς ἡμέραι, καὶ ἀποκαταστήσει σε Φαραὼ εἰς τὴν ἀρχιοινοχοΐαν σου· ἐγὼ δὲ οὐ λέγω, Ἔτι τρεῖς ἡμέραι, καὶ εἰς οἰνοχοΐαν ἐνεχθήσεσθε τυράννου· ἀλλ’ ἔτι τριάκοντα ἡμέραι, καὶ ἀποκαταστήσει ὑμᾶς οὐχὶ Φαραὼ, ἀλλ’ ὁ τῶν οὐρανῶν βασιλεὺς εἰς τὴν ἄνω πατρίδα, εἰς τὴν ἐλευθέραν Ἱερουσαλήμ, εἰς τὴν πόλιν τὴν ἐν τοῖς οὐρανοῖς.",
+              "it": "Giuseppe dunque diceva a quel coppiere: «Ancora tre giorni e il faraone ti ristabilirà nella tua carica di capo dei coppieri». Io invece non dico: ancora tre giorni e sarete condotti al servizio di coppiere di un tiranno; ma: ancora trenta giorni e non il faraone, bensì il Re dei cieli vi ristabilirà nella patria di lassù, nella Gerusalemme libera, nella città che è nei cieli.",
+              "col": "223",
+              "notes": [
+                "Gen 40,12–13; Gal 4,26; cfr. Eb 12,22. I trenta giorni costituiscono un indizio per la collocazione della predicazione nel periodo prebattesimale.",
+                "ἀποκαταστήσει è ripetuto: il ritorno alla carica del coppiere diventa il ritorno alla patria celeste."
+              ]
+            },
+            {
+              "id": "s1-7",
+              "gr": "Κἀκεῖνος μὲν ἔλεγεν, ὅτι Δώσεις τὸ ποτήριον εἰς χεῖρας τοῦ Φαραώ· ἐγὼ δὲ οὐ λέγω, ὅτι δώσετε τὸ ποτήριον εἰς τὰς χεῖρας τοῦ βασιλέως, ἀλλ’ ὅτι αὐτὸς ὁ βασιλεὺς εἰς χεῖρα τὴν ὑμετέραν δώσει τὸ ποτήριον τὸ φρικτὸν καὶ πολλῆς γέμον δυνάμεως, καὶ τῆς κτίσεως τιμιώτερον ἑκατέρας. Ἴσασιν οἱ μεμυημένοι τοῦ ποτηρίου τούτου τὴν ἰσχύν· εἴσεσθε δὲ καὶ ὑμεῖς μικρὸν ὕστερον.",
+              "it": "E quello diceva: «Darai il calice nelle mani del faraone». Io invece non dico che darete il calice nelle mani del re, ma che il Re stesso deporrà nella vostra mano quel calice che incute sacro timore, colmo di grande potenza e più prezioso dell’una e dell’altra creazione. Gli iniziati conoscono la forza di questo calice; fra poco la conoscerete anche voi.",
+              "col": "223",
+              "notes": [
+                "Gen 40,13: inversione tipologica. Il coppiere porge il calice al sovrano; Cristo offre il calice ai suoi fedeli.",
+                "φρικτός: ciò che suscita tremore e riverenza davanti al mistero; qui l'allusione è eucaristica. μεμυημένοι indica coloro che sono già stati iniziati.",
+                "ἑκατέρας: ciascuna delle due realtà create; verosimilmente il creato visibile e invisibile."
+              ]
+            },
+            {
+              "id": "s1-8",
+              "gr": "Μνήσθητε οὖν, ὅταν ἔλθητε εἰς τὴν βασιλείαν ἐκείνην, ὅταν τὸ ἱμάτιον τὸ βασιλικὸν ἀπολάβητε, ὅταν τὴν πορφύραν περιβάλησθε τὴν αἵματι βαφεῖσαν Δεσποτικῷ, ὅταν διάδημα ἀναδήσησθε τῶν ἡλιακῶν ἀκτίνων φαιδροτέρας ἔχον πανταχόθεν ἐκπηδώσας λαμπηδόνας. Τοιαῦτα γὰρ τοῦ νυμφίου τὰ ἕδνα, μείζονα μὲν τῆς ἡμετέρας ἀξίας, ἄξια δὲ τῆς αὐτοῦ φιλανθρωπίας.",
+              "it": "Ricordatevi dunque, quando giungerete in quel Regno, quando riavrete la veste regale, quando vi avvolgerete nella porpora tinta nel sangue del Signore, quando vi cingerete di un diadema che irradia ovunque bagliori più luminosi dei raggi del sole. Tali sono infatti i doni nuziali dello Sposo: superiori alla nostra dignità, ma degni del suo amore per gli uomini.",
+              "col": "223",
+              "notes": [
+                "ἕδνα: doni legati alle nozze, qui i doni dello Sposo Cristo. Il lessico nuziale si intreccia con quello della regalità e del battesimo.",
+                "φιλανθρωπία: amore benevolo di Dio per gli esseri umani, termine ricorrente nelle preghiere della tradizione liturgica bizantina."
+              ]
+            },
+            {
+              "id": "s1-9",
+              "gr": "Διὰ ταῦτα ὑμᾶς ἐντεῦθεν ἤδη καὶ πρὸ τῶν ἱερῶν ἐκείνων μακαρίζω παστάδων· οὐ μακαρίζω δὲ μόνον, ἀλλὰ καὶ ἐπαινῶ τὴν εὐγνωμοσύνην, ὅτι μὴ καθάπερ οἱ ῥᾳθυμότεροι τῶν ἀνθρώπων, ἐν ἐσχάταις ἀναπνοαῖς τῷ φωτίσματι προσήλθετε, ἀλλ’ ἐντεῦθεν ἤδη καθάπερ οἰκέται εὐγνώμονες, μετὰ πολλῆς εὐνοίας ὑπακοῦσαι Δεσπότῃ παρεσκευασμένοι, τὸν αὐχένα τῆς ψυχῆς μετὰ πολλῆς ἐπιεικείας τε καὶ προθυμίας ὑπὸ τὴν ζεύγλην ἠγάγετε τοῦ Χριστοῦ, καὶ τὸν ζυγὸν ἐδέξασθε τὸν χρηστὸν, καὶ τὸ φορτίον ἐλάβετε τὸ ἐλαφρόν.",
+              "it": "Per questo già ora, prima di entrare in quelle sacre camere nuziali, vi proclamo beati. E non soltanto vi proclamo beati, ma lodo la vostra buona disposizione: non vi siete accostati all’illuminazione con gli ultimi respiri come fanno gli uomini più negligenti; al contrario, già ora, come servitori riconoscenti, pronti a obbedire al Signore con grande benevolenza, avete condotto il collo della vostra anima sotto il giogo di Cristo con grande docilità e zelo, avete accolto il giogo soave e portato il peso leggero.",
+              "col": "223–224",
+              "notes": [
+                "φώτισμα: illuminazione, denominazione del battesimo. ζεύγλη e ζυγός: il giogo e il suo vincolo, immagine del discepolato.",
+                "Mt 11,30: allusione al giogo soave di Cristo."
+              ]
+            },
+            {
+              "id": "s1-10",
+              "gr": "Εἰ γὰρ καὶ τὰ τῆς χάριτος ἴσα ὑμῖν καὶ τοῖς ἐν τῇ τελευτῇ μυσταγωγουμένοις, ἀλλὰ τὰ τῆς προαιρέσεως οὐκ ἴσα, οὐδὲ τὰ τῆς παρασκευῆς τῶν πραγμάτων. Ἐκεῖνοι μὲν γὰρ ἐν τῇ κλίνῃ λαμβάνουσιν, ὑμεῖς δὲ ἐν τοῖς κόλποις τῆς Ἐκκλησίας τῆς κοινῆς ἁπάντων ἡμῶν μητρός· κἀκεῖνοι μὲν ὀδυρόμενοι καὶ δακρύοντες, ὑμεῖς δὲ χαίροντες καὶ εὐφραινόμενοι· ἐκεῖνοι στένοντες, ὑμεῖς δὲ εὐχαριστοῦντες· κἀκεῖνοι μὲν πολλῷ κεκαρωμένοι τῷ πυρετῷ, ὑμεῖς δὲ πολλῆς ἐμπεπλησμένοι τῆς πνευματικῆς ἡδονῆς.",
+              "it": "Se infatti uguali sono per voi e per chi viene iniziato al termine della vita i doni della grazia, non uguali sono la disposizione della volontà e le circostanze della preparazione. Quelli li ricevono nel letto, voi invece nel seno della Chiesa, madre comune di tutti noi; quelli piangendo e versando lacrime, voi gioendo ed esultando; quelli tra gemiti, voi rendendo grazie; quelli storditi da una forte febbre, voi colmati di grande gioia spirituale.",
+              "col": "224",
+              "notes": [
+                "προαίρεσις: scelta deliberata, orientamento della volontà. Il Crisostomo distingue esplicitamente l'uguaglianza del dono sacramentale dalla diversa disposizione del ricevente."
+              ]
+            },
+            {
+              "id": "s1-11",
+              "gr": "Ὅθεν ἐνταῦθα μὲν ἅπαντα σύμφωνα τῇ δωρεᾷ, ἐκεῖ δὲ πάντα ἐναντία τῇ δωρεᾷ· καὶ γὰρ θρῆνος καὶ ὀδυρμὸς πολὺς μυσταγωγουμένων, καὶ παιδία περιίσταται κλαίοντα, καὶ γυνὴ τὰς παρειὰς καταξαίνουσα, καὶ φίλοι κατηφεῖς, καὶ οἰκέται δακρύων γέμοντες, ὅλον τὸ τῆς οἰκίας σχῆμα χειμερινήν τινα καὶ ζοφώδη μιμεῖται ἡμέραν· ἐὰν δὲ αὐτὴν τοῦ κατακειμένου τὴν καρδίαν ἀναπτύξῃς, σκυθρωποτέραν τούτων εὑρήσεις.",
+              "it": "Perciò qui tutto è in armonia con il dono, là tutto gli è contrario: lamento e grande afflizione di coloro che vengono iniziati, figli attorno in lacrime, la moglie che si graffia le guance, amici abbattuti, servitori pieni di pianto. L’intero aspetto della casa ricorda una giornata invernale e tenebrosa. E se aprissi il cuore stesso di colui che giace a letto, lo troveresti ancora più cupo di tutto questo.",
+              "col": "224",
+              "notes": [
+                "δωρεά: dono gratuito. Il contrasto non riguarda la validità del battesimo, bensì l'ambiente e la condizione del candidato."
+              ]
+            },
+            {
+              "id": "s1-12",
+              "gr": "Καθάπερ γὰρ ἄνεμοι μετὰ πολλῆς τῆς ῥύμης ἐξεναντίας ἀλλήλοις ἐμβάλλοντες εἰς πολλὰ τὸ πέλαγος διατέμνουσι μέρη· οὕτω καὶ οἱ λογισμοὶ τῶν τότε κατεχόντων δεινῶν εἰς τὴν τοῦ κάμνοντος ἐμπίπτοντες ψυχὴν, εἰς πολλὰς τὴν ἐκείνου διάνοιαν σχίζουσι φροντίδας.",
+              "it": "Come infatti venti che si scagliano con grande impeto l’uno contro l’altro da direzioni opposte dividono il mare in molte parti, così i pensieri delle sciagure che allora lo assediano, piombando sull’anima del malato, scindono la sua mente in molte preoccupazioni.",
+              "col": "224",
+              "notes": [
+                "λογισμοί: pensieri o ragionamenti, qui inquietudini concrete che frantumano l'attenzione del malato; non ogni uso del termine implica una tentazione demoniaca."
+              ]
+            },
+            {
+              "id": "s1-13",
+              "gr": "Ὅταν εἰς τὰ παιδία ἀπίδῃ, τὴν ὀρφανίαν αὐτῶν ἐννοεῖ· ὅταν πρὸς τὴν γυναῖκα ἀποβλέψῃ, τὴν χηρείαν λογίζεται· ὅταν ἴδῃ τοὺς οἰκέτας, τὴν ἐρημίαν ἁπάσης σκοπεῖ τῆς οἰκίας· ὅταν πρὸς ἑαυτὸν ἐπανέλθῃ, τῆς παρούσης ἑαυτὸν ἀναμιμνήσκει ζωῆς, καὶ ἀποῤῥήγνυσθαι μέλλων, πολὺ δέχεται τῆς ἀθυμίας τὸ νέφος. Τοιαύτη ἡ τοῦ μέλλοντος μυσταγωγεῖσθαι ψυχή.",
+              "it": "Quando guarda i figli, pensa che resteranno orfani; quando volge gli occhi alla moglie, riflette sulla sua vedovanza; quando vede i servitori, contempla la desolazione dell’intera casa; quando ritorna a se stesso, richiama alla memoria la vita presente e, sul punto di esserne strappato, è avvolto da una grande nube di abbattimento. Tale è l’anima di chi sta per essere iniziato.",
+              "col": "224",
+              "notes": []
+            },
+            {
+              "id": "s1-14",
+              "gr": "Εἶτα μεταξὺ τῶν θορύβων καὶ τῆς ταραχῆς αὐτῆς, ἐπεισέρχεται ὁ ἱερεὺς αὐτοῦ τοῦ πυρετοῦ φοβερώτερος ὢν, καὶ τοῦ θανάτου τοῖς τοῦ κάμνοντος προσήκουσιν ἀπηνέστερος· τῆς γὰρ τοῦ ἰατροῦ φωνῆς τῆς ἀπογινωσκούσης τὴν ζωὴν τὴν ἐκείνου μείζων ἀπόγνωσις εἶναι νομίζεται ἡ τοῦ πρεσβυτέρου εἴσοδος, καὶ θανάτου σύμβολον εἶναι δοκεῖ τῆς αἰωνίου ζωῆς ἡ ὑπόθεσις.",
+              "it": "Poi, in mezzo al tumulto e alla confusione, entra il sacerdote, più temibile della febbre stessa e, per i congiunti del malato, più crudele della morte. L’ingresso del presbitero è infatti ritenuto segno di disperazione maggiore delle parole del medico che ha perduto ogni speranza per quella vita; e ciò che è fondamento della vita eterna sembra essere un segno di morte.",
+              "col": "224",
+              "notes": [
+                "ἱερεύς e πρεσβύτερος designano qui la medesima persona, il ministro del rito. Il paradosso rivela la situazione pastorale del battesimo differito fino al pericolo di morte."
+              ]
+            },
+            {
+              "id": "s1-15",
+              "gr": "Ἀλλ’ οὔπω τὸν κολοφῶνα ἐπέθηκα τῶν κακῶν· μεταξὺ γὰρ θορυβούντων τῶν ἐπιτηδείων καὶ παρασκευαζομένων, πολλάκις ἔρημον ἀφεῖσα τὸ σῶμα ἀπεπήδησεν ἡ ψυχὴ, πολλοὺς δὲ καὶ παροῦσα οὐδὲν ὤνησεν. Ὅταν γὰρ μήτε τοὺς παρόντας ἐπιγινώσκῃ, μήτε φωνῆς ἀκούῃ, μήτε ἀποκρίνασθαι δύνηται τὰ ῥήματα ἐκεῖνα, δι’ ὧν τὴν μακαρίαν συνθήκην πρὸς τὸν κοινὸν ἡμῶν ἁπάντων καταθήσεται Δεσπότην, ἀλλ’ ὥσπερ ξύλον ἀργὸν ἢ λίθος, ὁ φωτίζεσθαι μέλλων πρόκειται νεκροῦ μηδὲν διαφέρων, τί τῆς μυσταγωγίας ὄφελος ἐν ἀναισθησίᾳ τοσαύτῃ;",
+              "it": "Ma non ho ancora detto il colmo delle sciagure: mentre infatti i familiari si agitano e fanno i preparativi, spesso l’anima si è già allontanata lasciando il corpo deserto, e a molti, pur essendo ancora presente, non giova affatto. Quando infatti chi sta per essere illuminato non riconosce i presenti, non ode alcuna voce e non riesce a pronunciare in risposta le parole con cui stringerà il beato patto con il Signore comune di tutti noi, ma giace come un pezzo di legno inerte o una pietra, per nulla diverso da un morto, quale beneficio vi è nell’iniziazione in una così grande insensibilità?",
+              "col": "224–225",
+              "notes": [
+                "συνθήκη: patto, accordo; allude alla professione battesimale, pronunciata consapevolmente. μυσταγωγία: introduzione o iniziazione ai misteri.",
+                "Il passo è un'esortazione pastorale contro il rinvio volontario del battesimo: non formula una norma universale per la validità dei battesimi in situazioni di emergenza."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pk-2",
+      "title": "Contro l’abitudine di giurare",
+      "source": "CPG 4461 · Varia Graeca Sacra, 154–166",
+      "series": "Mosca II",
+      "url": "https://www.fourthcentury.com/instruction-concerning-the-oath/",
+      "sections": []
+    },
+    {
+      "id": "pk-3",
+      "title": "Ultima catechesi prima del battesimo",
+      "source": "CPG 4462 · Varia Graeca Sacra, 166–175",
+      "series": "Mosca III",
+      "url": "https://www.fourthcentury.com/the-last-instruction-for-those-about-to-be-baptized/",
+      "sections": []
+    },
+    {
+      "id": "pk-4",
+      "title": "Ai neofiti",
+      "source": "CPG 4463 / 4467 · Varia Graeca Sacra, 176–183",
+      "series": "Mosca IV / Stavronikita III",
+      "url": "https://www.fourthcentury.com/to-new-converts/",
+      "sections": []
+    },
+    {
+      "id": "w-1",
+      "title": "Il matrimonio spirituale",
+      "source": "CPG 4465 · SC 50 bis, omelia I",
+      "series": "Stavronikita I",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-2",
+      "title": "Il significato dei riti battesimali",
+      "source": "CPG 4466 · SC 50 bis, omelia II",
+      "series": "Stavronikita II",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-4",
+      "title": "I doni del battesimo",
+      "source": "CPG 4468 · SC 50 bis, omelia IV",
+      "series": "Stavronikita IV",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-5",
+      "title": "Il digiuno spirituale e la vigilanza",
+      "source": "CPG 4469 · SC 50 bis, omelia V",
+      "series": "Stavronikita V",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-6",
+      "title": "Vivere a gloria di Dio",
+      "source": "CPG 4470 · SC 50 bis, omelia VI",
+      "series": "Stavronikita VI",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-7",
+      "title": "La testimonianza dei martiri",
+      "source": "CPG 4471 · SC 50 bis, omelia VII",
+      "series": "Stavronikita VII",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "w-8",
+      "title": "La cura dell’anima nella vita quotidiana",
+      "source": "CPG 4472 · SC 50 bis, omelia VIII",
+      "series": "Stavronikita VIII",
+      "url": "https://pinakes.irht.cnrs.fr/notices/oeuvre/151/",
+      "sections": []
+    },
+    {
+      "id": "pg-2",
+      "title": "A coloro che si preparano all’illuminazione (seconda del PG)",
+      "source": "CPG 4464 · PG 49, 231–240",
+      "series": "Appendice: attribuzione al ciclo discussa",
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_gr_298.html",
+      "sections": []
+    }
+  ],
+  "sources": {
+    "pg": "https://www.mignereadingroom.org/PG/49/mt/migne_223/223bis-226",
+    "comparison": "https://www.newadvent.org/fathers/1908.htm",
+    "azbyka": "https://azbyka.ru/otechnik/Ioann_Zlatoust/oglasitelnye-gomilii/",
+    "scan": "https://commons.wikimedia.org/wiki/File:Patrologia_Graeca_Vol._049.djvu"
+  }
+}
